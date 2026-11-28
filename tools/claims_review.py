@@ -27,6 +27,20 @@ BLEI = "BLEI paper (basic-living-economic-index.html)"
 SUM = r"^(index|research-summary)\.html$|^wiki/"
 
 REVIEW = [
+    # ---- S102 (Nov 28, 2026): pages and data files added since the first ledger; each rule written after reading the passage
+    (r"cco-ptf-integrated-framework", r"385\.5 million|4,645 million|83\.2 million|629\.4 million|\(8\.3%\)|down 9\.[02]%", EXT, "fact", "keep", "WIR Bank Genossenschaft, annual report 2024, Wichtigste Zahlen 2024 (gb.wir.ch)", "opened", "figures in the dated note of Nov 28, 2026"),
+    (r"cco-ptf-integrated-framework", r"Dated note, Nov 28|WIR Bank Genossenschaft, annual report 2024|have no source", META, "correction note", "keep", "the page's dated note", "", "the note quotes the unsourced WIR figures and gives what the bank's 2024 report shows"),
+    (r"cco-ptf-integrated-framework", r"WIR Bank system in Switzerland|62,000 businesses|4\.5 billion", NONE, "fact", "relabel", "", "", "unsourced and not in the bank's 2022-2024 annual reports (no count of firms, no turnover); dated note added Nov 28, 2026 (S102)"),
+    (r"corporate-transformation", r"Dated note, Nov 20, 2026|Pencavel", EXT, "fact", "keep", "Pencavel (2015), The Economic Journal, opened for the Nov 20, 2026 note", "opened", "the note says what the paper finds"),
+    (r"corporate-transformation", r"four-day-week trial", EXT, "fact", "keep", "the 2022 UK four-day-week trial, cited in the dated note", "cited, not opened", ""),
+    (r"cco-ptf-integrated-framework|dual-currency-inflation|economic-modeling-simulation", r"programme inflation is 0\.00 to 0\.19|backs 0\.2 to 19\.5%|15\.5 to 50\.3|stays under 5% a year only when backing", SIM, "simulation result", "keep", "release v5.9.23, programme inflation table (data/releases/v5.9.23-release2.json)", "", "stated as a result of the release, with the full-backing case labelled a design statement"),
+    (r"economic-modeling-simulation", r"provenance audit could not trace|Nov 21, 2026: no 10,000|are withdrawn|withdrawn\.", META, "correction note", "keep", "the page's dated note", "", "quotes the withdrawn figures"),
+    (r"economic-modeling-simulation", r"poverty-reduction pair, 85% and 98%", DER, "arithmetic", "keep", "98 - 85 = 13 points; 13 / 85 = 15% (printed beside it)", "recomputed", "the pair itself is withdrawn in the same section"),
+    (r"integrated-digital-governance", r"earlier version of this section said", META, "correction note", "keep", "the page's dated note", "", "quotes the withdrawn figures"),
+    (r"optimal-transfer-design", r"^5\.1 When No One Is Worse Off", SIM, "simulation result", "keep", "release v5.9.23, generated block (tools/build_figures.py from data/releases/v5.9.23-release2.json)", "", "opt-in design at full backing, Reference environment"),
+    (r"^wiki/index", r"1792-2025|1933-1974|1973-1983", META, "date range", "keep", "the page itself", "", ""),
+    (r"^assets/downloads/README", r"10,000|Monte Carlo", META, "correction note", "keep", "the file's dated note of Nov 21, 2026", "", "says the archives and results listed never existed"),
+    (r"^us-policy-eras\.html$", r"^(?:Were earlier US policy eras|Which setting moves it|Each earlier era|The programme.s effect|What this does not show|Was 2005-2025 less stable)", SIM, "simulation result", "keep", "data/s75-us-eras.json (era study rerun on release v5.9.23; commands in the file)", "", "includes dated before-and-after figures (was ...) from the earlier release"),
     # ---- corpus metadata, every page
     (ALL, r"CC BY|Creative Commons|licen[cs]", META, "licence", "keep", "the page itself", "", "licence version"),
     (ALL, r"©|copyright", META, "copyright years", "keep", "the page itself", "", ""),
@@ -503,6 +517,14 @@ REVIEW = [
     (ALL, r"^Portugal \(2001-2024\)|^Switzerland \(1994-2024\)", META, "period label", "keep", "the page itself", "", ""),
     (r"citizens-internet-portal", r"Gilens and Page \(2014\)", EXT, "fact", "keep", "Gilens & Page (2014), cited", "cited, not opened", ""),
     (r"pth-independent-financing", r"pays their own mortgage over 15-30 years", EXT, "fact", "keep", "standard US mortgage terms", "standard fact, not cited", ""),
+
+    # ---- S102 catch-alls for pages and data files added since the first ledger (after the generic rules)
+    (r"^corrections\.html$", r".", META, "correction record", "keep", "the corrections log: quotes the earlier and the current wording of each entry", "", "each figure is traced on the page it concerns"),
+    (r"^data/releases/", r".", SIM, "simulation result", "keep", "the release's own data files, snapshotted by tools/build_figures.py (release in the file; run commands in the simulation's REPRODUCE.md)", "", "an older snapshot (v5.8.0, v5.9.1) is kept for the corrections' before and after"),
+    (r"^data/s75-us-eras\.json$", r".", SIM, "simulation result", "keep", "tools/build_s75_eras.py from the simulation at the commit named in the file (commands in the file)", "", "the file's historical series are the public series the build reads"),
+    (r"^data/s87", r".", EXT, "fact", "keep", "data/s87/SOURCES.md: each series, statute and page opened, with SHA-256; calculations in tools/build_s87_money.py and build_s87_part2.py", "opened", "descriptive history; no simulation figure"),
+    (r"^us-money-history\.html$|^papers/pdfs/us-money-history", r".", EXT, "fact", "keep", "data/s87/SOURCES.md: each series, statute and page opened, with SHA-256; calculations in tools/build_s87_money.py", "opened", "descriptive history; no simulation figure"),
+    (r"^us-policy-eras\.html$", r".", EXT, "fact", "keep", "data/s75-us-eras.json historical series (tools/build_s75_eras.py), public series named on the page", "series named on the page", "descriptive history"),
 ]
 
 # Default class for a figure on a paper page that no rule above or generic rule matches.
