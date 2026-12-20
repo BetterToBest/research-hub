@@ -5,4 +5,4 @@
 - `draft/`: review cut (`explainer.mp4`, narrated, no burned-in captions), WebVTT captions, transcript, poster.
 
 Visuals: original animation made for this video; no stock footage or third-party media.
-Narration: an AI voice, Piper "lessac" medium (American English), from the rhasspy/piper-voices set (MIT licence for the voice data and software).
+Narration: an AI voice, Piper "lessac" medium (American English), from the rhasspy/piper-voices set. The voice was trained on the Blizzard 2013 Lessac dataset, which has its own licence (see the voice's model card); that licence has not been checked against public release yet, so confirm it, or switch voices, before the video is published.
