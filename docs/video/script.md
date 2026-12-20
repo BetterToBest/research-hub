@@ -1,6 +1,6 @@
 # Explainer video: script and storyboard (draft 1)
 
-Status: draft for the author's read-through. Not produced yet.
+Status: first draft. The author edited the narration in the editor after this text was written; `draft/transcript.md` and `src/scenes.json` hold the current wording. A silent review cut is in `draft/`.
 Length: about 5 minutes (about 700 spoken words at a calm pace).
 Format: animated explainer, narration over diagrams, new animation and freely licensed stock video where it helps. The finished MP4 will be hosted in this repository and embedded on the wiki page.
 
