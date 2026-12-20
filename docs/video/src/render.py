@@ -94,26 +94,29 @@ def sc_building(d,t):
     if t>0.2:
         arrow(d,1010,540,1010,200,GOLD,4,seg(t,0.2,0.7)); text(d,1075,370,"contribution",20,GOLD,True)
 def sc_coins(d,t):
-    for i,(x,lab) in enumerate([(220,"Home"),(640,"Grocer"),(1060,"Café")]):
-        rect(d,x-80,360,160,110,fill=(50,48,74),outline=MUTE,r=6); d.polygon([P(x-95,360),P(x,300),P(x+95,360)],fill=(80,70,100))
-        text(d,x,425,lab,22,INK,True)
-    rect(d,500,170,280,90,fill=(40,38,62),outline=GOLD,wd=3); text(d,640,200,"Conversion gate",20,GOLD,True); text(d,640,232,"better work, better rate",16,MUTE)
-    path=[(220,400),(640,400),(640,262),(900,215),(1060,380)]; seglen=[0.35,0.2,0.2,0.25]
-    for k in range(7):
-        p=(t*0.9+k/7)%1.0; acc=0
-        for j,L in enumerate(seglen):
-            if p<=acc+L or j==3:
-                q=min(1,(p-acc)/L); (x1,y1),(x2,y2)=path[j],path[j+1]
-                x=x1+(x2-x1)*q; y=y1+(y2-y1)*q-(25*math.sin(q*math.pi) if j in (0,3) else 0)
-                gold=j>=2 and (j>2 or q>0.0)
-                if j==2 and q<0.5: gold=False
-                circ(d,x,y,17 if gold else 13,fill=GOLD if gold else TEAL)
-                break
-            acc+=L
-    text(d,640,95,"Basic Units: for essentials, opt-in, expire monthly",30,INK,True,alpha=seg(t,0.02,0.15))
-    circ(d,80,520,11,fill=TEAL); text(d,100,520,"Basic Units",22,TEAL,True,anchor='lm')
-    circ(d,80,555,11,fill=GOLD); text(d,100,555,"Ordinary money",22,GOLD,True,anchor='lm')
-    text(d,1000,520,"Survival is secure.",24,INK,True,alpha=seg(t,0.8,0.92)); text(d,1000,555,"Earning is unlimited.",24,GOLD,True,alpha=seg(t,0.88,1.0))
+    cx,cy,rx,ry=640,375,440,185
+    def pos(u):
+        a=math.pi+2*math.pi*u; return cx+rx*math.cos(a),cy+ry*math.sin(a)
+    # ring
+    for k in range(240):
+        u=k/240; x,y=pos(u); circ(d,x,y,2.2,fill=mix((60,58,84),TEAL if u<0.5 else GOLD,0.55))
+    for u0 in (0.12,0.37,0.62,0.87):
+        x1,y1=pos(u0); x2,y2=pos(u0+0.02); ang=math.atan2(y2-y1,x2-x1)
+        col=TEAL if u0<0.5 else GOLD
+        d.polygon([P(x2+14*math.cos(ang),y2+14*math.sin(ang)),P(x2-8*math.cos(ang-1.5),y2-8*math.sin(ang-1.5)),P(x2-8*math.cos(ang+1.5),y2-8*math.sin(ang+1.5))],fill=col)
+    for k in range(10):
+        u=(t*0.7+k/10)%1.0; x,y=pos(u); gold=u>=0.5
+        circ(d,x,y,16 if gold else 12,fill=GOLD if gold else TEAL)
+    nodes=[(0.0,"Home","earns and receives"),(0.25,"Grocer and café","accept Basic Units"),(0.5,"Conversion gate","better work, better rate"),(0.75,"Creators and makers","earn ordinary money")]
+    for u,n1,n2 in nodes:
+        x,y=pos(u); rect(d,x-110,y-34,220,68,fill=(40,38,62),outline=TEAL if u<0.5 else GOLD,wd=3)
+        text(d,x,y-8,n1,20,INK,True); text(d,x,y+16,n2,15,MUTE)
+    text(d,640,335,"A loop, not a line",30,INK,True,alpha=seg(t,0.1,0.25))
+    text(d,640,372,"Basic Units expire monthly,",20,TEAL,False,alpha=seg(t,0.2,0.35)); text(d,640,398,"so they keep circulating",20,TEAL,False,alpha=seg(t,0.2,0.35))
+    text(d,640,445,"Survival is secure.",22,GOLD,True,alpha=seg(t,0.8,0.92)); text(d,640,475,"Earning is unlimited.",22,GOLD,True,alpha=seg(t,0.86,0.98))
+    text(d,640,95,"Money that flows round the community",30,INK,True,alpha=seg(t,0.02,0.15))
+    circ(d,60,640,10,fill=TEAL); text(d,80,640,"Basic Units",18,TEAL,True,anchor='lm')
+    circ(d,220,640,10,fill=GOLD); text(d,240,640,"Ordinary money",18,GOLD,True,anchor='lm')
 def sc_neighbourhood(d,t):
     cols,rows=6,3
     for r in range(rows):
