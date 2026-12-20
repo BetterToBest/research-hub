@@ -40,7 +40,7 @@ Different needs, planned together, with local choice kept at the centre.
 
 All of this has to be run in the open. The Citizens Internet Portal is a proposed digital platform for transparent participation: the place to see budgets, take part in votes, and hold the system to account.
 
-It is a research proposal, not a live voting system. Every rule in it is a proposal, with its reasoning published for anyone to examine.
+Every rule in it is a proposal, not a live voting system, with its reasoning published for anyone to examine.
 
 ## 7. How the layers fit
 

@@ -139,24 +139,15 @@ def sc_gears(d,t):
     p=seg(t,0.88,1.0)
     if 0<p<1:
         for k in range(2): circ(d,640,360,90+330*(p+k*0.2),outline=mix(GOLD,(28,27,46),min(1,p+k*0.2)),w=3)
-    for k in range(14):
-        a=GT*0.5+k*2*math.pi/14; rr=205+10*math.sin(GT+k); circ(d,640+rr*math.cos(a)*1.6,360+rr*math.sin(a)*0.55,3.5,fill=mix(GOLD,(28,27,46),0.3)); 
     text(d,640,95,"Separate problems..." if join<0.5 else "...or parts of one design?",34,GOLD if join>=0.5 else INK,True)
 def sc_building(d,t):
     x0,w=640,520; base,top=500,150
     glow(x0,330,260,(60,50,100),0.6)
     building(d,t)
-    # orbiting dots around the stack
-    for i,(nm,ab,c) in enumerate(LAYERS):
-        a=GT*0.9+i*2*math.pi/5; k=seg(t,0.15+i*0.14,0.3+i*0.14)
-        ox=x0+360*math.cos(a); oy=330+70*math.sin(a); z=0.6+0.4*math.sin(a)
-        glow(ox,oy,24,c,0.7*k); circ(d,ox,oy,9*z+3,fill=c)
     k=seg(t,0.0,0.15); text(d,640,95,"Guarantee the basics. Reward contribution.",32,INK,True,alpha=k)
     text(d,640,128,"A research proposal in five layers",20,MUTE,False,alpha=k)
     if t>0.2:
         p=seg(t,0.2,0.7); arrow(d,1090,500,1090,200,GOLD,4,p); text(d,1090,170,"contribution",20,GOLD,True)
-        for q in range(6):
-            yy=500-300*((GT*0.35+q/6)%1)*p; glow(1090+10*math.sin(q+GT),yy,16,GOLD,0.8*p)
     text(d,190,520,"basics",20,TEAL,True,alpha=seg(t,0.1,0.25)); arrow(d,190,500,190,300,TEAL,3,seg(t,0.1,0.3))
 def sc_coins(d,t):
     cx,cy,rx,ry=640,375,440,185
@@ -176,8 +167,7 @@ def sc_coins(d,t):
     for u,n1,n2 in nodes:
         x,y=pos(u); rect(d,x-110,y-34,220,68,fill=(40,38,62),outline=TEAL if u<0.5 else GOLD,wd=3)
         text(d,x,y-8,n1,20,INK,True); text(d,x,y+16,n2,15,MUTE)
-    text(d,640,335,"A loop, not a line",30,INK,True,alpha=seg(t,0.1,0.25))
-    text(d,640,372,"Basic Units expire monthly,",20,TEAL,False,alpha=seg(t,0.2,0.35)); text(d,640,398,"so they keep circulating",20,TEAL,False,alpha=seg(t,0.2,0.35))
+    text(d,640,345,"Basic Units expire monthly,",24,TEAL,True,alpha=seg(t,0.15,0.3)); text(d,640,378,"so they keep circulating",24,TEAL,True,alpha=seg(t,0.15,0.3))
     text(d,640,445,"Survival is secure.",22,GOLD,True,alpha=seg(t,0.8,0.92)); text(d,640,475,"Earning is unlimited.",22,GOLD,True,alpha=seg(t,0.86,0.98))
     text(d,640,95,"Money that flows round the community",30,INK,True,alpha=seg(t,0.02,0.15))
     circ(d,60,640,10,fill=TEAL); text(d,80,640,"Basic Units",18,TEAL,True,anchor='lm')
@@ -197,15 +187,6 @@ def sc_neighbourhood(d,t):
             elif ident==(1,4): ic_house(d,x+60,y+36,26,(14,40,40)); text(d,x+60,y+74,"Public Trust",12,(10,30,30),True); text(d,x+60,y+89,"Housing",12,(10,30,30),True)
             else:
                 (ic_house if (r+c)%2 else ic_shop)(d,x+60,y+40,18,(86,84,112)); text(d,x+60,y+80,"private",13,MUTE)
-    # circulating loop between grocer and housing
-    g=seg(t,0.35,0.6)
-    ax,ay,bx,by=ox+1*150+60,oy+140+50,ox+4*150+60,oy+140+50
-    for k in range(60):
-        u=k/60; a=math.pi*2*u; x=(ax+bx)/2+(bx-ax)/2*math.cos(a); y=(ay+by)/2+(115)*math.sin(a)
-        circ(d,x,y,2,fill=mix((46,44,70),TEAL,0.7*g))
-    for k in range(7):
-        a=GT*1.1+k*2*math.pi/7; x=(ax+bx)/2+(bx-ax)/2*math.cos(a); y=(ay+by)/2+115*math.sin(a)
-        glow(x,y,16,TEAL,0.9*g); circ(d,x,y,6,fill=TEAL if g>0 else MUTE)
     # equity trees growing
     gg=seg(t,0.5,1.0)
     for k in range(4):
@@ -225,17 +206,6 @@ def sc_zones(d,t):
             glow(X+Wd/2,Y+Hd/2,max(Wd,Hd)*0.5,c,0.35*k)
             rect(d,X,Y,Wd,Hd,fill=mix((28,27,46),c,0.62*k),r=14)
             fn(d,X+Wd/2,Y+Hd/2-14,26*zoom,mix(c,(255,255,255),0.6)); text(d,X+Wd/2,Y+Hd/2+36*zoom,nm,22,(16,16,26),True,alpha=k,bgc=c)
-    p=seg(t,0.5,0.8)
-    order=[0,1,2,3,5,4]; pts=[cen[i] for i in order]+[cen[0]]
-    if p>0:
-        for a,b in zip(pts[:-1],pts[1:]): d.line([P(*a),P(*b)],fill=mix((28,27,46),INK,0.45*p),width=int(3*S))
-        L=[math.dist(a,b) for a,b in zip(pts[:-1],pts[1:])]; T0=sum(L)
-        for k in range(8):
-            u=((GT*0.12+k/8)%1)*T0; acc=0
-            for (a,b),l in zip(zip(pts[:-1],pts[1:]),L):
-                if u<=acc+l:
-                    q=(u-acc)/l; x=a[0]+(b[0]-a[0])*q; y=a[1]+(b[1]-a[1])*q; glow(x,y,16,GOLD,0.9*p); circ(d,x,y,6,fill=GOLD); break
-                acc+=l
     text(d,640,90,"Different ways of living, planned together",30,INK,True)
     text(d,640,650,"Local choice at the centre",24,GOLD,True,alpha=seg(t,0.7,0.9))
 def sc_ledger(d,t):
@@ -263,10 +233,10 @@ def sc_ledger(d,t):
     text(d,640,95,"Run in the open",32,INK,True)
     text(d,640,665,"A research proposal, not a live voting system",26,GOLD,True,alpha=seg(t,0.6,0.8))
 def sc_fit(d,t):
-    cx,cy,R=640,385,190
+    cx,cy,R=640,385,205
     nodes=[]
     for i,(nm,ab,c) in enumerate(LAYERS):
-        a=-math.pi/2+i*2*math.pi/5; nodes.append((cx+R*1.35*math.cos(a),cy+R*math.sin(a),nm,ab,c))
+        a=-math.pi/2+i*2*math.pi/5; nodes.append((cx+R*math.cos(a),cy+R*math.sin(a),nm,ab,c))
     k0=seg(t,0.03,0.2)
     glow(cx,cy,200,(70,60,110),0.5)
     # chords (support between all layers)
@@ -280,9 +250,6 @@ def sc_fit(d,t):
     for i in range(5):
         a,b=nodes[i],nodes[(i+1)%5]
         d.line([P(a[0],a[1]),P(a[0]+(b[0]-a[0])*ring,a[1]+(b[1]-a[1])*ring)],fill=mix((28,27,46),nodes[i][4],0.8),width=int(5*S))
-    for k in range(10):
-        u=((GT*0.16+k/10)%1)*5; i=int(u)%5; q=u-int(u); a,b=nodes[i],nodes[(i+1)%5]
-        x=a[0]+(b[0]-a[0])*q; y=a[1]+(b[1]-a[1])*q; c=mix(a[4],b[4],q); glow(x,y,15,c,0.9*ring); circ(d,x,y,6,fill=c)
     for i,(x,y,nm,ab,c) in enumerate(nodes):
         k=seg(t,0.05+i*0.06,0.18+i*0.06)
         glow(x,y,70,c,0.45*k); rect(d,x-92,y-30,184,60,fill=mix((28,27,46),c,0.85*k),r=30)
@@ -301,7 +268,6 @@ def sc_end(d,t):
     for k in range(4):
         r=70+k*34; a=GT*(0.25+0.1*k)*(1 if k%2 else -1)
         d.arc([P(cx-r*1.0,cy-r*0.9)[0],P(cx-r,cy-r*0.9)[1],P(cx+r,cy+r*0.9)[0],P(cx+r,cy+r*0.9)[1]],math.degrees(a),math.degrees(a)+240,fill=mix((28,27,46),GOLD,0.5-0.08*k),width=int(2*S))
-        x=cx+r*math.cos(a); y=cy+r*0.9*math.sin(a); glow(x,y,16,GOLD,0.8); circ(d,x,y,5,fill=GOLD)
     glow(cx,cy,120,GOLD,0.18)
     text(d,640,215,"Better To Best",46,GOLD,True,alpha=seg(t,0.05,0.2)); text(d,640,262,"Research Hub",34,GOLD,True,alpha=seg(t,0.08,0.22))
     text(d,640,400,"bettertobest.github.io/research-hub",30,INK,True,alpha=seg(t,0.15,0.3))
