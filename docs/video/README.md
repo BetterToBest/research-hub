@@ -6,4 +6,4 @@
 
 Visuals: original animation made for this video; no stock footage or third-party media.
 
-Narration: an AI voice, Kokoro-82M (voice `af_bella`, American English), run with ONNX Runtime from the onnx-community/Kokoro-82M-ONNX files. Kokoro's model weights are released under the Apache 2.0 licence, which permits public and commercial use. The narration is synthetic speech and the video says so.
+Narration: an AI voice, Kokoro-82M (voice `af_bella`, American English), run with ONNX Runtime from the onnx-community/Kokoro-82M-ONNX files. Kokoro's model weights are released under the Apache 2.0 licence, which permits public and commercial use. The narration is synthetic speech.
