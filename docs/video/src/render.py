@@ -9,8 +9,13 @@ F="/usr/share/fonts/truetype/dejavu/"
 def font(sz,b=False): return ImageFont.truetype(F+("DejaVuSans-Bold.ttf" if b else "DejaVuSans.ttf"),int(sz*S))
 sc=json.load(open('scenes.json'))
 def words(t): return len(t.split())
-def sdur(s): return max(4,round(words(s['narration'])/2.33))+1.5
-durs=[sdur(s) for s in sc]
+import os
+TIM=json.load(open('timing.json')) if os.path.exists('timing.json') else None
+LEAD,GAP,TAIL=0.7,0.45,1.3
+def sdur(s,i=None):
+    if TIM and i is not None: return LEAD+sum(x['dur'] for x in TIM[i])+GAP*(len(TIM[i])-1)+TAIL
+    return max(4,round(words(s['narration'])/2.33))+1.5
+durs=[sdur(s,i) for i,s in enumerate(sc)]
 starts=[0]
 for d in durs: starts.append(starts[-1]+d)
 TOTAL=starts[-1]
@@ -19,6 +24,10 @@ def seg(t,a,b): return ease((t-a)/(b-a))
 def mix(c1,c2,k): return tuple(int(c1[i]+(c2[i]-c1[i])*k) for i in range(3))
 def sentences(n): return [x.strip() for x in re.split(r'(?<=[.:?!])\s+|\n+',n) if x.strip()]
 def caps(i):
+    if TIM:
+        t=starts[i]+LEAD; out=[]
+        for x in TIM[i]: out.append((t,t+x['dur'],x['text'])); t+=x['dur']+GAP
+        return out
     ss=sentences(sc[i]['narration']); tot=sum(len(x) for x in ss); t=starts[i]+0.4; avail=durs[i]-1.0; out=[]
     for x in ss:
         d=avail*len(x)/tot; out.append((t,t+d,x)); t+=d
@@ -181,7 +190,7 @@ def frame(fi):
     fade=min(1,t*20)*min(1,(1-t)*20)
     # lower third title
     text(d,40,40,f"{i+1}/{len(sc)}  {sc[i]['title']}",18,MUTE,anchor='lm',alpha=min(1,t*8))
-    for (a,b,s) in CAPS:
+    for (a,b,s) in (CAPS if not os.environ.get('NOCAP') else []):
         if a<=T<b:
             ls=wrap(s); h=len(ls)*34+20
             d.rectangle([0,(H-h-24)*S,W*S,(H-24+10)*S],fill=(10,10,18))

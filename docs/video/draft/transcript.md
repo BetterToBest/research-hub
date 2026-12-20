@@ -1,4 +1,6 @@
-# Transcript: explainer video (draft, silent)
+# Transcript: explainer video
+
+Narration by an AI voice. Captions are in explainer.vtt.
 
 ## 1. The problem
 
