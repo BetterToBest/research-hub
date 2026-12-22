@@ -40,6 +40,24 @@ def avalanche(pool):
     return {"months": month, "years": round(month / 12, 2), "interest": round(interest),
             "retired_in_month": done}
 
+def own_with_extra(extra):
+    """Each household pays its own payment plus `extra` on its own mortgage; nothing is pooled."""
+    res = {}
+    interest = 0.0
+    for n, p, r, m in LOANS:
+        b, i, mo = p, r / 12, 0
+        while b > 0.005:
+            mo += 1; x = b * i; interest += x; b += x; b -= min(b, m + extra)
+        res[n] = round(mo / 12, 2)
+    return {"years": res, "interest": round(interest)}
+
+def refinance(rate, pay):
+    """All $910,000 refinanced into one loan at `rate`, paid `pay` a month. Closing costs are not included."""
+    b, i, mo, tot = sum(p for _, p, _, _ in LOANS), rate / 12, 0, 0.0
+    while b > 0.005 and mo < 1200:
+        mo += 1; x = b * i; tot += x; b += x; b -= min(b, pay)
+    return {"years": round(mo / 12, 2), "interest": round(tot)}
+
 def main():
     pool = sum(m for *_, m in LOANS)
     own = {n: round(own_years(p, r, m), 2) for n, p, r, m in LOANS}
@@ -57,6 +75,9 @@ def main():
         "interest_saved_by_pooling": round(own_interest) - base["interest"],
         "monthly_pool_needed_for_10_years": need,
         "pooled_at_that_pool": avalanche(need),
+        "extra_3200_a_month": {**avalanche(pool + 3200), "interest_saved": round(own_interest) - avalanche(pool + 3200)["interest"]},
+        "each_household_640_extra_alone": {**own_with_extra(640), "interest_saved": round(own_interest) - own_with_extra(640)["interest"]},
+        "refinance_all_into_one_loan": {f"{int(r*100)}%": {"no_extra": refinance(r, pool), "extra_2000": refinance(r, pool + 2000)} for r in (0.03, 0.04, 0.05)},
     }
     text = json.dumps(out, indent=1) + "\n"
     path = ROOT / "data" / "housing-examples.json"

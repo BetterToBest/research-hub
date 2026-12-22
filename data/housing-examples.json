@@ -69,5 +69,61 @@
    "D": 106,
    "B": 120
   }
+ },
+ "extra_3200_a_month": {
+  "months": 120,
+  "years": 10.0,
+  "interest": 312553,
+  "retired_in_month": {
+   "C": 39,
+   "E": 66,
+   "A": 88,
+   "D": 106,
+   "B": 120
+  },
+  "interest_saved": 323793
+ },
+ "each_household_640_extra_alone": {
+  "years": {
+   "A": 10.08,
+   "B": 10.83,
+   "C": 9.42,
+   "D": 10.58,
+   "E": 9.33
+  },
+  "interest": 325002,
+  "interest_saved": 311344
+ },
+ "refinance_all_into_one_loan": {
+  "3%": {
+   "no_extra": {
+    "years": 13.08,
+    "interest": 190140
+   },
+   "extra_2000": {
+    "years": 9.67,
+    "interest": 139392
+   }
+  },
+  "4%": {
+   "no_extra": {
+    "years": 14.17,
+    "interest": 281829
+   },
+   "extra_2000": {
+    "years": 10.25,
+    "interest": 200198
+   }
+  },
+  "5%": {
+   "no_extra": {
+    "years": 15.5,
+    "interest": 398628
+   },
+   "extra_2000": {
+    "years": 10.92,
+    "interest": 271749
+   }
+  }
  }
 }
