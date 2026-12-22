@@ -58,6 +58,17 @@ def refinance(rate, pay):
         mo += 1; x = b * i; tot += x; b += x; b -= min(b, pay)
     return {"years": round(mo / 12, 2), "interest": round(tot)}
 
+def extra_table():
+    """Pooled avalanche with `x` added per household per month (x is the same for each of the five)."""
+    pool = sum(m for *_, m in LOANS)
+    own_interest = sum(m * own_years(p, r, m) * 12 - p for n, p, r, m in LOANS)
+    rows = []
+    for x in (0, 100, 200, 300, 400, 500, 640, 800, 1000):
+        a = avalanche(pool + 5 * x)
+        rows.append({"extra_per_household": x, "years": a["years"], "interest": a["interest"],
+                     "interest_saved": round(own_interest) - a["interest"]})
+    return rows
+
 def main():
     pool = sum(m for *_, m in LOANS)
     own = {n: round(own_years(p, r, m), 2) for n, p, r, m in LOANS}
@@ -77,6 +88,7 @@ def main():
         "pooled_at_that_pool": avalanche(need),
         "extra_3200_a_month": {**avalanche(pool + 3200), "interest_saved": round(own_interest) - avalanche(pool + 3200)["interest"]},
         "each_household_640_extra_alone": {**own_with_extra(640), "interest_saved": round(own_interest) - own_with_extra(640)["interest"]},
+        "extra_per_household_table": extra_table(),
         "refinance_all_into_one_loan": {f"{int(r*100)}%": {"no_extra": refinance(r, pool), "extra_2000": refinance(r, pool + 2000)} for r in (0.03, 0.04, 0.05)},
     }
     text = json.dumps(out, indent=1) + "\n"

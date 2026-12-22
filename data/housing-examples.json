@@ -94,6 +94,62 @@
   "interest": 325002,
   "interest_saved": 311344
  },
+ "extra_per_household_table": [
+  {
+   "extra_per_household": 0,
+   "years": 18.33,
+   "interest": 635444,
+   "interest_saved": 902
+  },
+  {
+   "extra_per_household": 100,
+   "years": 16.08,
+   "interest": 540336,
+   "interest_saved": 96010
+  },
+  {
+   "extra_per_household": 200,
+   "years": 14.33,
+   "interest": 473525,
+   "interest_saved": 162821
+  },
+  {
+   "extra_per_household": 300,
+   "years": 13.0,
+   "interest": 422783,
+   "interest_saved": 213563
+  },
+  {
+   "extra_per_household": 400,
+   "years": 11.92,
+   "interest": 382550,
+   "interest_saved": 253796
+  },
+  {
+   "extra_per_household": 500,
+   "years": 11.0,
+   "interest": 349700,
+   "interest_saved": 286646
+  },
+  {
+   "extra_per_household": 640,
+   "years": 10.0,
+   "interest": 312553,
+   "interest_saved": 323793
+  },
+  {
+   "extra_per_household": 800,
+   "years": 9.0,
+   "interest": 279026,
+   "interest_saved": 357320
+  },
+  {
+   "extra_per_household": 1000,
+   "years": 8.0,
+   "interest": 246294,
+   "interest_saved": 390052
+  }
+ ],
  "refinance_all_into_one_loan": {
   "3%": {
    "no_extra": {
