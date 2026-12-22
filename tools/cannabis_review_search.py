@@ -53,6 +53,19 @@ def fetch(ids):
         pt = [x.text for x in a.findall('.//PublicationType')]
         out.append({'pmid': pm, 'title': title, 'journal': j, 'year': y, 'authors': au, 'doi': doi, 'types': pt, 'abstract': ab})
     return out
+if '--amend2' in sys.argv:   # amendment 2: title-focused terms, five records, five topics (see protocol.md)
+    A2 = {'opioid use': '(opioid*[ti] OR overdose[ti] OR analgesic*[ti])',
+          'chemotherapy nausea': '(nausea[ti] OR vomiting[ti] OR emesis[ti] OR antiemetic*[ti])',
+          'cannabis use disorder risk': '(dependence[ti] OR addiction[ti] OR "use disorder"[ti] OR "problematic use"[ti] OR risk[ti])',
+          'psychosis risk': '(psychosis[ti] OR psychotic[ti] OR schizophrenia[ti])',
+          'driving': '(driving[ti] OR "motor vehicle"[ti] OR crash*[ti] OR collision*[ti])'}
+    out = {'run_date': datetime.date.today().isoformat(), 'conditions': {}}
+    for name, cq in A2.items():
+        q = f'{AGENT} AND {DESIGN} AND {DATES} AND {cq} AND hasabstract'
+        n, ids = search(q, 5)
+        out['conditions'][name] = {'query': q, 'matching_records': n, 'selected': fetch(ids) if ids else []}
+    (OUT / 'search-results-amendment2.json').write_text(json.dumps(out, indent=1, ensure_ascii=False) + '\n')
+    print({k: v['matching_records'] for k, v in out['conditions'].items()}); sys.exit(0)
 res = {'run_date': datetime.date.today().isoformat(), 'base_query': f'{AGENT} AND {DESIGN} AND {DATES}', 'conditions': {}}
 res['total_reviews_2018_2026'] = search(res['base_query'], 1)[0]
 for name, cq in CONDITIONS.items():
