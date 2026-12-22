@@ -333,7 +333,7 @@
         <p>π<sub>N,t</sub> = α<sub>N</sub> × (ΔP<sub>convert,t</sub> + ΔP<sub>N,t</sub>)/GDP<sub>N,t-1</sub> - β<sub>N</sub> × ΔY<sub>N,t</sub></p>
 
         <h3>4.2 Equilibrium Conditions</h3>
-        <p>In equilibrium, the dual-currency system reaches a steady state where:</p>
+        <p>In equilibrium, the dual-currency system reaches a steady state (which requires a recurring withdrawal of money; see section 4.3) where:</p>
 
         <ol>
             <li>Basic unit distribution equals expiration: B<sub>distributed,t</sub> = B<sub>expired,t</sub></li>
@@ -345,14 +345,14 @@
         <p>R* = argmin{π<sub>E</sub>(R) + λπ<sub>N</sub>(R)} subject to welfare constraints</p>
 
         <h3>4.3 Stability Analysis</h3>
-        <p>We examine local stability around the equilibrium using a linearized system:</p>
-
-        <p>The system exhibits stable dynamics when the Jacobian eigenvalues have negative real parts. Our analysis shows stability requires:</p>
+        <p>Appendix A.2 defines a small system for the money in circulation and the prices of essential and non-essential goods, and examines its local stability. Three results follow from it:</p>
         <ul>
-            <li>Moderate price elasticities in essential sectors (α<sub>E</sub> < 0.3)</li>
-            <li>Effective octave capacity constraints (Ō<sub>j</sub> < 10 for most industries)</li>
-            <li>Responsive supply elasticities (β<sub>E</sub>, β<sub>N</sub> > 0.1)</li>
+            <li><strong>With a recurring withdrawal of money, binding caps give a stable steady state.</strong> Each period some share &delta; of the money in circulation must be taken back. A binding cap then fixes the converted payout, so a rise in prices cannot feed back into more new money.</li>
+            <li><strong>Without any withdrawal there is no steady state.</strong> Under the money equation of section 3.4 alone, binding caps make money grow by the same amount every period, without limit.</li>
+            <li><strong>Where the caps do not bind, stability is conditional.</strong> It holds only if withdrawal is strong enough to outweigh the extra conversion that higher prices draw out.</li>
         </ul>
+        <p>The octave caps are therefore one of two policy settings that stability depends on. The other is how much money is withdrawn each period, which this paper does not specify and which a community would need to choose.</p>
+        <p><em>Note (Dec 22, 2026):</em> an earlier version listed three numerical requirements here (&alpha;<sub>E</sub> below 0.3, Ō<sub>j</sub> below 10 for most industries, &beta;<sub>E</sub> and &beta;<sub>N</sub> above 0.1). No derivation of them was found, and the system in Appendix A.2 does not produce them.</p>
     </section>
 
     <section>
@@ -562,9 +562,31 @@
         <p>This is a sector-level, partial-equilibrium result. Capacity constraints alone do not make Z strictly decreasing; that is an assumption on demand and supply. The theorem does not show that the basic-unit and primary-currency markets clear together, which would need a general-equilibrium argument this paper does not make. An earlier version stated it for "the dual-currency system" as a whole.</p>
 
         <h3>A.2 Stability Analysis</h3>
-        <p><strong>Theorem 2:</strong> The equilibrium is locally stable when octave capacity constraints are binding.</p>
+        <p><strong>The system.</strong> Time is counted in periods t. Three quantities change: the primary currency in circulation M<sub>t</sub>, the price of essentials p<sub>E,t</sub> and the price of non-essentials p<sub>N,t</sub>. Unspent basic units expire each period, so they carry nothing forward.</p>
+        <p>M<sub>t+1</sub> = (1 − δ) M<sub>t</sub> + K<sub>t</sub></p>
+        <p>p<sub>E,t+1</sub> = p<sub>E,t</sub> + κ<sub>E</sub> [ (θ v M<sub>t</sub> + S) / Y<sub>E</sub> − p<sub>E,t</sub> ]</p>
+        <p>p<sub>N,t+1</sub> = p<sub>N,t</sub> + κ<sub>N</sub> [ (1 − θ) v M<sub>t</sub> / Y<sub>N</sub> − p<sub>N,t</sub> ]</p>
+        <p>K<sub>t</sub> = Σ<sub>i</sub> r<sub>i</sub> min(C<sub>i</sub>, b<sub>i,t</sub>)</p>
+        <p>Where:</p>
+        <ul>
+            <li>K<sub>t</sub> is the converted payout of section 3.3. C<sub>i</sub> is person i's capacity, b<sub>i,t</sub> the units they offer for conversion, and r<sub>i</sub> = (1 − τ<sub>i</sub>) R<sub>i</sub> Q<sub>i</sub> their rate after any conversion fee τ<sub>i</sub> &lt; 1. The offers depend continuously on M<sub>t</sub> and the two prices.</li>
+            <li>δ is the share of money withdrawn each period, 0 ≤ δ ≤ 1. Section 3.4 is the case δ = 0.</li>
+            <li>v is the velocity of money and θ the share of primary-currency spending that goes to essentials, with v &gt; 0 and 0 &lt; θ &lt; 1. S is the spending in basic units, and Y<sub>E</sub> and Y<sub>N</sub> are output in each sector.</li>
+            <li>κ<sub>E</sub> and κ<sub>N</sub>, each above 0 and at most 1, are the share of the gap each price closes in a period between its present level and the level that spending implies.</li>
+        </ul>
+        <p>Modelling assumptions: S, Y<sub>E</sub>, Y<sub>N</sub>, v, θ and the capacities C<sub>i</sub> are constant, and each price responds only to spending in its own sector. The withdrawal δ is an addition; the paper's design does not specify one.</p>
 
-        <p><strong>Proof:</strong> The Jacobian matrix of the linearized system around equilibrium has eigenvalues with negative real parts when capacity constraints create sufficient friction in the conversion process. Specifically, when ∂C/∂O is sufficiently small due to octave limits, the system exhibits stable dynamics. □</p>
+        <p><strong>Theorem 2 (stability with binding caps).</strong> Let K̄ = Σ r<sub>i</sub> C<sub>i</sub> &gt; 0, summed over the people who convert.</p>
+        <p>(a) Let 0 &lt; δ ≤ 1. Take M* = K̄/δ, p<sub>E</sub>* = (θ v M* + S)/Y<sub>E</sub> and p<sub>N</sub>* = (1 − θ) v M*/Y<sub>N</sub>. If at this point every person who converts offers more than their capacity, and everyone else offers nothing at it and near it, then it is a steady state and it is locally asymptotically stable.</p>
+        <p>(b) If δ = 0, no steady state with binding caps exists. For as long as the caps bind, M<sub>t</sub> rises by K̄ every period.</p>
+        <p>(c) Suppose instead that no cap binds near a steady state, and that the payout there is a differentiable function of the price of essentials only, with slope g ≥ 0. With 0 &lt; δ ≤ 1, the steady state is locally asymptotically stable if g θ v / Y<sub>E</sub> &lt; δ, and unstable if g θ v / Y<sub>E</sub> &gt; δ.</p>
+
+        <p><strong>Proof.</strong> (a) At the point named, min(C<sub>i</sub>, b<sub>i</sub>) = C<sub>i</sub> for everyone who converts, so K = K̄ and the three equations return the same values: it is a steady state. The offers are continuous and strictly above capacity there, so the caps still bind throughout some neighbourhood, and K<sub>t</sub> = K̄ is constant in it. The system there is linear, and its Jacobian is triangular when the variables are ordered M, p<sub>E</sub>, p<sub>N</sub>, because neither price enters the money equation. Its eigenvalues are 1 − δ, 1 − κ<sub>E</sub> and 1 − κ<sub>N</sub>. All lie in [0, 1), so the steady state is locally asymptotically stable.</p>
+        <p>(b) With δ = 0 and binding caps, M<sub>t+1</sub> − M<sub>t</sub> = K̄ &gt; 0, so M is never constant.</p>
+        <p>(c) The price p<sub>N</sub> does not affect the other two variables and contributes the eigenvalue 1 − κ<sub>N</sub>, which lies in [0, 1). Write a = θ v/Y<sub>E</sub>. The other two eigenvalues are the roots of f(λ) = (λ − 1 + δ)(λ − 1 + κ<sub>E</sub>) − g a κ<sub>E</sub>. Its discriminant is (δ − κ<sub>E</sub>)² + 4 g a κ<sub>E</sub> ≥ 0, so both roots are real. They average 1 − (δ + κ<sub>E</sub>)/2, which is at least 0 and below 1. Also f(1) = κ<sub>E</sub>(δ − g a). If g a &lt; δ, then f(1) &gt; 0, so 1 lies outside the interval between the roots. As their average is below 1, both roots are below 1. As their sum is not negative, both are above −1. If g a &gt; δ, then f(1) &lt; 0, so one root is above 1. □</p>
+
+        <p><strong>What this means for policy.</strong> Binding caps help because they set the feedback g to zero. They are not enough alone: some money must also be withdrawn each period. Nor are they strictly needed, since stability also holds without them when withdrawal outweighs the feedback. A conversion fee below 100% lowers K̄, and so lowers the steady-state level of money and prices while the caps still bind, but by itself it does not create a steady state, because part (b) holds for any such fee.</p>
+        <p><strong>What this does not show.</strong> The result is local, and it concerns price levels, not poverty or welfare. It does not say how large δ should be or where the money would be withdrawn. It also assumes that basic-unit spending and capacities are fixed in money terms. The Compassionism Simulation raises basic units with prices once inflation passes 5% a year; the theorem does not cover that case. An earlier version stated that the equilibrium is stable whenever the caps bind, without defining the system; part (b) shows that this is not true of the money equation in section 3.4.</p>
 
         <h3>A.3 Welfare Optimization</h3>
         <p><strong>Theorem 3:</strong> CCO achieves higher social welfare than traditional UBI for inflation-averse populations.</p>
