@@ -276,7 +276,7 @@ REVIEW = [
     (r"drug-policy-reform", r".", NONE, "projection", "remove", "", "", "25-year costs, savings, net values, break-even and ROI with no model or valuation published (B044, B008)"),
 
     # ---- pth-independent-financing, revised Dec 22, 2026 (S25): rules for the new text come first
-    (r"pth-independent-financing", r"Thaden", EXT, "fact", "keep", "Thaden (2010, 2011), Lincoln Institute working papers, opened by the provenance thread", "opened (other thread)", "self-reported CLT data; compared with a national average"),
+    (r"pth-independent-financing", r"Thaden|land-trust mortgages|5\.9 times", EXT, "fact", "keep", "Thaden (2010, 2011), Lincoln Institute working papers, opened by the provenance thread", "opened (other thread)", "self-reported CLT data; compared with a national average"),
     (r"pth-independent-financing", r"Could a group get a better rate|can result in lower interest rates", EXT, "fact", "correct", "Urban Land magazine, Independent Housing Cooperatives; lender pages (selectcommercial.com, capitallendingnews.com)", "found by search, not opened; lender marketing", "open the article; get lender quotes"),
     (r"pth-independent-financing", r"Trade-offs for a charter|^2\.3 .*¦ (?:Shared liability|Closing costs|Losing a lower|Lender and structure|Term and flexibility)|These trade-offs", PAR, "specification", "keep", "the paper's discussion of refinancing trade-offs (general considerations)", "", "no calculation"),
     (r"pth-independent-financing", r"2003 Canadian federal audit", EXT, "fact", "correct", "CMHC audit of co-operative housing programs, 2003 (publications.gc.ca, NH15-418-2003E.pdf)", "found by search, not opened (publications.gc.ca blocked)", "open the audit and confirm the 14%"),
