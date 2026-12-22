@@ -1,0 +1,73 @@
+{
+ "inputs": [
+  {
+   "homeowner": "A",
+   "balance": 180000,
+   "rate": 0.065,
+   "payment": 1400
+  },
+  {
+   "homeowner": "B",
+   "balance": 220000,
+   "rate": 0.058,
+   "payment": 1650
+  },
+  {
+   "homeowner": "C",
+   "balance": 150000,
+   "rate": 0.072,
+   "payment": 1200
+  },
+  {
+   "homeowner": "D",
+   "balance": 200000,
+   "rate": 0.06,
+   "payment": 1500
+  },
+  {
+   "homeowner": "E",
+   "balance": 160000,
+   "rate": 0.068,
+   "payment": 1300
+  }
+ ],
+ "pooled_monthly_payment": 7050,
+ "pooled_annual_payment": 84600,
+ "own_payoff_years": {
+  "A": 18.39,
+  "B": 17.87,
+  "C": 19.31,
+  "D": 18.36,
+  "E": 17.63
+ },
+ "own_payoff_mean_years": 18.31,
+ "own_payoff_last_years": 19.31,
+ "own_total_interest": 636346,
+ "simple_mean_rate": 0.0646,
+ "pooled_avalanche": {
+  "months": 220,
+  "years": 18.33,
+  "interest": 635444,
+  "retired_in_month": {
+   "E": 212,
+   "B": 215,
+   "A": 219,
+   "C": 219,
+   "D": 220
+  }
+ },
+ "interest_saved_by_pooling": 902,
+ "monthly_pool_needed_for_10_years": 10250,
+ "pooled_at_that_pool": {
+  "months": 120,
+  "years": 10.0,
+  "interest": 312553,
+  "retired_in_month": {
+   "C": 39,
+   "E": 66,
+   "A": 88,
+   "D": 106,
+   "B": 120
+  }
+ }
+}
