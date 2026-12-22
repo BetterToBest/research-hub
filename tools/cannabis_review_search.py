@@ -5,7 +5,11 @@ Usage: python3 tools/cannabis_review_search.py   (needs eutils.ncbi.nlm.nih.gov;
 import json, time, urllib.request, urllib.parse, re, pathlib, xml.etree.ElementTree as ET, datetime
 OUT = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'cannabis-evidence'
 BASE = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/'
-AGENT = '(cannabis OR cannabinoids OR cannabidiol OR dronabinol OR nabilone OR nabiximols OR marijuana)[Title/Abstract]'
+import sys
+V2 = '--v1' not in sys.argv   # amendment 1 (Dec 22, 2026): cannabis terms must be in the title
+TERMS = ['cannabis','cannabinoids','cannabinoid','cannabidiol','dronabinol','nabilone','nabiximols','marijuana']
+TAG = 'ti' if V2 else 'tiab'
+AGENT = '(' + ' OR '.join(f'{t}[{TAG}]' for t in TERMS) + ')'
 DESIGN = '(systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti])'
 DATES = '("2018/01/01"[dp] : "2026/12/31"[dp])'
 CONDITIONS = {  # fixed in advance
@@ -55,5 +59,5 @@ for name, cq in CONDITIONS.items():
     q = f'{AGENT} AND {DESIGN} AND {DATES} AND {cq} AND hasabstract'
     n, ids = search(q, PER)
     res['conditions'][name] = {'query': q, 'matching_records': n, 'selected': fetch(ids) if ids else []}
-(OUT / 'search-results.json').write_text(json.dumps(res, indent=1, ensure_ascii=False) + '\n')
+(OUT / ('search-results.json' if V2 else 'search-results-v1.json')).write_text(json.dumps(res, indent=1, ensure_ascii=False) + '\n')
 print(res['total_reviews_2018_2026'], {k: v['matching_records'] for k, v in res['conditions'].items()})
