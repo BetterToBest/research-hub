@@ -1,0 +1,185 @@
+{
+ "inputs": [
+  {
+   "homeowner": "A",
+   "balance": 180000,
+   "rate": 0.065,
+   "payment": 1400
+  },
+  {
+   "homeowner": "B",
+   "balance": 220000,
+   "rate": 0.058,
+   "payment": 1650
+  },
+  {
+   "homeowner": "C",
+   "balance": 150000,
+   "rate": 0.072,
+   "payment": 1200
+  },
+  {
+   "homeowner": "D",
+   "balance": 200000,
+   "rate": 0.06,
+   "payment": 1500
+  },
+  {
+   "homeowner": "E",
+   "balance": 160000,
+   "rate": 0.068,
+   "payment": 1300
+  }
+ ],
+ "pooled_monthly_payment": 7050,
+ "pooled_annual_payment": 84600,
+ "own_payoff_years": {
+  "A": 18.39,
+  "B": 17.87,
+  "C": 19.31,
+  "D": 18.36,
+  "E": 17.63
+ },
+ "own_payoff_mean_years": 18.31,
+ "own_payoff_last_years": 19.31,
+ "own_total_interest": 636346,
+ "simple_mean_rate": 0.0646,
+ "pooled_avalanche": {
+  "months": 220,
+  "years": 18.33,
+  "interest": 635444,
+  "retired_in_month": {
+   "E": 212,
+   "B": 215,
+   "A": 219,
+   "C": 219,
+   "D": 220
+  }
+ },
+ "interest_saved_by_pooling": 902,
+ "monthly_pool_needed_for_10_years": 10250,
+ "pooled_at_that_pool": {
+  "months": 120,
+  "years": 10.0,
+  "interest": 312553,
+  "retired_in_month": {
+   "C": 39,
+   "E": 66,
+   "A": 88,
+   "D": 106,
+   "B": 120
+  }
+ },
+ "extra_3200_a_month": {
+  "months": 120,
+  "years": 10.0,
+  "interest": 312553,
+  "retired_in_month": {
+   "C": 39,
+   "E": 66,
+   "A": 88,
+   "D": 106,
+   "B": 120
+  },
+  "interest_saved": 323793
+ },
+ "each_household_640_extra_alone": {
+  "years": {
+   "A": 10.08,
+   "B": 10.83,
+   "C": 9.42,
+   "D": 10.58,
+   "E": 9.33
+  },
+  "interest": 325002,
+  "interest_saved": 311344
+ },
+ "extra_per_household_table": [
+  {
+   "extra_per_household": 0,
+   "years": 18.33,
+   "interest": 635444,
+   "interest_saved": 902
+  },
+  {
+   "extra_per_household": 100,
+   "years": 16.08,
+   "interest": 540336,
+   "interest_saved": 96010
+  },
+  {
+   "extra_per_household": 200,
+   "years": 14.33,
+   "interest": 473525,
+   "interest_saved": 162821
+  },
+  {
+   "extra_per_household": 300,
+   "years": 13.0,
+   "interest": 422783,
+   "interest_saved": 213563
+  },
+  {
+   "extra_per_household": 400,
+   "years": 11.92,
+   "interest": 382550,
+   "interest_saved": 253796
+  },
+  {
+   "extra_per_household": 500,
+   "years": 11.0,
+   "interest": 349700,
+   "interest_saved": 286646
+  },
+  {
+   "extra_per_household": 640,
+   "years": 10.0,
+   "interest": 312553,
+   "interest_saved": 323793
+  },
+  {
+   "extra_per_household": 800,
+   "years": 9.0,
+   "interest": 279026,
+   "interest_saved": 357320
+  },
+  {
+   "extra_per_household": 1000,
+   "years": 8.0,
+   "interest": 246294,
+   "interest_saved": 390052
+  }
+ ],
+ "refinance_all_into_one_loan": {
+  "3%": {
+   "no_extra": {
+    "years": 13.08,
+    "interest": 190140
+   },
+   "extra_2000": {
+    "years": 9.67,
+    "interest": 139392
+   }
+  },
+  "4%": {
+   "no_extra": {
+    "years": 14.17,
+    "interest": 281829
+   },
+   "extra_2000": {
+    "years": 10.25,
+    "interest": 200198
+   }
+  },
+  "5%": {
+   "no_extra": {
+    "years": 15.5,
+    "interest": 398628
+   },
+   "extra_2000": {
+    "years": 10.92,
+    "interest": 271749
+   }
+  }
+ }
+}
