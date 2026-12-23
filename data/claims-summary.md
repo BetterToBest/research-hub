@@ -11,28 +11,28 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 24095 of 25587; keyword fallbacks: 1492.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 24095 of 25592; keyword fallbacks: 1497.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **25587** on 77 pages and PDFs. 1009 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **25592** on 77 pages and PDFs. 1009 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
 | simulation | 10052 | 10052 | 0 | 0 | 0 |
 | derived | 2122 | 1930 | 138 | 54 | 0 |
 | external source | 6804 | 6716 | 88 | 0 | 0 |
-| design parameter | 1771 | 1635 | 71 | 65 | 0 |
+| design parameter | 1772 | 1636 | 71 | 65 | 0 |
 | illustrative projection | 508 | 432 | 21 | 55 | 0 |
-| corpus metadata | 1453 | 1436 | 2 | 0 | 15 |
+| corpus metadata | 1457 | 1440 | 2 | 0 | 15 |
 | no basis found | 2877 | 0 | 458 | 552 | 1867 |
-| **all** | 25587 | 22201 | 778 | 726 | 1882 |
+| **all** | 25592 | 22206 | 778 | 726 | 1882 |
 
-On the front page, research summary, paper index, wiki and parameters file (17928 figures): simulation 9864, derived 927, external source 6208, design parameter 317, illustrative projection 52, corpus metadata 303, no basis found 257.
+On the front page, research summary, paper index, wiki and parameters file (17933 figures): simulation 9864, derived 927, external source 6208, design parameter 318, illustrative projection 52, corpus metadata 307, no basis found 257.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 25587. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 25592. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
@@ -75,7 +75,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | data/cannabis-evidence/search-results-v1.json | 0 | 306 | 50 | 10 | 0 | 42 | 64 |
 | data/cannabis-evidence/search-results.json | 0 | 281 | 35 | 12 | 0 | 37 | 64 |
 | data/cannabis-evidence/study-source-check.md | 0 | 7 | 11 | 4 | 0 | 0 | 6 |
-| data/claims-by-page.md | 0 | 0 | 0 | 0 | 0 | 110 | 9 |
+| data/claims-by-page.md | 0 | 0 | 0 | 1 | 0 | 114 | 9 |
 | data/drug-policy-costs.json | 0 | 39 | 0 | 0 | 0 | 2 | 1 |
 | data/housing-examples.json | 0 | 105 | 0 | 0 | 0 | 0 | 0 |
 | data/optimal-parameters.json | 0 | 0 | 0 | 33 | 0 | 9 | 20 |
@@ -577,15 +577,15 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 
 ### data/claims-by-page.md (9)
 
-- `982a059dc0` **48**: fact, remove. …l / 18 / 17 / 1 / 0 / 0 / 1 / / risk-mitigation-framework.html / 49 / 48 / 1 / 0 / 0 / 0 / / wiki/faq.html / 36 / 35 / 1 / 0 / 0 / 1 / / wiki/…
-- `385de44b36` **36**: simulation result, remove. …tigation-framework.html / 49 / 48 / 1 / 0 / 0 / 0 / / wiki/faq.html / 36 / 35 / 1 / 0 / 0 / 1 / / wiki/index.html / 21 / 20 / 0 / 1 / 0 / 0 /…
-- `d0ea9e81b6` **21**: simulation result, remove. …/ 0 / / wiki/faq.html / 36 / 35 / 1 / 0 / 0 / 1 / / wiki/index.html / 21 / 20 / 0 / 1 / 0 / 0 / / cco-ptf-simulation/README.md / 4 / 4 / 0 / 0…
-- `0d8bed82ab` **5356**: fact, remove. ….json / 1701 / 1701 / 0 / 0 / 0 / 0 / / data/s87-money-history.json / 5356 / 5356 / 0 / 0 / 0 / 0 / / data/s87-part2.json / 536 / 536 / 0 / 0 /…
-- `29e93582ce` **536**: fact, remove. …-history.json / 5356 / 5356 / 0 / 0 / 0 / 0 / / data/s87-part2.json / 536 / 536 / 0 / 0 / 0 / 0 / / data/s87/SOURCES.md / 165 / 165 / 0 / 0 / 0…
-- `d2f419f4cb` **165**: fact, remove. …/s87-part2.json / 536 / 536 / 0 / 0 / 0 / 0 / / data/s87/SOURCES.md / 165 / 165 / 0 / 0 / 0 / 0 / / docs/video/README.md / 1 / 1 / 0 / 0 / 0 /…
-- `d8ef860d22` **79**: fact, remove. …nd-lens.md / 5 / 5 / 0 / 0 / 0 / 0 / / optimal-transfer-design.html / 79 / 79 / 0 / 0 / 0 / 0 / / research-summary.md / 5 / 5 / 0 / 0 / 0 / 0…
-- `620909f2c5` **209**: fact, remove. …search-summary.md / 5 / 5 / 0 / 0 / 0 / 0 / / us-money-history.html / 209 / 209 / 0 / 0 / 0 / 0 / / us-policy-eras.html / 222 / 222 / 0 / 0 / 0…
-- `8f8c65e19e` **222**: fact, remove. …ey-history.html / 209 / 209 / 0 / 0 / 0 / 0 / / us-policy-eras.html / 222 / 222 / 0 / 0 / 0 / 0 / / wiki/international-adaptation-guide.html /…
+- `dc5bcbfd6b` **48**: fact, remove. …l / 18 / 17 / 1 / 0 / 0 / 1 / / risk-mitigation-framework.html / 49 / 48 / 1 / 0 / 0 / 0 / / wiki/faq.html / 36 / 35 / 1 / 0 / 0 / 1 / / wiki/…
+- `f0d3f65551` **36**: simulation result, remove. …tigation-framework.html / 49 / 48 / 1 / 0 / 0 / 0 / / wiki/faq.html / 36 / 35 / 1 / 0 / 0 / 1 / / wiki/index.html / 21 / 20 / 0 / 1 / 0 / 0 /…
+- `867bc1dd40` **21**: simulation result, remove. …/ 0 / / wiki/faq.html / 36 / 35 / 1 / 0 / 0 / 1 / / wiki/index.html / 21 / 20 / 0 / 1 / 0 / 0 / / cco-ptf-simulation/README.md / 4 / 4 / 0 / 0…
+- `1e23ab87b4` **5356**: fact, remove. ….json / 1701 / 1701 / 0 / 0 / 0 / 0 / / data/s87-money-history.json / 5356 / 5356 / 0 / 0 / 0 / 0 / / data/s87-part2.json / 536 / 536 / 0 / 0 /…
+- `2932a20ec3` **536**: fact, remove. …-history.json / 5356 / 5356 / 0 / 0 / 0 / 0 / / data/s87-part2.json / 536 / 536 / 0 / 0 / 0 / 0 / / data/s87/SOURCES.md / 165 / 165 / 0 / 0 / 0…
+- `f79890a41d` **165**: fact, remove. …/s87-part2.json / 536 / 536 / 0 / 0 / 0 / 0 / / data/s87/SOURCES.md / 165 / 165 / 0 / 0 / 0 / 0 / / docs/video/README.md / 1 / 1 / 0 / 0 / 0 /…
+- `b271068317` **79**: fact, remove. …nd-lens.md / 5 / 5 / 0 / 0 / 0 / 0 / / optimal-transfer-design.html / 79 / 79 / 0 / 0 / 0 / 0 / / research-summary.md / 5 / 5 / 0 / 0 / 0 / 0…
+- `0b6cb510df` **209**: fact, remove. …search-summary.md / 5 / 5 / 0 / 0 / 0 / 0 / / us-money-history.html / 209 / 209 / 0 / 0 / 0 / 0 / / us-policy-eras.html / 222 / 222 / 0 / 0 / 0…
+- `20fe987851` **222**: fact, remove. …ey-history.html / 209 / 209 / 0 / 0 / 0 / 0 / / us-policy-eras.html / 222 / 222 / 0 / 0 / 0 / 0 / / wiki/international-adaptation-guide.html /…
 
 ### data/drug-policy-costs.json (1)
 
