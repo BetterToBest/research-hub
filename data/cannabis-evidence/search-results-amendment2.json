@@ -1,0 +1,465 @@
+{
+ "run_date": "2026-12-22",
+ "conditions": {
+  "opioid use": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (opioid*[ti] OR overdose[ti] OR analgesic*[ti]) AND hasabstract",
+   "matching_records": 25,
+   "selected": [
+    {
+     "pmid": "43147706",
+     "title": "Pharmacological Smoking Cessation Interventions in People with Cannabis, Opioid, or Stimulant Use Disorders: A Systematic Review.",
+     "journal": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
+     "year": "2026",
+     "authors": [
+      "Brar",
+      "Brula",
+      "Ballard"
+     ],
+     "doi": "10.1093/ntr/ntag275",
+     "types": [
+      "Journal Article"
+     ],
+     "abstract": "INTRODUCTION: Tobacco use disorder (TUD) is highly prevalent among people with cannabis use disorder (CUD), opioid use disorder (OUD), and stimulant use disorder (StUD), encompassing cocaine use disorder and methamphetamine use disorder. TUD increases the severity of other substance use disorders and leads to increased incidence of health complications, resulting in elevated mortality. We reviewed studies that examined the impact of approved pharmacological smoking cessation strategies, either alone or in combination with behavioral interventions, in people with CUD, OUD, and StUD who smoke tobacco cigarettes. METHODS: We registered the systematic review on PROSPERO (CRD42023467758). We searched three databases (PubMed/Medline, Google Scholar, and EMBASE) using specific MeSH terms to identify human clinical trials published in English between January 1st, 2000, and September 30th, 2024. RESULTS: We selected 27 eligible studies, encompassing 1) CUD (n=7); 2) OUD (n=15); and 3) StUD (n=5). Approved pharmacological smoking cessation interventions, such as nicotine replacement therapy (NRT), varenicline, and bupropion, demonstrated poor efficacy in CUD, OUD, and StUD. We identified just four placebo-controlled trials for varenicline (1 in CUD, 2 in OUD, and 1 in StUD). Varenicline showed the most promise in StUD, short-term benefit in CUD, and, paradoxically, no benefit over placebo in two well-controlled OUD trials. Just four studies performed the recommended biochemical verification using both exhaled carbon monoxide (CO) and urine cotinine. CONCLUSIONS: Across the three disorders, pharmacological smoking cessation interventions demonstrated poor efficacy. More importantly, these conclusions were drawn from a sparse number of studies. Outcome measures were inconsistent across studies."
+    },
+    {
+     "pmid": "42972429",
+     "title": "Potential reverse spin bias of cannabinoids versus pharmaceutical analgesics for pain treatment: a systematic review based critical interpretive synthesis of meta-analyses.",
+     "journal": "Research integrity and peer review",
+     "year": "2026",
+     "authors": [
+      "Aviram",
+      "Gendler"
+     ],
+     "doi": "10.1186/s41073-026-00243-w",
+     "types": [
+      "Journal Article",
+      "Review"
+     ],
+     "abstract": "BACKGROUND: Cannabinoid-based medicines and conventional pharmaceutical analgesics often demonstrate similarly modest analgesic effects in randomized controlled trials (RCTs), yet meta-analyses of these treatment classes frequently reach different interpretive conclusions. We examined whether this divergence was compatible with interpretive asymmetry, including potential reverse spin bias, defined as narrative framing that is more cautious, negative, or dismissive than expected based on reported efficacy results. METHODS: We conducted a critical interpretive synthesis of meta-analyses evaluating cannabinoids and pharmaceutical analgesics for pain. Searches of PubMed, Google Scholar, and reference lists were completed through July 2025. Eligible reviews included double-blind RCTs reporting pain-intensity outcomes. Methodological quality was assessed using AMSTAR-2. For each meta-analysis, pooled efficacy estimates, Results-section wording, and conclusion direction were extracted. Reverse spin bias was assessed at the publication level by comparing reported efficacy findings with narrative conclusions. RESULTS: Twenty-four cannabinoid meta-analyses, contributing 27 analyzable interventions, and 15 pharmaceutical analgesic meta-analyses, contributing 47 analyzable interventions, were included. Median pooled pain-relief effect sizes were similar in the cannabinoids and pharmaceutical analgesics literatures, with a small estimated between-class difference of approximately 0.02 effect-size units. At the publication level, positive conclusions were less frequent in cannabinoid publications than in pharmaceutical analgesic publications (n = 3/24 [12.5%] vs. n = 11/15 [73.3%]; risk difference -60.8 percentage points, approximate 95% CI -86.8 to -34.8). Potential reverse spin bias was more frequent in cannabinoid publications than in pharmaceutical analgesic publications (n = 19/24 [79.2%] vs. n = 2/15 [13.3%]; risk difference 65.8 percentage points, approximate 95% CI 42.2 to 89.5). CONCLUSIONS: Cannabinoid and pharmaceutical analgesic meta-analyses showed similar pooled analgesic efficacy but different interpretive framing. Potential reverse spin bias may be one explanation for the more cautious conclusion framing observed in cannabinoid reviews, suggesting that narrative interpretation and other contextual factors may contribute to divergent conclusions in the pain treatment literature."
+    },
+    {
+     "pmid": "42061001",
+     "title": "Association between state cannabis laws and opioid outcomes: A systematic review.",
+     "journal": "Drug and alcohol dependence",
+     "year": "2026",
+     "authors": [
+      "Fink",
+      "Gorfinkel",
+      "Gutkind"
+     ],
+     "doi": "10.1016/j.drugalcdep.2026.113167",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "BACKGROUND: Through increasing cannabis availability, state cannabis legalization has been posited as one potential solution to the opioid crisis by providing an alternative to long-term opioid use for treating chronic pain. Forty U.S. states have legalized cannabis for medical use and 25 for recreational use. We systematically reviewed the literature to investigate the relationship of state medical and recreational cannabis legalization (MCL and RCL, respectively) to rates of opioid prescriptions, nonmedical use, opioid use disorder (OUD), opioid-related hospitalizations and emergency department visits, and overdose deaths. METHODS: We searched EconLit, EMBASE, MEDLINE, and Web of Science Core Collection for English-language studies published through 10/21/25 that estimated MCL or RCL enactment effects on opioid outcomes compared to states that did not enact such laws. This study is registered with PROSPERO, CRD42023416119. FINDINGS: Of 43 eligible studies, 18 investigated MCL, 11 investigated RCL, and 14 investigated both. Findings on MCL, RCL and opioid prescribing were mixed. No study found decreases in non-medical opioid use after MCL enactment; only one study found decreased non-medical use after RCL enactment. No studies found that MCL or RCL decreased OUD. MCL enactment was associated with lower opioid overdose mortality rates in earlier but not more recent studies; studies of RCL and opioid overdose fatalities had inconsistent results. INTERPRETATIONS: The mixed study findings suggest that MCL and RCL are just two factors in a complex set of influences on opioid outcomes that require further study. Meanwhile, cannabis legalization should not be considered an effective policy for curbing the opioid epidemic."
+    },
+    {
+     "pmid": "42262611",
+     "title": "Cannabinoids and opioid consumption in cancer pain: a systematic review and meta-analysis.",
+     "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+     "year": "2026",
+     "authors": [
+      "Creangă-Murariu",
+      "Alexa-Stratulat",
+      "Rusu"
+     ],
+     "doi": "10.1007/s00520-026-10856-y",
+     "types": [
+      "Systematic Review",
+      "Journal Article",
+      "Meta-Analysis"
+     ],
+     "abstract": "BACKGROUND: Opioids are the mainstay of cancer-related pain management but are limited by adverse effects and clinical complexity. Cannabinoids have been proposed as adjunctive, opioid-sparing agents, yet their impact on opioid consumption in cancer patients remains uncertain. METHODS: This systematic review and meta-analysis was conducted according to PRISMA 2020 guidelines and registered in PROSPERO (CRD420251175971). Randomized and nonrandomized clinical studies involving adult cancer patients receiving opioids for pain and treated with cannabinoids were included. Outcomes comprised total opioid consumption, maintenance/background opioid dose, and breakthrough/rescue opioid use. Placebo-controlled comparisons were analyzed separately from within-group baseline changes. Risk of bias was assessed using RoB 2 and ROBINS-I, and certainty of evidence using GRADE. RESULTS: Fifteen studies met inclusion criteria, with ten eligible for meta-analysis. Placebo-controlled analyses showed no significant differences between cannabinoids and placebo for total, maintenance, or breakthrough opioid use. Baseline-change analyses demonstrated heterogeneous and formulation-dependent effects, with modest reductions in maintenance opioid dose observed primarily in THC-predominant regimens, driven by isolated studies. Overall certainty of evidence was low due to heterogeneity and methodological limitations. CONCLUSIONS: Cannabinoids are not associated with consistent or clinically meaningful opioid-sparing effects in cancer pain under controlled conditions. Observed benefits in uncontrolled analyses are variable and not reliably reproduced. Cannabinoids should not be considered a dependable opioid-sparing strategy in cancer pain management."
+    },
+    {
+     "pmid": "42013320",
+     "title": "Analgesic Effect of Cannabinoids for Fibromyalgia: A Systematic Review and Meta-Analysis.",
+     "journal": "Pain physician",
+     "year": "2026",
+     "authors": [
+      "Lam",
+      "Wang",
+      "Shing"
+     ],
+     "doi": "",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+     ],
+     "abstract": "BACKGROUND: Fibromyalgia is a kind of complex chronic pain syndrome that exerts a profound impact on patients' lives. Current pharmacological treatments for fibromyalgia often yield suboptimal results. Cannabinoids have emerged as a potential therapeutic alternative to these treatments. OBJECTIVES: Our study aimed to assess the analgesic efficacy of cannabinoids in treating fibromyalgia. STUDY DESIGN: A systematic review and meta-analysis. METHODS: We conducted a comprehensive literature search using PubMed (MEDLINE), EMBASE, ISI Web of Knowledge, Cochrane Library, and Clinicaltrials.gov to analyze randomized controlled trials and observational studies that investigated the analgesic efficacy of cannabinoids in individuals diagnosed with fibromyalgia. The primary outcome was the effect of cannabinoids on pain intensity, quantified by the standardized mean difference (SMD) in pain levels before and after the treatment. We registered our review protocol in PROSPERO (CRD42024495525). The quality of the evidence was evaluated using the Grade of Recommendations Assessment, Development, and Evaluation (GRADE) method. RESULTS: Twelve clinical studies, consisting of 2 randomized controlled trials and 10 observational studies, (14 comparisons, 1,248 patients) were selected. Cannabinoids reduced pain intensity with statistical significance (SMD = -1.41, 95% CI = -1.98 to -0.84, P < 0.001), which was associated with a low GRADE rating. Both short-term (< 3 months, SMD = -1.37, 95% CI = -2.32 to -0.43, P = 0.004) and longer-term (≥ 3 months, SMD = -1.43, 95% CI = -2.22 to -0.65, P < 0.001) follow-ups showed statistically significant pain score reduction. Patients also experienced statistically significant improvements in sleep quality, anxiety, depression and quality of life (P-values < 0.05). Common adverse effects included dizziness, dry mouth, and drowsiness, while serious adverse effects were rare. LIMITATIONS: Our analyses revealed that the results demonstrated considerable heterogeneity, which was attributed to variations in study designs, interventions, and outcome measurements across the included studies. These factors could potentially influence the validity of the findings. Thus, the results should be interpreted with these variations in mind. CONCLUSION: Cannabinoids may provide analgesic benefits for patients with fibromyalgia. Cannabinoid use was also associated with improvements in sleep, anxiety, depression and quality of life. However, the findings should be interpreted with caution due to the quality of the evidence, heterogeneity, and small amount of available data from randomized controlled trials."
+    }
+   ]
+  },
+  "chemotherapy nausea": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (nausea[ti] OR vomiting[ti] OR emesis[ti] OR antiemetic*[ti]) AND hasabstract",
+   "matching_records": 7,
+   "selected": [
+    {
+     "pmid": "40797063",
+     "title": "Cannabinoids for the prevention of chemotherapy-induced nausea and vomiting in oncological therapy: a systematic review.",
+     "journal": "Journal of cancer survivorship : research and practice",
+     "year": "2026",
+     "authors": [
+      "Kemmner",
+      "Dörfler",
+      "Huebner"
+     ],
+     "doi": "10.1007/s11764-025-01876-4",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "PURPOSE: Cannabinoids are compounds that occur naturally in cannabis plants. The objective of this systematic review was to provide an overview of the existing evidence regarding the use of cannabinoids for the management of chemotherapy-induced nausea and vomiting (CINV) in cancer patients. METHODS: A systematic literature search was conducted in June 2024 in five electronic databases (Embase, Cochrane, PsychInfo, CINAHL, and Medline) to identify studies examining the utilization, efficacy, and potential adverse effects of cannabinoid-based therapy in cancer patients. RESULTS: A total of 32 studies comprising 1889 patients suffering from different cancer types were included in the systematic review. Cannabinoid-based therapy involved the oral administration of defined and approved cannabis preparations. Of the 22 studies comparing cannabinoid-based CINV management to now outdated antiemetic therapies, 12 found a significant benefit of cannabinoids in CINV management, and eight out of nine studies comparing cannabinoids to placebo observed such a benefit. Only one of the 32 studies with a risk of bias compared cannabinoids to guideline-based therapy with a 5-HT3 receptor antagonist, an NK1 receptor antagonist, and dexamethasone and demonstrated a benefit of cannabinoids in reducing nausea and vomiting, but the therapy was associated with cannabinoid-related side effects. CONCLUSION: With only one study complying with modern antiemetic standards and considering the risks of side effects, clinical evidence to recommend cannabinoids for the management of CINV is deemed insufficient. IMPLICATIONS FOR CANCER SURVIVORS: Cancer patients suffering from CINV might find alleviation using cannabinoids, but heterogenous results and side effects prevent clinical recommendation."
+    },
+    {
+     "pmid": "39953210",
+     "title": "Efficacy of cannabinoids for the prophylaxis of chemotherapy-induced nausea and vomiting-a systematic review and meta-analysis.",
+     "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+     "year": "2025",
+     "authors": [
+      "Chow",
+      "Basu",
+      "Kaur"
+     ],
+     "doi": "10.1007/s00520-025-09251-w",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+     ],
+     "abstract": "BACKGROUND: Cannabinoids have potential efficacy as prophylaxis for chemotherapy-induced nausea and vomiting (CINV), but no recent meta-analysis has reported on their relative efficacy compared to other antiemetics. The aim of this meta-analysis is to examine the relative efficacy of cannabinoids for prophylaxis of CINV. METHODS: A literature search was conducted in OVID Medline, EMBASE, and Cochrane Central Register of Controlled Trials from inception up until March 2024. Articles were included if they reported on complete response, no nausea, no vomiting or no use of rescue medications, and were randomized controlled trials with cannabinoids in one arm. Meta-analysis was conducted for each endpoint and for a composite endpoint amalgamating existing endpoints. Subgroup analyses by medication used in control arm and by study design were conducted. Cumulative and leave-one-out analysis was also conducted. Type I error was set at 0.05. RESULTS: A total of 26 studies were included in this meta-analysis, of which 23 were published before the 2000s. Nearly half of the included studies had some concern for bias. Cannabinoid had superior overall CINV control compared to placebo (RR 2.65, 95% CI 1.70-4.12, I2 = 0.00%). However, there was no difference between cannabinoid and active treatment alternatives (most using dated single-agent regimens) for any outcomes. A recent phase II/III trial demonstrated superior efficacy of THC:CBD for secondary prevention of CINV when used as adjunctive therapy alongside modern antiemetic regimens, albeit mostly without olanzapine. CONCLUSIONS: There is scant evidence for efficacy of cannabinoids for CINV in the era of triple and quadruple antiemetics. Although THC:CBD showed promised in a recent trial, further trials should examine its safety and efficacy in the context of regimens containing olanzapine."
+    },
+    {
+     "pmid": "33415919",
+     "title": "Pharmacotherapeutic Considerations for Use of Cannabinoids to Relieve Symptoms of Nausea and Vomiting Induced by Chemotherapy.",
+     "journal": "Folia medica",
+     "year": "2020",
+     "authors": [
+      "Serafimovska",
+      "Darkovska-Serafimovska",
+      "Stefkov"
+     ],
+     "doi": "10.3897/folmed.62.e51478",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "Patients suffering from malignant diseases receive very often highly emetogenic chemotherapy as part of their treatment. With the aim of assessing the efficacy of cannabinoids in treating chemotherapy-induced nausea and vomiting (CINV), we searched the literature published until April 2020 in Medline/PubMed, Embase, the Cochrane Controlled Trials Register, and in specific web pages. Randomized clinical trials comparing cannabinoids efficacy in managing CINV with that of placebo reported absence of vomit-ing (3 trials, 168 patients) and absence of nausea and vomiting (3 trials, 288 participants). In comparison with patients receiving other antiemetics, patients receiving cannabinoids reported no nausea (5 trials, 258 participants), no vomiting (4 trials, 209 participants), and absence of both (4 trials, 414 patients). Across all trials, cannabinoids were more effective in relieving the symptoms of nausea and vomiting induced by cytotoxic therapy than placebo was and slightly better than conventional antiemetics. A retrospective review com-paring nabilone, dronabinol, delta-9-THC, and delta 8-THC with other antiemetics used to manage CINV in pediatric patients showed that these drugs could also be used as adjuvant antiemetics. Cancer patients on highly emetogenic chemotherapy but with insufficiently effective standard antiemetic therapy can be given cannabis preparations containing similar amounts of tetrahydrocannabinol and can-nabidiol, which should be received in strict compliance with the professional guidelines for the treatment of CINV."
+    },
+    {
+     "pmid": "31916006",
+     "title": "Oral cannabinoid for the prophylaxis of chemotherapy-induced nausea and vomiting-a systematic review and meta-analysis.",
+     "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+     "year": "2020",
+     "authors": [
+      "Chow",
+      "Valdez",
+      "Chow"
+     ],
+     "doi": "10.1007/s00520-019-05280-4",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "INTRODUCTION: Chemotherapy-induced nausea and vomiting (CINV) is a burdensome adverse event frequently associated with chemotherapy treatment of cancer. Evidence suggests that cannabinoid CB2 receptors are present in brainstem neurons, and thus, there may exist a role for cannabinoids to counter CINV. The aim of this paper is to conduct a systematic review and meta-analysis of the efficacy and safety of oral cannabinoids compared with other treatments as documented in randomized controlled trials (RCTs). METHODS: A literature search was conducted using Ovid MEDLINE up until December 31, 2018; Embase Classic and Embase up until 2018 week 53; and Cochrane Central Register of Controlled Trials up until November 2018. Study data were extracted and included in this meta-analysis if they reported on at least one of the following efficacy endpoints: no nausea and no vomiting, no nausea, and no vomiting. The Mantel-Haenszel method and random effects analysis model were used, to generate odds ratio (OR) and accompanying 95% confidence intervals (CI). RESULTS: In the setting of prophylactic treatment against both nausea and vomiting, oral cannabinoid was more efficacious than placebo or other studied antiemetic treatments. When controlling for vomiting, oral cannabinoid was equally as efficacious as others. Against nausea, oral cannabinoid was equally as effective as other treatments. A greater percentage of patients administered oral cannabinoid for CINV experienced dysphoria, euphoria, and sedation. CONCLUSION: Although there exists some evidence suggesting that oral cannabinoids may have a role in controlling for emesis from a neurophysiological perspective, these conclusions are currently not mirrored in the published RCTs to date. However, there exists only a limited number of RCTs, comparisons with older treatment regimens and a lack of standard reporting practice across published literature. Further RCTs should investigate the efficacy and safety of oral cannabinoids, to secure a better picture of the efficacy of oral cannabinoids against CINV."
+    },
+    {
+     "pmid": "31241817",
+     "title": "Role of chronic cannabis use: Cyclic vomiting syndrome vs cannabinoid hyperemesis syndrome.",
+     "journal": "Neurogastroenterology and motility",
+     "year": "2019",
+     "authors": [
+      "Venkatesan",
+      "Levinthal",
+      "Li"
+     ],
+     "doi": "10.1111/nmo.13606",
+     "types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't",
+      "Systematic Review"
+     ],
+     "abstract": "Cannabis is commonly used in cyclic vomiting syndrome (CVS) due to its antiemetic and anxiolytic properties. Paradoxically, chronic cannabis use in the context of cyclic vomiting has led to the recognition of a putative new disorder called cannabinoid hyperemesis syndrome (CHS). Since its first description in 2004, numerous case series and case reports have emerged describing this phenomenon. Although not pathognomonic, a patient behavior called \"compulsive hot water bathing\" has been associated with CHS. There is considerable controversy about how CHS is defined. Most of the data remain heterogenous with limited follow-up, making it difficult to ascertain whether chronic cannabis use is causal, merely a clinical association with CVS, or unmasks or triggers symptoms in patients inherently predisposed to develop CVS. This article will discuss the role of cannabis in the regulation of nausea and vomiting, specifically focusing on both CVS and CHS, in order to address controversies in this context. To this objective, we have collated and analyzed published case series and case reports on CHS in order to determine the number of reported cases that meet current Rome IV criteria for CHS. We have also identified limitations in the existing diagnostic framework and propose revised criteria to diagnose CHS. Future research in this area should improve our understanding of the role of cannabis use in cyclic vomiting and help us better understand and manage this disorder."
+    }
+   ]
+  },
+  "cannabis use disorder risk": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (dependence[ti] OR addiction[ti] OR \"use disorder\"[ti] OR \"problematic use\"[ti] OR risk[ti]) AND hasabstract",
+   "matching_records": 110,
+   "selected": [
+    {
+     "pmid": "42863773",
+     "title": "Cannabis Co-use and endocannabinoid system modulation in tobacco use disorder.",
+     "journal": "Neuroscience and biobehavioral reviews",
+     "year": "2027",
+     "authors": [
+      "P A Costa",
+      "Gómez",
+      "R da Rocha"
+     ],
+     "doi": "10.1016/j.neubiorev.2026.107032",
+     "types": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Systematic Review"
+     ],
+     "abstract": "Tobacco use disorder (TUD) remains a leading cause of preventable mortality, and existing pharmacotherapies yield 12-month abstinence rates below 30%. As cannabis legalization expands, approximately 18-22% of people who use tobacco report concurrent cannabis use, yet the impact of co-use on cessation outcomes and the therapeutic potential of endocannabinoid system (ECS) modulation remain unclear. We conducted a translational systematic review and meta-analysis following PRISMA 2020 guidelines, searching Ovid MEDLINE, Embase, APA PsycInfo, and Web of Science through January 2026 (PROSPERO: CRD420250652724). Three study categories were eligible: observational studies of cannabis co-use and cessation outcomes; preclinical studies of cannabinoid modulators on nicotine-related behaviors; and human experimental studies of ECS-targeted interventions. Of 4869 records screened, 52 studies met inclusion criteria. Meta-analysis of 18 observational studies (N = 229,034) revealed that cannabis use was associated with 25% lower odds of achieving tobacco cessation (OR=0.75; 95% CI: 0.67-0.83; p < 0.0001; I²=81.1%). Preclinical evidence (15 studies) demonstrated that cannabinoid type-1 receptor (CB1R) antagonists robustly reduced nicotine self-administration and reinstatement, while cannabidiol (CBD) attenuated both nicotine intake and withdrawal without affecting food reinforcement. Clinical translation of CB1R inverse agonists failed due to psychiatric adverse effects, but CBD showed promise by reducing cigarette consumption by 40%, reversing attentional bias to smoking cues, and alleviating withdrawal severity. These findings distinguish naturalistic cannabis exposure from potentially beneficial targeted ECS modulation, and support CBD as a promising candidate for adequately powered tobacco cessation trials."
+    },
+    {
+     "pmid": "41173239",
+     "title": "Barriers and facilitators to implementing brief motivational interventions for cannabis use disorder in routine practice: a systematic review.",
+     "journal": "Journal of addictive diseases",
+     "year": "2027",
+     "authors": [
+      "Mishra",
+      "Mishra",
+      "Rath"
+     ],
+     "doi": "10.1080/10550887.2025.2573362",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Review"
+     ],
+     "abstract": "Cannabis use disorder (CUD) is an escalating global public health issue, especially amid growing legalization. Despite its cognitive, psychological, and social harms, many individuals with CUD do not access treatment, often due to stigma, limited awareness, or service inaccessibility. Brief Motivational Interventions (BMIs), based on motivational interviewing, offer a promising, accessible, and cost-effective approach to addressing CUD in routine clinical settings. However, qualitative evidence on the practical implementation and perceived effectiveness of BMIs remains limited. This systematic review aims to synthesize qualitative evidence on the barriers and facilitators to implementing and delivering BMIs for CUD in routine practice, as perceived by healthcare providers, patients, and other stakeholders. A systematic search will be conducted across PubMed, Embase, PsycINFO, CINAHL, Web of Science, and Scopus. The search strategy will incorporate four conceptual domains: cannabis use disorder, brief motivational interventions, implementation/perceptions, and clinical setting. Eligible studies will include qualitative or mixed-methods designs with distinct qualitative components, published in English since 2000. Methodological quality will be assessed using the Joanna Briggs Institute (JBI) checklist, and data will be synthesized using thematic synthesis. The review will identify key contextual factors influencing BMI adoption and success, offering evidence to guide policy, professional training, and implementation strategies for improving cannabis intervention practices. This review highlights that successful implementation of Brief Motivational Interventions for Cannabis Use Disorder depends on provider readiness, training adequacy, systemic support, and culturally sensitive approaches. Addressing these multilevel factors is essential for wider adoption in clinical practice."
+    },
+    {
+     "pmid": "42603629",
+     "title": "Varenicline for the management of cannabis use disorder: A systematic review.",
+     "journal": "Journal of substance use and addiction treatment",
+     "year": "2026",
+     "authors": [
+      "Craig",
+      "Waldmann",
+      "Daglish"
+     ],
+     "doi": "10.1016/j.josat.2026.210090",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "INTRODUCTION: Cannabis use disorder (CUD) is one of the highest prevalence mental health conditions globally. Psychosocial treatments for CUD have modest efficacy. There are currently no approved adjunctive pharmacological approaches for CUD. Varenicline, a nicotinic receptor partial agonist approved for use in smoking cessation, has shown promise as a treatment for CUD. This study aims to synthesise the literature on the efficacy of varenicline in treating CUD. A secondary aim is to examine the tolerability of varenicline and its effect on concurrent tobacco use within CUD treatment. METHODS: A pre-registered systematic review of records extracted from Ovid MEDLINE ALL, CINAHL Complete, APA PsycInfo, Embase, Cochrane Central Register of Controlled Trials, Web of Science Core Collection, Scopus, Clinicaltrials.gov, the WHO International Clinical Trials Registry, and Google Scholar (final extraction March 2025). Original peer-reviewed studies assessing the effect of varenicline on cannabis use or CUD in adolescents (13-18 years) or adults (18-65 years) were included. Risk of bias and study quality assessments were conducted. RESULTS: Five studies were identified as eligible for inclusion (total N = 299). Four studies were Randomized Controlled Trials and one was a case series. Two studies were assessed as poor quality, two as fair quality and one good quality. Narrative synthesis of studies was conducted because of lack of compatible study methodologies required for meta-analytic approaches. Mixed results were found on the efficacy of varenicline on cannabis use across studies. The single high-quality study demonstrated significant reductions in cannabis use and cannabis withdrawal symptoms. The three studies reporting on the secondary outcome of tolerability also demonstrated inconsistent findings. The high-quality study found no difference in participants experiencing at least one adverse event between the varenicline and placebo groups, however nausea was reported more frequently in the varenicline group. Inconsistent findings were observed across the four studies that measured concurrent tobacco use, with the one high-quality study reporting no differences in cigarettes per day over the treatment phase between the varenicline and placebo groups. CONCLUSIONS: There is currently insufficient data to draw confident conclusions about the efficacy and tolerability of varenicline as treatment for CUD in youth and adult populations."
+    },
+    {
+     "pmid": "41943448",
+     "title": "Defining Cannabis Use Disorder in Administrative Health Data: A Systematic Review of Case Definitions and Validation Approaches.",
+     "journal": "Cannabis and cannabinoid research",
+     "year": "2026",
+     "authors": [
+      "Bahji",
+      "Alemi",
+      "Messier"
+     ],
+     "doi": "10.1177/25785125261437621",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "INTRODUCTION: Reliable case definitions (CDs) for cannabis use disorder (CUD) are essential for epidemiologic surveillance, health services research, and policy evaluation. As reliance on health administrative data increases, variation in diagnostic coding practices and limited validation of CDs may undermine the comparability and accuracy of CUD estimates. This systematic review aimed to identify, describe, and critically appraise how CUD has been operationalized within administrative health data sources, with particular attention to coding strategies and validation practices. METHODS: Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines, we systematically searched PubMed, EMBASE, and related databases for studies using International Classification of Diseases (ICD) codes to define CUD in administrative health data. Two reviewers independently screened studies, extracted data on CD components and validation methods, and assessed methodological quality using the Newcastle-Ottawa Scale. RESULTS: A total of 56 studies met the inclusion criteria. Most relied on ICD-9 or ICD-10 diagnostic codes to identify CUD, typically using a one-or-more-code rule, although operational details varied by jurisdiction, coding framework, and observation window. No included study explicitly reported internal or external validation of its CD. Reported prevalence estimates ranged widely, from 0.06% in large administrative cohorts to 76.9% in highly selected clinical populations, reflecting differences in CD construction and study populations. CONCLUSIONS: CDs for CUD in administrative data vary substantially and lack empirical validation, limiting their reliability for surveillance and comparative research. The development and validation of standardized, transparent CDs are needed to strengthen cannabis epidemiology and to support reproducible research, health-system planning, and policy decision-making."
+    },
+    {
+     "pmid": "41916924",
+     "title": "The risk of psychosis associated with cannabis use by people with attention-deficit hyperactivity disorder: A systematic review.",
+     "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
+     "year": "2026",
+     "authors": [
+      "Suetani",
+      "Honarparvar",
+      "Muller"
+     ],
+     "doi": "10.1177/10398562261439662",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "BackgroundGiven that both attention-deficit hyperactivity disorder (ADHD) and cannabis use are known independent risk factors for psychosis, people with ADHD who consume cannabis may be especially vulnerable. The main objective of the current study was to explore the links between ADHD, cannabis use and psychosis outcomes.MethodsA systematic review was conducted to examine the risk of psychosis among people with ADHD who are exposed to cannabis. Literature searches were conducted using four electronic bibliographic databases. The findings were synthesised following the synthesis without meta-analysis reporting guideline.ResultsThree studies meeting the inclusion criteria were identified. These studies were heterogeneous in design, and the assessment of the risk of bias found one study to be fair quality and two to be good quality. Two included studies indirectly suggested that cannabis use does not impact the risk of psychosis among people with ADHD, and one study supported cannabis having a similar impact on the risk of psychosis for people with and without ADHD.ConclusionThere have been very few studies examining the relationship between ADHD, cannabis use, and psychosis. Currently, there is very little evidence to suggest that the risk of psychosis associated with cannabis use is heightened for people diagnosed with ADHD. However, limitations in existing evidence highlight the need for further research on this topic."
+    }
+   ]
+  },
+  "psychosis risk": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (psychosis[ti] OR psychotic[ti] OR schizophrenia[ti]) AND hasabstract",
+   "matching_records": 55,
+   "selected": [
+    {
+     "pmid": "43149474",
+     "title": "Antipsychotic-like effects of cannabidiol in animal models of schizophrenia: A systematic review.",
+     "journal": "Schizophrenia research",
+     "year": "2026",
+     "authors": [
+      "Leite",
+      "Borsato",
+      "Rosário"
+     ],
+     "doi": "10.1016/j.schres.2026.11.024",
+     "types": [
+      "Journal Article",
+      "Review"
+     ],
+     "abstract": "Schizophrenia involves positive, negative, and cognitive symptom domains. Conventional antipsychotics inadequately address negative and cognitive impairments, fostering persistent functional disability. Cannabidiol (CBD) has emerged as a potential therapeutic candidate, but its across-model efficacy and neurobiological mechanisms require critical synthesis. A systematic review was conducted by searching electronic databases (PubMed/MEDLINE, Embase, and APA PsycINFO up to October 2026). Preclinical studies utilizing pharmacological, genetic, or neurodevelopmental animal models of schizophrenia evaluating the therapeutic potential of CBD were included. Methodological factors influencing translational validity were systematically assessed. A total of 41 publications (39 independent studies) met the inclusion criteria. Most studies reported antipsychotic-like effects of CBD, with the clearest and most reproducible benefits in negative and cognitive symptom domains. Findings were not uniform, however: a minority of studies reported no effect, and one reported impairment of social recognition memory by CBD itself. Substantial heterogeneity exists across experimental paradigms, notably regarding administration routes. The predominance of intraperitoneal injection in animal models, contrasting with clinical oral administration, introduces critical pharmacokinetic variability affecting central nervous system bioavailability. Preclinical data supports the therapeutic potential of CBD for negative and cognitive symptoms in schizophrenia. However, procedural heterogeneity limits definitive conclusions. Future research must delineate precise molecular and circuit-level mechanisms, optimize translational dosing routes, and standardize experimental paradigms."
+    },
+    {
+     "pmid": "43041760",
+     "title": "Cannabis use and duration of untreated psychosis: a systematic review of clinical predictors and neurobiological correlates.",
+     "journal": "Frontiers in psychiatry",
+     "year": "2026",
+     "authors": [
+      "Ricci",
+      "Chiappini",
+      "Martinotti"
+     ],
+     "doi": "10.3389/fpsyt.2026.1986256",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "BACKGROUND: Duration of untreated psychosis (DUP) is an established prognostic factor in first-episode psychosis, and cannabis use is highly prevalent in these populations, yet whether and in which direction the two are related remains unclear. OBJECTIVE: To review the evidence on cannabis use and DUP in first-episode psychosis, with attention to how exposure and outcome have been defined. METHODS: Five databases were searched for observational studies reporting DUP in relation to cannabis use, either directly or alongside other variables. Quality was appraised with Newcastle-Ottawa Scale, and findings were synthesised narratively. RESULTS: Twenty-three studies were included, with samples ranging from 33 to 1,266 patients. The direction of the associations varied with the definition of exposure. Among studies assessing current or recent use, one small sample reported a significantly shorter DUP and two pointed in the same direction, whereas the two largest samples reported a longer untreated period and several found no difference. Among studies assessing lifetime use or a cannabis use disorder, none reported a shorter DUP. Both studies examining adolescents reported longer DUP among users, and where cannabis was analysed jointly with social or genetic moderators its association depended on the context of use. Smaller unadjusted samples tended to favour shorter DUP, larger representative ones did not. CONCLUSIONS: The evidence does not support a consistently shorter DUP among cannabis users. The direction of the association appears to depend on how exposure is defined, on age and on setting, and the variability in the operationalisation of DUP further limits comparability."
+    },
+    {
+     "pmid": "42844571",
+     "title": "Optimal drug, dose and duration of antipsychotic therapy following amphetamine and cannabis-induced psychosis: A systematic review.",
+     "journal": "The Australian and New Zealand journal of psychiatry",
+     "year": "2026",
+     "authors": [
+      "Hall",
+      "Ratnayake",
+      "Waldmann"
+     ],
+     "doi": "10.1177/00048674261490027",
+     "types": [
+      "Journal Article",
+      "Review"
+     ],
+     "abstract": "BACKGROUND: Amphetamine- and cannabis-induced psychoses are common clinical presentations that are difficult to differentiate from primary psychotic disorders. However, there are limited guidelines around the appropriate use of antipsychotic medications to treat these disorders. This review examined the literature considering the optimal drug, dose and duration of antipsychotic therapy to treat and prevent relapse of amphetamine- and cannabis-induced psychoses. METHODS: A systematic review was conducted to identify original empirical studies considering antipsychotic drugs for the management of amphetamine- and cannabis-induced psychoses. Appraisal of included randomised controlled trials used the Cochrane risk-of-bias 2 and Joanna Briggs Institute critical appraisal tools, and the appropriate Joanna Briggs Institute tool for non-randomised controlled trials. Primary outcomes were measures of psychotic symptoms and rates of relapse of psychosis. Standardised mean differences were calculated where possible, and a narrative synthesis was completed. RESULTS: This review included 11 studies investigating amphetamine-induced psychosis, totalling 724 participants, and 4 studies investigating cannabis-induced psychosis, totalling 1872 participants. Aripiprazole, haloperidol, olanzapine, paliperidone, quetiapine and risperidone were associated with reduced psychotic symptoms in amphetamine-induced psychosis; however, no regimen was superior. Likewise, risperidone, haloperidol and olanzapine were associated with reduced psychotic symptoms in cannabis-induced psychosis. There was no data regarding relapse following antipsychotic treatment for amphetamine-induced psychosis, and limited evidence to guide practice recommendations regarding relapse prevention following antipsychotic treatment for cannabis-induced psychosis. CONCLUSIONS: This review found support for the effectiveness of antipsychotic drugs in reducing amphetamine- and cannabis-induced psychosis symptoms. However, a lack of studies including follow-up post-cessation of treatment meant that there is currently insufficient evidence to guide recommendations about which regimen is most effective at preventing relapse to psychosis."
+    },
+    {
+     "pmid": "41916924",
+     "title": "The risk of psychosis associated with cannabis use by people with attention-deficit hyperactivity disorder: A systematic review.",
+     "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
+     "year": "2026",
+     "authors": [
+      "Suetani",
+      "Honarparvar",
+      "Muller"
+     ],
+     "doi": "10.1177/10398562261439662",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "BackgroundGiven that both attention-deficit hyperactivity disorder (ADHD) and cannabis use are known independent risk factors for psychosis, people with ADHD who consume cannabis may be especially vulnerable. The main objective of the current study was to explore the links between ADHD, cannabis use and psychosis outcomes.MethodsA systematic review was conducted to examine the risk of psychosis among people with ADHD who are exposed to cannabis. Literature searches were conducted using four electronic bibliographic databases. The findings were synthesised following the synthesis without meta-analysis reporting guideline.ResultsThree studies meeting the inclusion criteria were identified. These studies were heterogeneous in design, and the assessment of the risk of bias found one study to be fair quality and two to be good quality. Two included studies indirectly suggested that cannabis use does not impact the risk of psychosis among people with ADHD, and one study supported cannabis having a similar impact on the risk of psychosis for people with and without ADHD.ConclusionThere have been very few studies examining the relationship between ADHD, cannabis use, and psychosis. Currently, there is very little evidence to suggest that the risk of psychosis associated with cannabis use is heightened for people diagnosed with ADHD. However, limitations in existing evidence highlight the need for further research on this topic."
+    },
+    {
+     "pmid": "42047775",
+     "title": "Cannabidiol for the treatment of positive and negative symptoms in schizophrenia spectrum disorders: a systematic review and meta-analysis.",
+     "journal": "European archives of psychiatry and clinical neuroscience",
+     "year": "2026",
+     "authors": [
+      "Di Francesco",
+      "Cutrufelli",
+      "Chiarenza"
+     ],
+     "doi": "10.1007/s00406-026-02249-3",
+     "types": [
+      "Journal Article",
+      "Review"
+     ],
+     "abstract": "BACKGROUND: Cannabidiol (CBD) has shown therapeutic potential as an antipsychotic in preclinical studies, although the pharmacodynamics profile remains to be fully explained. Current research focuses on CBD as an adjunctive strategy, a design that allows addressing residual symptoms while avoiding the ethical and clinical risks associated with discontinuing standard antipsychotic medication. This systematic review and meta-analysis evaluated the efficacy of CBD as an adjunctive therapy for positive and negative symptoms in schizophrenia spectrum disorders. METHODS: PubMed and CENTRAL were searched up to May 14, 2025. We included randomized controlled trials (RCTs) comparing CBD augmentation to placebo in adults with these disorders. Primary outcomes were changes on the Positive and Negative Syndrome Scale (PANSS). RESULTS: Five RCTs were included. Meta-analysis showed a statistically significant advantage for CBD over placebo for PANSS total scores (Mean Difference, MD -1.91; 95% Confidence Interval, CI -3.726 to -0.102), positive subscale (MD -1.304; CI -1.917 to -0.692), and general subscale (MD -1.094; CI -1.57 to -0.618). No significant effect was found for the negative subscale. Dropout rates were not significantly different (Odds Ratio, OR 0.93; 95% CI 0.55 to 1.59). Heterogeneity was low across outcomes. CONCLUSION: Our findings demonstrate a statistically significant, albeit small, advantage for adjunctive CBD over placebo for total, positive, and general symptoms in schizophrenia. The lack of effect on negative symptoms suggests a targeted mechanism. Given the consistency across studies, adjunctive CBD is a promising option for specific symptom clusters, but its clinical impact requires confirmation in larger trials."
+    }
+   ]
+  },
+  "driving": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (driving[ti] OR \"motor vehicle\"[ti] OR crash*[ti] OR collision*[ti]) AND hasabstract",
+   "matching_records": 13,
+   "selected": [
+    {
+     "pmid": "40828992",
+     "title": "Impact of Canada's Cannabis Act on drug- and alcohol-related collisions in Québec: an interrupted time-series analysis of five major cities.",
+     "journal": "Traffic injury prevention",
+     "year": "2025",
+     "authors": [
+      "Nazif-Munoz",
+      "Ouimet"
+     ],
+     "doi": "10.1080/15389588.2025.2537145",
+     "types": [
+      "Journal Article",
+      "Meta-Analysis"
+     ],
+     "abstract": "OBJECTIVE: This study examines the impact of non-medical cannabis laws (NMCLs) on road safety outcomes, specifically focusing on drug- and alcohol-related traffic crashes. Using cannabis sales data as a proxy for consumption trends, the study aims to assess how changes in cannabis availability may influence road safety outcomes, particularly exploring the potential for drugs and alcohol to have distinct yet related influences on impaired driving. METHODS: An interrupted time-series design was used to assess the impact of NMCLs on daily drug- and alcohol-related traffic crashes, including fatalities and severe injuries (KSI). The analysis covered five cities in the province of Québec-Montréal, Québec, Laval, Longueuil, and Sherbrooke-using data from January 1, 2015; to December 31, 2022. The dependent variables included KSI, drug-related crashes, and alcohol-related crashes, while the independent variables were daily cannabis legal sales (kg) and total legal and estimated illegal cannabis sales. Control variables accounted for temperature, time trends, and the COVID-19 non-pharmaceutical interventions' index for the province of Québec (QCnPI-Index). To estimate effects, we applied Generalized Linear Models using Negative binomial regression, followed by a random-effects meta-analysis to assess overall effects across cities. RESULTS: Higher total cannabis sales were significantly associated with a 12% increase in drug-related crashes (IRR: 1.12; 95% CI: 1.01-1.27) and a 12% rise in alcohol-related crashes (IRR: 1.12; 95% CI: 1.06-1.18) across all cities combined. In Montréal, cannabis sales were linked to an 87% increase in drug-related crashes (IRR: 1.87; 95% CI: 1.54-2.28) and a 93% increase in alcohol-related crashes (IRR: 1.93; 95% CI: 1.58-2.36). In Longueuil, drug-related crashes rose by 76% (IRR: 1.76; 95% CI: 1.02-3.02) and alcohol-related crashes by 43% (IRR: 1.43; 95% CI: 1.08-1.92). Québec City only showed a 44% increase in alcohol-related crashes (IRR: 1.44; 95% CI: 1.28-1.64). No significant associations were found in Laval or Sherbrooke. CONCLUSION: The findings suggest that increased cannabis availability, as measured by cannabis sales, is associated with higher rates of both drug- and alcohol-related crashes, particularly in Montréal and Longueuil. These results support the hypothesis that changes in cannabis availability may influence two distinct impaired driving patterns, highlighting the need for region-specific road safety interventions."
+    },
+    {
+     "pmid": "40383076",
+     "title": "\"Stoned on the road\": A systematic review of cannabis-impaired driving educational initiatives targeting young drivers in Canada.",
+     "journal": "The International journal on drug policy",
+     "year": "2025",
+     "authors": [
+      "Colonna",
+      "Pathan",
+      "Sultania"
+     ],
+     "doi": "10.1016/j.drugpo.2025.104835",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Research Support, Non-U.S. Gov't"
+     ],
+     "abstract": "BACKGROUND: With recreational cannabis legalized across Canada, concerns persist about youth driving under the influence of cannabis (DUIC). However, the extent of DUIC education and prevention efforts aimed at young Canadians remains unclear. This systematic review examines recent Canadian initiatives (2017 onwards) focused on reducing DUIC among youth. Specifically, we investigate (1) the types of initiatives and target audiences, (2) content and delivery methods, (3) sustainability, and (4) evidence of impact. METHODS: A comprehensive search was conducted across MEDLINE, PsycINFO, CINAHL, SCOPUS, and EMBASE (January 1, 2017-July 10, 2023), along with various grey literature sources. Initiatives were included if they targeted DUIC behaviour among youth aged 16 to 24, were developed and delivered in Canada by reputable organizations or individuals with institutional support, and aimed to address DUIC behaviour or its enabling conditions. Data extraction and quality appraisal were performed. RESULTS: Fifteen Canadian initiatives were identified: seven educational programs and eight awareness campaigns, encompassing national and regional levels. Delivery methods included in-person workshops, digital tools, online programs, and smartphone applications. While some initiatives increased awareness and influenced perceptions of DUIC, evidence of behaviour change remained limited. Challenges related to sustainability, particularly concerning long-term funding and digital platform maintenance, were noted. CONCLUSIONS: This research highlights the progress made in addressing youth DUIC in Canada. Examining current DUIC educational initiatives is crucial for refining strategies, shaping policy, and allocating resources to prioritize the safety of young Canadians. Future efforts should focus on assessing behavioural impacts and ensuring financial sustainability and program longevity."
+    },
+    {
+     "pmid": "40367728",
+     "title": "Cannabis consumption and motor vehicle collision: A systematic review and meta-analysis of observational studies.",
+     "journal": "The International journal on drug policy",
+     "year": "2025",
+     "authors": [
+      "Jin",
+      "Darzi",
+      "Dargham"
+     ],
+     "doi": "10.1016/j.drugpo.2025.104832",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis",
+      "Research Support, Non-U.S. Gov't"
+     ],
+     "abstract": "BACKGROUND: Increasing legalization of recreational cannabis and availability of cannabinoid products has resulted in expanded use, which is associated with adverse effects including concerns over increased risk of motor vehicle collision (MVC). We aimed to explore the association between cannabis consumption and MVC. METHODS: We searched MEDLINE, EMBASE, CINAHL, Cochrane library, SCOPUS, PsycInfo, Web of Science, TRID from inception to November 2024. We included studies assessing the association between cannabis consumption on MVC fatalities, any injuries, and culpability/unsafe driving actions. Pairs of reviewers independently screened search results, extracted data, and assessed risk of bias. We used a DerSimonian and Laird random-effects model for all meta-analyses and the GRADE approach to assess the certainty of evidence. RESULTS: We included 31 studies with 328,388 individuals. Low certainty evidence suggests that cannabis consumption may be associated with an increased risk of MVC fatality (8 studies, OR 1.55, 95% CI: 1.20 to 1.98) with an absolute risk increase (ARI) of 14 more deaths per 100,000 MVC's. Low certainty evidence from 9 case-control studies suggests cannabis consumption may be associated with an increased risk of injury due to MVC (OR 2.00, [95% CI: 1.31-3.07]; absolute risk increase of 6.8%). We are uncertain about the association of cannabis consumption with MVC culpability/unsafe driving action as the evidence was only very low certainty. CONCLUSIONS: Low certainty evidence suggests that cannabis consumption may increase risk of MVC fatality and risk of injury from MVC. The association between cannabis use and risk of unsafe driving is uncertain. PROTOCOL REGISTRATION: CRD42022357478."
+    },
+    {
+     "pmid": "39342388",
+     "title": "Attitudes toward driving after cannabis use: a systematic review.",
+     "journal": "Journal of cannabis research",
+     "year": "2024",
+     "authors": [
+      "Boicu",
+      "Al-Hakim",
+      "Yuan"
+     ],
+     "doi": "10.1186/s42238-024-00240-0",
+     "types": [
+      "Journal Article",
+      "Review"
+     ],
+     "abstract": "BACKGROUND: Driving after cannabis use (DACU) is associated with increased risk of motor vehicle collisions. As cannabis legalization expands, DACU is emerging as a major public safety concern. Attitudes have a significant impact on behavioural decision making. As such, understanding the degree to which people have favorable or unfavorable evaluations of DACU is an important first step for informing prevention efforts. This systematic review summarizes existing evidence on attitudes toward DACU, their association with actual or intended DACU, and changes in attitudes following legalization of recreational cannabis. METHODS: Four electronic databases (MEDLINE, EMBASE, PsycINFO, and TRID) were searched for studies that reported attitudes or changes in attitudes toward DACU published between their inception dates and February 26 2024. A total of 1,099 records were retrieved. Studies were analyzed using an inductive thematic synthesis approach. RESULTS: Seventy studies from seven countries originating predominantly from the United States and Canada met inclusion criteria. Thematic analysis identified six themes. (I) Attitudes toward the safety and acceptability of DACU are mixed; participants in 35 studies predominantly expressed negative attitudes toward DACU (e.g., DACU is dangerous, affects driving ability, and increases crash risk). However, 20 studies reported opposing views. (II) Attitudes toward DACU vary by age, sex/gender, and cannabis use frequency; youth, men, and frequent cannabis users tended to view DACU more favorably than older participants, women, and occasional or non-users. (III) Attitudes toward DACU are associated with past DACU and intention to DACU. (IV) DACU is viewed more favorably than driving after drinking alcohol. (V) The relationship between legal status of recreational cannabis and attitudes toward DACU is unclear. (VI) Perceived risk of apprehension for DACU is low to moderate. CONCLUSIONS: This review found that perceptions of DACU are primarily negative but mixed. Findings suggest that attitudes toward DACU are important targets for interventions to reduce this behaviour."
+    },
+    {
+     "pmid": "36764087",
+     "title": "The impact of recreational cannabis markets on motor vehicle accident, suicide, and opioid overdose fatalities.",
+     "journal": "Social science & medicine (1982)",
+     "year": "2023",
+     "authors": [
+      "Marinello",
+      "Powell"
+     ],
+     "doi": "10.1016/j.socscimed.2023.115680",
+     "types": [
+      "Meta-Analysis",
+      "Journal Article"
+     ],
+     "abstract": "In the U.S., an increasing number of states are legalizing regulated commercial markets for recreational cannabis, which allows private industry to produce, distribute, and sell marijuana to those 21 and older. The health impacts of these markets are not fully understood. Preliminary evidence suggests recreational markets may be associated with increased use among adults, which indicates there may be downstream health impacts on outcomes related to cannabis use. Three causes of death that are linked to cannabis use are motor vehicle accidents, suicide, and opioid overdose. Drawing on data from U.S. death certificates from 2009 to 2019, we conducted a difference-in-differences analysis to estimate the impact of recreational markets on fatalities from motor vehicle accidents, suicide, and opioid overdose in seven states: Colorado, Washington, Oregon, Alaska, Nevada, California, and Massachusetts. States with comprehensive medical cannabis programs with similar pre-trends in deaths were used as comparisons. For each outcome, a pooled estimate was generated with a meta-analysis using random effects models. The results revealed substantial increases in crash fatalities in Colorado, Oregon, Alaska, and California of 16%, 22%, 20%, and 14%, respectively. Based on estimates from all seven states, recreational markets were associated with a 10% increase in motor vehicle accident deaths, on average. This study found no evidence that recreational markets impacted suicides. Most states saw a relative reduction in opioid overdose death that ranged between 3 and 28%. On average, recreational markets were associated with an 11% reduction in opioid overdose fatalities."
+    }
+   ]
+  }
+ }
+}

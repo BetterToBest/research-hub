@@ -1,0 +1,805 @@
+{
+ "run_date": "2026-12-22",
+ "base_query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp])",
+ "conditions": {
+  "chronic pain": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (chronic pain[tiab] OR neuropathic pain[tiab]) AND hasabstract",
+   "matching_records": 103,
+   "selected": [
+    {
+     "pmid": "43197609",
+     "title": "Efficacy and safety of cannabinoids for pain treatment: systematic overview of reviews and updated meta-analysis and meta-regression of RCTs.",
+     "journal": "Scandinavian journal of pain",
+     "year": "2026",
+     "authors": [
+      "Aviram",
+      "Gendler"
+     ],
+     "doi": "10.1515/sjpain-2026-0041",
+     "types": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Systematic Review"
+     ],
+     "abstract": "OBJECTIVES: Pain management remains a major clinical challenge, and cannabis-based medicines (CBMs) have been proposed as potential alternatives, though their efficacy remains uncertain. We conducted a systematic review, meta-analysis and meta-regression of randomized controlled trials (RCTs) evaluating CBMs for clinical pain. CONTENT: PubMed, Google Scholar and ClinicalTrials.gov were searched through August 2026 for double-blind RCTs comparing CBMs with placebo or active comparators in chronic non-cancer pain (CNCP), cancer-related pain, acute clinical pain, or postoperative pain. Random-effects models were used as the primary analytical approach. Risk of bias was assessed using RoB 2, and GRADE domains were evaluated descriptively. SUMMARY: Ninety-four RCTs (10,348 randomized participants; 126 CBM arms) contributed to the efficacy synthesis. CBMs modestly reduced pain overall (mean differenc (MD)=-0.42 on a 0-10 scale; 95 % CI -0.55 to -0.30; I2=91.2 %; p<0.001) and in CNCP (MD=-0.37), with a larger effect estimate in cancer pain (MD=-1.01). No significant benefit was observed in postoperative pain, and sustained efficacy was not demonstrated in CNCP trials lasting ≥12 weeks (MD=-0.08; 95 % CI -0.27 to 0.10). Cluster-robust analyses did not materially alter overall estimates; funnel-plot asymmetry suggested small-study effects. Exploratory meta-regression associated non-first-pass administration with larger effects than oral administration in CNCP (p<0.05), whereas intermediate-duration exposure was associated with smaller effects than acute/short-term exposure (p<0.05); formulation also moderated efficacy overall (p<0.05). CBMs were associated with an increased risk of nervous system (RR=1.81), gastrointestinal (RR=1.67), psychiatric (RR=2.09), and general/administration-site adverse events (AEs) (RR=1.64). OUTLOOK: CBMs provide modest short-term analgesic benefit, but durability is uncertain and non-serious AEs are frequent. Use should be individualized and periodically reassessed."
+    },
+    {
+     "pmid": "43164537",
+     "title": "Cannabinoid-based medicines for sleep outcomes in pain trials: a systematic review and meta-analysis of randomized controlled trials.",
+     "journal": "Scandinavian journal of pain",
+     "year": "2026",
+     "authors": [
+      "Aviram",
+      "Gendler"
+     ],
+     "doi": "10.1515/sjpain-2026-0047",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+     ],
+     "abstract": "OBJECTIVES: Cannabinoid-based medicines (CBMs) are increasingly used for pain, but their effects on sleep remain uncertain. We examined whether randomized pain trials provide clinically interpretable evidence of sleep benefit and evaluated sleep- and sedation-related adverse events (AEs). CONTENT: We conducted a systematic review and meta-analysis/meta-regression of double-blind randomized controlled trials (RCTs) evaluating CBMs for chronic non-cancer pain (CNCP), cancer-related pain, acute pain, or postoperative pain that reported sleep outcomes or sleep-related AEs. PubMed, Google Scholar, and ClinicalTrials.gov were searched through May 2026. SUMMARY: Seventy RCTs involving 8,630 randomized participants were included; 39 contributed to sleep-efficacy analyses and 57 to sleep-related AE analyses. Across heterogeneous subjective sleep instruments, the primary standardized mean-difference (SMD) analysis included 28 CBM arms from 21 RCTs and showed no statistically significant benefit vs. control (Hedges' g=-0.04, 95 % confidence interval [CI] -0.24 to 0.16; p=0.688; I2=86.8 %). A secondary mean-difference (MD) analysis restricted to common 0-10 sleep scales included 39 arms from 30 RCTs and showed a modest benefit favoring CBMs (MD=-0.35, 95 % CI -0.50 to -0.20; I2=61.7 %). Sleep effects were moderated by CBM formulation (QM(5)=26.27, p<0.001) and neuropathic vs. non-neuropathic CNCP (QM(1)=8.49, p<0.005). Study-arm analyses showed that sleep effects were significantly associated with analgesic effects (β=0.813, 95 % CI 0.420 to 1.205; p<0.001). Fatigue, sedation, and somnolence were significantly more frequent with CBMs. OUTLOOK: Randomized evidence does not demonstrate a robust, generalizable sleep benefit of CBMs in pain populations. Any subjective sleep signal appears small, context-dependent, partly aligned with analgesic response, and must be weighed against increased sedation-type AEs."
+    },
+    {
+     "pmid": "43136167",
+     "title": "Real-world effectiveness and safety of Cannabis sativa-derived medicinal products for chronic pain: a systematic review and meta-analysis of prospective observational studies.",
+     "journal": "Scandinavian journal of pain",
+     "year": "2026",
+     "authors": [
+      "Aviram",
+      "Gendler"
+     ],
+     "doi": "10.1515/sjpain-2026-0044",
+     "types": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Systematic Review"
+     ],
+     "abstract": "OBJECTIVES: Cannabis sativa-derived medicinal products are increasingly used for chronic pain, but their real-world effectiveness and safety remain uncertain. We synthesized prospective observational evidence and examined sources of variation in reported outcomes. CONTENT: PubMed/MEDLINE, Google Scholar, and reference lists were searched through April 2026 for prospective non-interventional observational studies, including single-cohort studies and studies with concurrently observed non-randomized comparison groups of cannabinoid treatments for chronic non-cancer or cancer-related pain. Within-arm pain change was standardized to a 0-10 scale and pooled using random-effects models. The primary analysis included botanical products assessed at 3-6 months. Exploratory analyses examined pain type, preparation, route, follow-up, participant characteristics, and attrition. Adverse events (AEs) were coded using MedDRA. SUMMARY: Seventy analyses from 62 publications included 27,539 exposed participants. The primary analysis comprised 25 estimates from 23 studies and 11,282 participants showing a mean 3-6-month pain reduction of 1.59 points (MD=-1.59, 95 % CI -2.14 to -1.04; I2=99.7 %). The standardized analysis was consistent (Hedges' g=-0.99, 95 % CI -1.33 to -0.65). Longer follow-up remained associated with greater improvement after adjustment for dropout in study-level analyses, while greater dropout was independently associated with smaller improvement. Thirty studies reported 21,532 adverse event occurrences; reporting of AEs and serious AEs was heterogeneous, and their relatedness to the cannabinoid treatment could not be verified. OUTLOOK: Prospective cohorts reported pain improvement after treatment initiation; however, the predominantly uncontrolled observational designs, extreme heterogeneity, incomplete exposure characterization, and attrition precluded causal or product-specific conclusions. Standardized reporting is needed before optimal patient-product combinations can be identified."
+    }
+   ]
+  },
+  "opioid use and prescribing": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (opioid*[tiab]) AND hasabstract",
+   "matching_records": 61,
+   "selected": [
+    {
+     "pmid": "43147706",
+     "title": "Pharmacological Smoking Cessation Interventions in People with Cannabis, Opioid, or Stimulant Use Disorders: A Systematic Review.",
+     "journal": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
+     "year": "2026",
+     "authors": [
+      "Brar",
+      "Brula",
+      "Ballard"
+     ],
+     "doi": "10.1093/ntr/ntag275",
+     "types": [
+      "Journal Article"
+     ],
+     "abstract": "INTRODUCTION: Tobacco use disorder (TUD) is highly prevalent among people with cannabis use disorder (CUD), opioid use disorder (OUD), and stimulant use disorder (StUD), encompassing cocaine use disorder and methamphetamine use disorder. TUD increases the severity of other substance use disorders and leads to increased incidence of health complications, resulting in elevated mortality. We reviewed studies that examined the impact of approved pharmacological smoking cessation strategies, either alone or in combination with behavioral interventions, in people with CUD, OUD, and StUD who smoke tobacco cigarettes. METHODS: We registered the systematic review on PROSPERO (CRD42023467758). We searched three databases (PubMed/Medline, Google Scholar, and EMBASE) using specific MeSH terms to identify human clinical trials published in English between January 1st, 2000, and September 30th, 2024. RESULTS: We selected 27 eligible studies, encompassing 1) CUD (n=7); 2) OUD (n=15); and 3) StUD (n=5). Approved pharmacological smoking cessation interventions, such as nicotine replacement therapy (NRT), varenicline, and bupropion, demonstrated poor efficacy in CUD, OUD, and StUD. We identified just four placebo-controlled trials for varenicline (1 in CUD, 2 in OUD, and 1 in StUD). Varenicline showed the most promise in StUD, short-term benefit in CUD, and, paradoxically, no benefit over placebo in two well-controlled OUD trials. Just four studies performed the recommended biochemical verification using both exhaled carbon monoxide (CO) and urine cotinine. CONCLUSIONS: Across the three disorders, pharmacological smoking cessation interventions demonstrated poor efficacy. More importantly, these conclusions were drawn from a sparse number of studies. Outcome measures were inconsistent across studies."
+    },
+    {
+     "pmid": "42854438",
+     "title": "The impact of cannabis on clinical outcomes in burn patients: A systematic review.",
+     "journal": "Burns : journal of the International Society for Burn Injuries",
+     "year": "2026",
+     "authors": [
+      "Sara Sheikh-Oleslami",
+      "Amir Khorrami",
+      "Anthony Papp"
+     ],
+     "doi": "10.1016/j.burns.2026.108186",
+     "types": [
+      "Systematic Review",
+      "Journal Article"
+     ],
+     "abstract": "INTRODUCTION: Burn injuries remain a leading cause of morbidity and mortality worldwide, with survivors often requiring prolonged hospitalization, complex wound care, and intensive rehabilitation. Concurrently, cannabis use has risen substantially in North America and Europe, with recent data showing cannabis use in approximately 16-18% of burn admissions by 2025. Cannabinoids influence pain, immunity, and cardiopulmonary physiology, making their role in burn recovery clinically relevant but poorly defined. METHODS: A systematic review was conducted evaluating cannabis exposure and outcomes in burn patients. MEDLINE, Embase, CINAHL, and Cochrane databases were searched from inception to August 2025. Eligible studies included hospitalized burn patients of any age, with cannabis exposure identified via toxicology, history, or coding, and reported outcomes stratified by cannabis exposure. Outcomes of interest included mortality, infection, graft success, thromboembolism, ventilation, ICU and hospital length of stay, opioid use, discharge disposition, and readmission. RESULTS: Of 1009 studies, eight met inclusion criteria, with sample sizes ranging from 64 to over 300,000 patients. Cannabis exposure was identified via toxicology, history, or coding. Across studies, cannabis was not consistently associated with inpatient mortality. Some single-center analyses reported increased opioid and anxiolytic requirements, higher wound infection rates, longer ICU stays, and more reoperations. National database studies found lower adjusted mortality among cannabis-using patients but higher rates of ventilator-associated pneumonia, venous thromboembolism, and prolonged ICU stays. Heterogeneity was pronounced, with polysubstance use, burn severity, and demographic differences influencing outcomes. CONCLUSION: Overall, cannabis exposure does not appear to worsen survival in burn patients but may predispose to infectious, respiratory, and thromboembolic complications. The evidence base is limited by retrospective design, inconsistent exposure definitions, and confounding from polysubstance use. Cannabis positivity at admission should prompt heightened monitoring for complications and tailored pain management. Future prospective, multicenter studies with detailed exposure characterization and long-term follow-up are needed to clarify cannabis' role in burn recovery and to inform evidence-based analgesic strategies."
+    },
+    {
+     "pmid": "42617303",
+     "title": "Cannabis and cannabinoids for the treatment of mental and substance use disorders and symptoms: A systematic review and meta-analysis of experimental and observational studies.",
+     "journal": "Psychiatry research",
+     "year": "2026",
+     "authors": [
+      "Bharat",
+      "Huang",
+      "Campbell"
+     ],
+     "doi": "10.1016/j.psychres.2026.117380",
+     "types": [
+      "Systematic Review",
+      "Journal Article",
+      "Meta-Analysis"
+     ],
+     "abstract": "BACKGROUND: Interest in cannabinoids for mental and substance use disorders is increasing. We examined experimental and observational evidence for treating these disorders and their symptoms. METHODS: Systematic review and meta-analysis (PROSPERO CRD42023467536). We searched CENTRAL, MEDLINE, Embase and PsycINFO to May 2025 for studies of cannabinoids in adults (≥18 years) with ADHD, anxiety, depression, PTSD, psychosis or Tourette syndrome, or alcohol, cannabis, opioid or tobacco use disorders. Two reviewers screened, extracted and assessed quality using a risk-of-bias tool and GRADE. RESULTS: We included 82 experimental and 118 observational studies. In RCTs, cannabinoids reduced anxiety symptoms (SMD=-0.40; 95% CI: -0.57, -0.23; I²=90%) and, in one small trial, PTSD symptoms (SMD=-2.60; 95% CI: -4.58, -0.62; n=20), with trivial-to-no effect on depression (SMD=-0.20; 95% CI: -0.43, 0.04; I²=91.6%), ADHD, psychosis and Tourette syndrome. Much anxiety and depression evidence came from symptoms measured as secondary outcomes in other primary conditions. Cannabinoids worsened cannabis use disorder severity in one RCT (SMD=2.35; 95% CI: 1.49, 3.21), with no effect on craving or withdrawal; evidence for alcohol, opioid and tobacco use disorders was very limited. Observational studies suggested improvements but had high risk of bias. The only significant safety finding was increased withdrawals due to adverse events with THC (OR=2.78; 95% CI: 1.66, 4.65). Certainty was predominantly very low. DISCUSSION: The evidence base shows very low certainty, high heterogeneity and methodological limitations, and is insufficient to support cannabinoids as first-line treatment. Signals for anxiety and PTSD are limited by indirectness and low certainty; no benefit was evident for depression; THC-related safety signals warrant careful consideration."
+    }
+   ]
+  },
+  "epilepsy": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (epilep*[tiab] OR seizure*[tiab]) AND hasabstract",
+   "matching_records": 73,
+   "selected": [
+    {
+     "pmid": "42914761",
+     "title": "Cannabidiol in pediatric drug-resistant epilepsies: A systematic review and meta-analysis of seizure responder rates and neurobehavioral outcome reporting.",
+     "journal": "Epilepsy research",
+     "year": "2026",
+     "authors": [
+      "Praticò"
+     ],
+     "doi": "10.1016/j.eplepsyres.2026.107935",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+     ],
+     "abstract": "BACKGROUND: Cannabidiol (CBD) has emerged as an important adjunctive treatment option for pediatric drug-resistant epilepsies (DREs), particularly in developmental and epileptic encephalopathies (DEEs) such as Dravet syndrome and Lennox-Gastaut syndrome. However, the current literature remains heterogeneous and predominantly focused on seizure outcomes, with limited evaluation of broader neurodevelopmental domains. METHODS: A systematic review with meta-analysis of proportions was conducted according to PRISMA 2020 recommendations. PubMed/MEDLINE was searched for studies evaluating CBD treatment in pediatric epilepsies (search updated to October 1st 2026), supplemented by citation searching. Randomized controlled trials and observational studies were included; secondary reports of the same cohort (extensions, post hoc and sub-analyses) were linked to their parent study. Extracted variables included study design, epilepsy syndrome, follow-up duration, seizure outcomes, cognitive outcomes, and behavioral outcomes. The primary outcome was the proportion of patients achieving ≥ 50% seizure reduction at the earliest stable post-titration timepoint, pooled across all studies with ≥ 10 assessed patients using a random-effects model (logit transformation, DerSimonian-Laird estimator). RESULTS: Sixty-three studies (92 reports) were included, predominantly observational (56/63, 88.9%). The meta-analysis included 37 studies (3439 assessed patients; 1610 responders) and yielded a pooled ≥ 50% responder rate of 48.4% (95% CI 44.5-52.3), with substantial heterogeneity (I²=76.4%; 95% prediction interval 29.4-67.8%). Responder rates were lower in the CBD arms of randomized trials (41.3%) than in observational studies (49.8%), and higher at long-term than at short-term assessments (57.4% vs 42.8%). Seizure outcomes were reported in 98.4% of included studies, whereas cognitive and behavioral outcomes were reported in only 7.9% and 27.0% of studies, respectively. CONCLUSIONS: Approximately half of children with drug-resistant epilepsies treated with adjunctive cannabidiol achieve a ≥ 50% seizure reduction in the available, predominantly observational literature; randomized trials suggest a somewhat lower proportion, and long-term estimates are likely inflated by selective retention. The literature remains strongly seizure-centered, while cognitive and behavioral outcomes are inconsistently assessed and poorly standardized. Future pediatric CBD studies should incorporate harmonized longitudinal follow-up and standardized neurodevelopmental outcome measures alongside seizure outcomes."
+    },
+    {
+     "pmid": "42997457",
+     "title": "Effectiveness, safety and therapeutic potential of medical cannabis across treatment-resistant neuropsychiatric disorders: systematic review and meta-analysis.",
+     "journal": "EClinicalMedicine",
+     "year": "2026",
+     "authors": [
+      "Guo",
+      "Zong",
+      "Ma"
+     ],
+     "doi": "10.1016/j.eclinm.2026.104299",
+     "types": [
+      "Journal Article"
+     ],
+     "abstract": "BACKGROUND: Medical cannabis has been suggested to have a therapeutic role in selected treatment-resistant neuropsychiatric disorders. We analyzed the available evidence to assess the effectiveness and safety of these interventions in treatment-resistant neuropsychiatric disorders. METHODS: For this systematic review and meta-analysis, we searched Web of Science, Cochrane, Embase, EBSCO, and PubMed for studies published between January 1, 1970, and April 25, 2026. We considered studies examining any type or formulation of medical cannabis in treatment-resistant neuropsychiatric disorders. Primary outcomes were disorder-specific clinical improvement measures. Safety outcomes were adverse events, serious adverse events, and withdrawals due to adverse events. Evidence from studies was synthesized as equivalent odds ratios (eORs) for comparative outcomes and as pooled proportions for single-arm safety outcomes, via random-effects meta-analyses. Risk of bias was assessed using RoB 2 for randomized trials, ROBINS-I for non-randomized studies, and structured quality assessment for case series and case reports, and certainty of evidence was assessed with GRADE. This study is registered with PROSPERO, CRD420251148868. FINDINGS: 127 eligible studies were included, of which 32 studies involving 3645 participants contributed to meta-analysis. Meta-analysis showed improvement in drug-resistant epilepsy (eOR 0.50, 95% confidence interval (CI) 0.34-0.72), refractory pain (eOR = 0.48, 95% CI = 0.30-0.78), and refractory multiple sclerosis spasticity (eOR = 0.22, 95% CI = 0.07-0.75). Evidence for psychiatric disorders was scarce. Small randomized trials reported improvement in PTSD-related nightmares and cannabis dependence after failed cessation. Uncontrolled studies reported improvements in hyperarousal, residual obsessive-compulsive symptoms, and refractory Tourette syndrome. Findings for treatment-resistant anxiety were inconsistent, and schizophrenia did not show a reliable therapeutic effect. Controlled analyses showed higher odds of any adverse events in drug-resistant epilepsy (eOR = 2.22, 95% CI = 1.52-3.23) and refractory multiple sclerosis (eOR = 1.89, 95% CI = 1.01-3.52), with higher odds of serious adverse events and withdrawals due to adverse events also observed in drug-resistant epilepsy. In single-arm and real-world studies, pooled proportions of any adverse events ranged from 15.5% in multiple sclerosis to 66.0% in Tourette syndrome, with substantial heterogeneity. INTERPRETATION: Adjunctive pharmaceutical cannabidiol has the most consistent comparative evidence for reducing seizure frequency in selected drug-resistant epilepsy. Evidence for refractory pain and multiple sclerosis is heterogeneous and varies by clinical indication, cannabinoid formulation, and outcome definition. Evidence in treatment-resistant psychiatric disorders remains limited and is insufficient to support routine clinical recommendations. Further high-quality studies directly examining diagnosis-specific and formulation-specific effects, safety, and tolerability are needed. FUNDING: STI2030-Major Projects and the National Natural Science Foundation of China."
+    },
+    {
+     "pmid": "42520581",
+     "title": "A systematic review of highly purified cannabidiol in developmental and epileptic encephalopathies and complex treatment-resistant epilepsies: Nonseizure outcomes.",
+     "journal": "Epilepsy research",
+     "year": "2026",
+     "authors": [
+      "Samanta",
+      "Moore-Ramdin",
+      "Navetta"
+     ],
+     "doi": "10.1016/j.eplepsyres.2026.107873",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "OBJECTIVE: A plant-derived, highly purified cannabidiol (CBD) oral solution (Epidiolex® [US]/Epidyolex® [EU]) is approved for the treatment of seizures associated with Lennox-Gastaut syndrome (LGS), Dravet syndrome (DS), or tuberous sclerosis complex (TSC). Improvements in nonseizure outcomes including cognition and behavior have been reported in patients with epilepsy administered CBD. This systematic literature review (SLR) evaluated studies reporting changes in nonseizure outcomes after CBD initiation in patients with developmental and epileptic encephalopathies (DEEs) and complex treatment-resistant epilepsies (TREs) other than LGS, DS, and TSC. METHODS: An SLR was conducted in March 2024 according to Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines. Embase, Medline, and Cochrane Central Register of Controlled Trials libraries were searched for studies on TREs, CBD, nonseizure outcomes, and adverse events (AEs). Results were narratively summarized. RESULTS: Thirty-two studies comprising 1343 patients were included. Thirty-one studies reported improvement in nonseizure outcomes in ≥ 1 patient, including neuropsychiatric function (n = 9/9 studies), cognitive function (n = 9/9), use of concomitant antiseizure medications (n = 7/8), communication (n = 7/7), behavior (n = 7/7), motor function (n = 6/6), healthcare utilization (n = 5/5), quality of life (n = 5/5), global change (n = 4/4), sleep (n = 2/2), and development (n = 2/2). Reported AEs were consistent with the known safety profile of CBD and most commonly gastrointestinal, including diarrhea (17-34%), vomiting (5-50%), and decreased appetite (7-20%). CONCLUSION: This SLR mainly identified observational studies with moderate to high bias risk. The available evidence suggests CBD may improve various nonseizure outcomes in patients with DEEs and complex TREs, while underscoring the need for rigorous confirmatory studies."
+    }
+   ]
+  },
+  "nausea and vomiting": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (nausea[tiab] OR vomiting[tiab]) AND hasabstract",
+   "matching_records": 68,
+   "selected": [
+    {
+     "pmid": "43177764",
+     "title": "Cannabidiol Use During Pregnancy: A Systematic Review of Human, Placental and Fetal Evidence.",
+     "journal": "Birth defects research",
+     "year": "2026",
+     "authors": [
+      "Poupin",
+      "Desbourdes",
+      "Pillet"
+     ],
+     "doi": "10.1002/bdr2.70148",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "BACKGROUND: Cannabidiol (CBD) use has increased substantially among women of reproductive age and is frequently perceived as a safe, nonpsychoactive alternative to cannabis. Pregnant women increasingly report using CBD products to manage nausea, anxiety, insomnia, and pain. However, the safety of prenatal CBD exposure remains poorly understood. METHODS: We conducted a systematic review of the literature following PRISMA recommendations. Searches were performed in PubMed, Embase, PsycINFO, the Cochrane Library, and gray literature sources. Studies evaluating CBD exposure during pregnancy and reporting outcomes related to pregnancy, placental function, fetal development, or offspring health were considered eligible. Human observational studies and ex vivo studies using human placental or fetal tissues were included. Data extraction and quality assessment were performed using standardized methods. RESULTS: A total of six human-based studies met the inclusion criteria, including four ex vivo studies and two epidemiological observational studies. Experimental evidence demonstrated that CBD crosses the placental barrier, accumulates within placental tissue, and alters key placental protective mechanisms, including inhibition of the breast cancer resistance protein (BCRP) transporter. Human fetal tissue studies reported reduced testosterone secretion and altered testicular development following CBD exposure. Epidemiological studies suggested associations between prenatal CBD exposure and several congenital anomalies, although the certainty of evidence was low and causality could not be established. Additional placental studies identified disruptions in tryptophan metabolism and pathways involved in fetal neurodevelopment. CONCLUSION: Current evidence regarding CBD use during pregnancy is limited and predominantly based on experimental and observational studies with a low level of certainty. Nevertheless, available data raise concerns regarding placental function, fetal endocrine development, and potential congenital and neurodevelopmental effects. In the absence of robust safety data, CBD cannot currently be considered safe during pregnancy, and healthcare professionals should counsel pregnant women accordingly."
+    },
+    {
+     "pmid": "42603629",
+     "title": "Varenicline for the management of cannabis use disorder: A systematic review.",
+     "journal": "Journal of substance use and addiction treatment",
+     "year": "2026",
+     "authors": [
+      "Craig",
+      "Waldmann",
+      "Daglish"
+     ],
+     "doi": "10.1016/j.josat.2026.210090",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "INTRODUCTION: Cannabis use disorder (CUD) is one of the highest prevalence mental health conditions globally. Psychosocial treatments for CUD have modest efficacy. There are currently no approved adjunctive pharmacological approaches for CUD. Varenicline, a nicotinic receptor partial agonist approved for use in smoking cessation, has shown promise as a treatment for CUD. This study aims to synthesise the literature on the efficacy of varenicline in treating CUD. A secondary aim is to examine the tolerability of varenicline and its effect on concurrent tobacco use within CUD treatment. METHODS: A pre-registered systematic review of records extracted from Ovid MEDLINE ALL, CINAHL Complete, APA PsycInfo, Embase, Cochrane Central Register of Controlled Trials, Web of Science Core Collection, Scopus, Clinicaltrials.gov, the WHO International Clinical Trials Registry, and Google Scholar (final extraction March 2025). Original peer-reviewed studies assessing the effect of varenicline on cannabis use or CUD in adolescents (13-18 years) or adults (18-65 years) were included. Risk of bias and study quality assessments were conducted. RESULTS: Five studies were identified as eligible for inclusion (total N = 299). Four studies were Randomized Controlled Trials and one was a case series. Two studies were assessed as poor quality, two as fair quality and one good quality. Narrative synthesis of studies was conducted because of lack of compatible study methodologies required for meta-analytic approaches. Mixed results were found on the efficacy of varenicline on cannabis use across studies. The single high-quality study demonstrated significant reductions in cannabis use and cannabis withdrawal symptoms. The three studies reporting on the secondary outcome of tolerability also demonstrated inconsistent findings. The high-quality study found no difference in participants experiencing at least one adverse event between the varenicline and placebo groups, however nausea was reported more frequently in the varenicline group. Inconsistent findings were observed across the four studies that measured concurrent tobacco use, with the one high-quality study reporting no differences in cigarettes per day over the treatment phase between the varenicline and placebo groups. CONCLUSIONS: There is currently insufficient data to draw confident conclusions about the efficacy and tolerability of varenicline as treatment for CUD in youth and adult populations."
+    },
+    {
+     "pmid": "43047344",
+     "title": "Effectiveness and safety of different administration routes of medical cannabis or cannabinoids for chronic pain in adults: a systematic review and network meta-analysis with GRADE assessment.",
+     "journal": "Frontiers in pharmacology",
+     "year": "2026",
+     "authors": [
+      "Zhao",
+      "Jiang",
+      "Yu"
+     ],
+     "doi": "10.3389/fphar.2026.1895235",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "BACKGROUND: Chronic pain lasting more than 3 months affects more than one billion people globally, ranking as the third most prevalent health burden, after cardiovascular diseases and malignancies. This study aimed to evaluate the effectiveness and safety of medical cannabis or cannabinoids for chronic pain in adults, with prespecified subgroup analyses stratified by pain etiology and administration route to support precision pain management. METHODS: A systematic literature search was conducted across PubMed, EMBASE, and the Cochrane Library from each database's inception to 15 March 2025. The certainty of evidence was assessed with the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) framework. The focused outcomes were pain relief, sleep quality, physical and emotional functioning, anxiety, depression, and adverse events. RESULTS: Twenty-eight studies were involved. Compared to placebo, palmitoylethanolamide (PEA) (SMD = -0.82, 95% CI:-1.36 to -0.29; very low) and tetrahydrocannabinol (THC) (SMD = -0.41, 95% CI:-0.74 to -0.07; low) provided pain relief, and a THC/cannabidiol (CBD) combination significantly improved sleep quality (SMD = -0.43, 95% CI:-0.62 to -0.24; moderate). Regarding safety outcomes, compared to placebo, THC (RR = 3.55, 95% CI: 2.21 to 5.68; low) and THC/CBD (RR = 2.70, 95% CI: 1.60 to 4.53; high) had a relatively high rate of dizziness, and THC (RR = 2.72, 95% CI: 1.76 to 4.22; low) and THC/CBD (RR = 2.92, 95% CI: 1.74 to 4.90; high) had a significant risk of somnolence. THC/CBD elevated nausea risk (RR = 1.81, 95% CI: 1.26 to 2.60; high), while THC increased dry mouth incidence (RR = 3.14, 95% CI: 1.75 to 5.63; moderate). Additionally, compared with placebo for pain relief, CBD demonstrated the greatest effectiveness for cancer-related pain (SMD = -1.62, 95% CI:-2.03 to -1.21), whereas PEA showed optimal effectiveness in non-cancer-related pain (SMD = -0.82, 95% CI:-1.31 to -0.33). CONCLUSION: This study suggested that medical cannabis or cannabinoids might have certain efficacy for adult chronic pain. PEA and THC provided pain relief, while the THC/CBD combination showed a potential benefit for sleep quality improvement. THC was associated with increased risks of dizziness, somnolence, and dry mouth, and THC/CBD was associated with dizziness, somnolence, and nausea. Subgroup analyses suggested that treatment response might vary by pain etiology and administration route. Given that the evidence certainty is mainly low to very low, the research conclusion still requires a large sample and high-quality randomized controlled trials (RCTs) to be verified. SYSTEMATIC REVIEW REGISTRATION: https://osf.io/h56g9, Unique Identifier: 10.17605/OSF.IO/H56G9."
+    }
+   ]
+  },
+  "multiple sclerosis": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (multiple sclerosis[tiab] OR spasticity[tiab]) AND hasabstract",
+   "matching_records": 45,
+   "selected": [
+    {
+     "pmid": "42997457",
+     "title": "Effectiveness, safety and therapeutic potential of medical cannabis across treatment-resistant neuropsychiatric disorders: systematic review and meta-analysis.",
+     "journal": "EClinicalMedicine",
+     "year": "2026",
+     "authors": [
+      "Guo",
+      "Zong",
+      "Ma"
+     ],
+     "doi": "10.1016/j.eclinm.2026.104299",
+     "types": [
+      "Journal Article"
+     ],
+     "abstract": "BACKGROUND: Medical cannabis has been suggested to have a therapeutic role in selected treatment-resistant neuropsychiatric disorders. We analyzed the available evidence to assess the effectiveness and safety of these interventions in treatment-resistant neuropsychiatric disorders. METHODS: For this systematic review and meta-analysis, we searched Web of Science, Cochrane, Embase, EBSCO, and PubMed for studies published between January 1, 1970, and April 25, 2026. We considered studies examining any type or formulation of medical cannabis in treatment-resistant neuropsychiatric disorders. Primary outcomes were disorder-specific clinical improvement measures. Safety outcomes were adverse events, serious adverse events, and withdrawals due to adverse events. Evidence from studies was synthesized as equivalent odds ratios (eORs) for comparative outcomes and as pooled proportions for single-arm safety outcomes, via random-effects meta-analyses. Risk of bias was assessed using RoB 2 for randomized trials, ROBINS-I for non-randomized studies, and structured quality assessment for case series and case reports, and certainty of evidence was assessed with GRADE. This study is registered with PROSPERO, CRD420251148868. FINDINGS: 127 eligible studies were included, of which 32 studies involving 3645 participants contributed to meta-analysis. Meta-analysis showed improvement in drug-resistant epilepsy (eOR 0.50, 95% confidence interval (CI) 0.34-0.72), refractory pain (eOR = 0.48, 95% CI = 0.30-0.78), and refractory multiple sclerosis spasticity (eOR = 0.22, 95% CI = 0.07-0.75). Evidence for psychiatric disorders was scarce. Small randomized trials reported improvement in PTSD-related nightmares and cannabis dependence after failed cessation. Uncontrolled studies reported improvements in hyperarousal, residual obsessive-compulsive symptoms, and refractory Tourette syndrome. Findings for treatment-resistant anxiety were inconsistent, and schizophrenia did not show a reliable therapeutic effect. Controlled analyses showed higher odds of any adverse events in drug-resistant epilepsy (eOR = 2.22, 95% CI = 1.52-3.23) and refractory multiple sclerosis (eOR = 1.89, 95% CI = 1.01-3.52), with higher odds of serious adverse events and withdrawals due to adverse events also observed in drug-resistant epilepsy. In single-arm and real-world studies, pooled proportions of any adverse events ranged from 15.5% in multiple sclerosis to 66.0% in Tourette syndrome, with substantial heterogeneity. INTERPRETATION: Adjunctive pharmaceutical cannabidiol has the most consistent comparative evidence for reducing seizure frequency in selected drug-resistant epilepsy. Evidence for refractory pain and multiple sclerosis is heterogeneous and varies by clinical indication, cannabinoid formulation, and outcome definition. Evidence in treatment-resistant psychiatric disorders remains limited and is insufficient to support routine clinical recommendations. Further high-quality studies directly examining diagnosis-specific and formulation-specific effects, safety, and tolerability are needed. FUNDING: STI2030-Major Projects and the National Natural Science Foundation of China."
+    },
+    {
+     "pmid": "42543771",
+     "title": "Efficacy and safety of cannabinoids in the treatment of spasticity in multiple sclerosis: A systematic review of randomized clinical trials.",
+     "journal": "British journal of clinical pharmacology",
+     "year": "2026",
+     "authors": [
+      "Hamm-Buiar",
+      "Gorski",
+      "Kagueiama"
+     ],
+     "doi": "10.1002/bcp.70719",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Network Meta-Analysis"
+     ],
+     "abstract": "AIMS: This work aimed to evaluate the efficacy and safety of cannabinoids for the treatment of MS-related spasticity. METHODS: Systematic searches were conducted in PubMed, EMBASE, and LILACS on 2 December 2025. Randomized controlled trials evaluating natural or synthetic cannabinoids for MS-related spasticity were included. Studies published in non-Roman characters and those assessing recreational cannabis use were excluded. Two reviewers independently performed study selection, data extraction, and risk of bias assessment using the RoB 2 tool. Qualitative synthesis, pairwise random-effects meta-analyses, and Bayesian network meta-analysis were conducted. Certainty of evidence was assessed using GRADE and CINeMA. RESULTS: Twenty-seven studies (>3000 participants) were included. Interventions comprised tetrahydrocannabinol:cannabidiol (THC:CBD) extracts, other cannabis extracts, isolated cannabinoids (natural or synthetic), and smoked cannabis. In pairwise meta-analysis (7 studies), THC:CBD extracts reduced patient-reported spasticity versus placebo (MD -0.82; 95% CI -1.24 to -0.40; I2 = 53%). Network meta-analysis confirmed superiority of THC:CBD (MD -0.80; 95% CrI -1.61 to -0.32). Adverse events were frequent but mostly mild to moderate, while serious events were rare. Certainty of evidence was low, and substantial clinical and methodological heterogeneity was observed. CONCLUSIONS: Cannabinoids provide modest improvements in patient-reported spasticity in MS, with more consistent effects for THC:CBD extracts. Given the low certainty of evidence and limited objective benefits, cannabinoids should be considered cautiously as adjunctive therapy with appropriate safety monitoring."
+    },
+    {
+     "pmid": "43041801",
+     "title": "Effectiveness and Safety of Cannabis on Anxiety Treatment Outcomes: A Systematic Review.",
+     "journal": "Journal of affective disorders reports",
+     "year": "2026",
+     "authors": [
+      "Kotecha",
+      "Perez-Vilar",
+      "Lloyd"
+     ],
+     "doi": "10.1016/j.jadr.2026.101095",
+     "types": [
+      "Journal Article"
+     ],
+     "abstract": "OBJECTIVE: We assessed controlled non-interventional studies and randomized clinical trials (RCTs) evaluating THC-containing cannabis' safety and effectiveness for anxiety. METHODS: We searched PubMed, Embase, APA PsychInfo, and Cochrane databases in February 2023 for clinical studies that reported patient-level controlled quantitative assessments of anxiety outcomes following cannabis treatment. Exclusion criteria included: publication before 2000, in non-English language, assessment of topical treatment or containing <0.3% tetrahydrocannabinol, and FDA-approved products. We assessed risk of bias via RoB2/ROBINS-I, and rated evidence quality using the GRADE approach. PROSPERO:CRD42023411999. RESULTS: From 6,453 search records, 4 RCTs and 1 observational study met inclusion criteria. All studies involved patients with severe comorbid medical conditions, with anxiety assessed as a secondary outcome, limiting generalizability to primary anxiety disorders. Interventions included THC-rich cannabis oil for fibromyalgia, cannabinoids for obsessive-compulsive disorder (OCD), cannabidiol (CBD)-enriched extracts for Parkinson's disease, nabiximols (THC:CBD 1:1) for multiple sclerosis (MS), and cannabis for chronic non-cancer pain. Anxiety was measured via self-reported scales. Due to heterogeneity in anxiety measures, results were synthesized narratively. Compared with placebo, the OCD RCT showed significant anxiety worsening [4.31 (1.70, 6.92)]; the Parkinson's disease RCT non-significant improvement [-0.82 (-1.97, 0.33)], and the fibromyalgia and MS RCTs show no significant effects [0.38 (-2.91, 3.67); -2.00 (-7.51, 3.51)]. The pain observational study reported no initial significant effect on anxiety -0.30 (-1.53, 0.93). Quality of life (QoL) worsened with THC in Parkinson's [-0.14 (-0.23, -0.04)] and showed non-significant improvement in MS [0.35 (-1.09, 1.79)]. The evidence quality was rated low to moderate. CONCLUSIONS: Evidence on THC-containing cannabis' effects on anxiety is limited and inconsistent, with heterogeneous measures and mixed findings preventing meaningful quantitative synthesis. Across studies, no consistent evidence of benefit was observed. Higher-quality studies with standardized outcomes are needed to clarify their impact on anxiety and quality of life. Evidence quality was rated as low to moderate, driven by small sample sizes, short durations, and limited generalizability."
+    }
+   ]
+  },
+  "anxiety": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (anxiety[tiab]) AND hasabstract",
+   "matching_records": 106,
+   "selected": [
+    {
+     "pmid": "43160503",
+     "title": "Behavioral and neurobiological effects of isolated and combined cannabidiol interventions in rodent models of autism spectrum disorder: A systematic review.",
+     "journal": "Pharmacology, biochemistry, and behavior",
+     "year": "2026",
+     "authors": [
+      "Domingues",
+      "Félix",
+      "Bezerra"
+     ],
+     "doi": "10.1016/j.pbb.2026.174310",
+     "types": [
+      "Journal Article",
+      "Review"
+     ],
+     "abstract": "Autism Spectrum Disorder (ASD) is a neurodevelopmental condition characterized by persistent challenges in social communication and interaction, along with restricted and repetitive behaviors. Although growing evidence suggests that cannabidiol (CBD) may offer a promising therapeutic approach for ASD, preclinical research remains fragmented, with substantial variation in experimental models, treatment protocols, CBD formulations, and reported outcomes. This systematic review (PROSPERO registration: CRD420251177933) critically assessed the psychopharmacological effects of CBD in rodent models of ASD, focusing on behavioral outcomes, underlying neurobiological mechanisms, and methodological quality. Systematic searches of PubMed, Embase, Web of Science, Scopus, and ProQuest Dissertations & Theses identified 14 eligible articles. Owing to substantial methodological and experimental heterogeneity across studies, a qualitative synthesis was performed using the Synthesis Without Meta-analysis (SWiM) approach. Overall, CBD and CBD-based preparations improved several ASD-relevant behavioral domains, including social interaction, repetitive behaviors, anxiety-like responses, and cognitive impairments in specific models. Neurobiological analyses showed modulation of the endocannabinoid system, restoration of the excitation/inhibition balance, anti-inflammatory and antioxidant effects, and changes in gene transcription. Positive outcomes were observed across pharmacological, genetic, and maternal immune activation models, suggesting that CBD acts through convergent neurobiological pathways implicated in ASD pathophysiology. Nevertheless, important caveats were identified, including marked variability in experimental protocols and methodological shortcomings, such as insufficient reporting of randomization, blinding, and allocation concealment, and the underrepresentation of female animals. Overall, this review synthesizes current behavioral, neurobiological, and methodological evidence on CBD and CBD-based preparations in rodent models of ASD. It highlights their therapeutic potential and the need for standardized preclinical studies that directly compare isolated CBD with CBD-based formulations and combinations."
+    },
+    {
+     "pmid": "43177764",
+     "title": "Cannabidiol Use During Pregnancy: A Systematic Review of Human, Placental and Fetal Evidence.",
+     "journal": "Birth defects research",
+     "year": "2026",
+     "authors": [
+      "Poupin",
+      "Desbourdes",
+      "Pillet"
+     ],
+     "doi": "10.1002/bdr2.70148",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "BACKGROUND: Cannabidiol (CBD) use has increased substantially among women of reproductive age and is frequently perceived as a safe, nonpsychoactive alternative to cannabis. Pregnant women increasingly report using CBD products to manage nausea, anxiety, insomnia, and pain. However, the safety of prenatal CBD exposure remains poorly understood. METHODS: We conducted a systematic review of the literature following PRISMA recommendations. Searches were performed in PubMed, Embase, PsycINFO, the Cochrane Library, and gray literature sources. Studies evaluating CBD exposure during pregnancy and reporting outcomes related to pregnancy, placental function, fetal development, or offspring health were considered eligible. Human observational studies and ex vivo studies using human placental or fetal tissues were included. Data extraction and quality assessment were performed using standardized methods. RESULTS: A total of six human-based studies met the inclusion criteria, including four ex vivo studies and two epidemiological observational studies. Experimental evidence demonstrated that CBD crosses the placental barrier, accumulates within placental tissue, and alters key placental protective mechanisms, including inhibition of the breast cancer resistance protein (BCRP) transporter. Human fetal tissue studies reported reduced testosterone secretion and altered testicular development following CBD exposure. Epidemiological studies suggested associations between prenatal CBD exposure and several congenital anomalies, although the certainty of evidence was low and causality could not be established. Additional placental studies identified disruptions in tryptophan metabolism and pathways involved in fetal neurodevelopment. CONCLUSION: Current evidence regarding CBD use during pregnancy is limited and predominantly based on experimental and observational studies with a low level of certainty. Nevertheless, available data raise concerns regarding placental function, fetal endocrine development, and potential congenital and neurodevelopmental effects. In the absence of robust safety data, CBD cannot currently be considered safe during pregnancy, and healthcare professionals should counsel pregnant women accordingly."
+    },
+    {
+     "pmid": "42966680",
+     "title": "Safety and efficacy of cannabinoid-based interventions in Parkinson's disease: A frequentist and bayesian meta-analysis of randomized controlled trials.",
+     "journal": "Revue neurologique",
+     "year": "2026",
+     "authors": [
+      "Fernandes",
+      "Tudella",
+      "Klostermann"
+     ],
+     "doi": "10.1016/j.neurol.2026.10.009",
+     "types": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Systematic Review"
+     ],
+     "abstract": "INTRODUCTION: Idiopathic Parkinson's disease is a progressive neurodegenerative disorder with motor and non-motor symptoms that may remain inadequately controlled by conventional therapies. Cannabinoid-based interventions have emerged as potential symptomatic treatments, but clinical evidence remains limited and heterogeneous. We assessed their efficacy and safety using complementary frequentist and Bayesian meta-analyses of randomized controlled trials. METHODS: This systematic review followed PRISMA 2020. PubMed, Embase, and Cochrane Central were searched from inception through December 2025. Eligible studies were randomized controlled trials comparing cannabinoid-based interventions with placebo in adults with Parkinson's disease. Random-effects models pooled motor and non-motor disease severity, cognition, anxiety, depression, quality of life, and adverse events. Bayesian random-effects models were applied in parallel to characterize posterior treatment effects and uncertainty. RESULTS: Seven randomized controlled trials were included. Frequentist analyses did not identify clear differences between cannabinoid-based interventions and placebo across efficacy outcomes. Cannabinoid-based interventions increased the risk of confusion (risk ratio, 4.44; 95% confidence interval, 1.17-16.87) and dizziness (risk ratio, 2.78; 95% confidence interval, 1.65-4.68). Bayesian analyses showed posterior probabilities of any benefit of 74.0% for UPDRS III and 71.0% for cognition; probabilities of exceeding the prespecified standardized effect threshold of 0.20 were 42.8% and 54.8%, respectively, with substantial uncertainty across outcomes. CONCLUSION: Current randomized evidence is insufficient to establish clinically meaningful benefits of cannabinoid-based interventions in Parkinson's disease and suggests increased risk of some adverse events. Interpretation is limited by few trials and participants, short follow-up, intervention heterogeneity, and imprecise estimates."
+    }
+   ]
+  },
+  "depression": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (depress*[tiab]) AND hasabstract",
+   "matching_records": 76,
+   "selected": [
+    {
+     "pmid": "42966680",
+     "title": "Safety and efficacy of cannabinoid-based interventions in Parkinson's disease: A frequentist and bayesian meta-analysis of randomized controlled trials.",
+     "journal": "Revue neurologique",
+     "year": "2026",
+     "authors": [
+      "Fernandes",
+      "Tudella",
+      "Klostermann"
+     ],
+     "doi": "10.1016/j.neurol.2026.10.009",
+     "types": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Systematic Review"
+     ],
+     "abstract": "INTRODUCTION: Idiopathic Parkinson's disease is a progressive neurodegenerative disorder with motor and non-motor symptoms that may remain inadequately controlled by conventional therapies. Cannabinoid-based interventions have emerged as potential symptomatic treatments, but clinical evidence remains limited and heterogeneous. We assessed their efficacy and safety using complementary frequentist and Bayesian meta-analyses of randomized controlled trials. METHODS: This systematic review followed PRISMA 2020. PubMed, Embase, and Cochrane Central were searched from inception through December 2025. Eligible studies were randomized controlled trials comparing cannabinoid-based interventions with placebo in adults with Parkinson's disease. Random-effects models pooled motor and non-motor disease severity, cognition, anxiety, depression, quality of life, and adverse events. Bayesian random-effects models were applied in parallel to characterize posterior treatment effects and uncertainty. RESULTS: Seven randomized controlled trials were included. Frequentist analyses did not identify clear differences between cannabinoid-based interventions and placebo across efficacy outcomes. Cannabinoid-based interventions increased the risk of confusion (risk ratio, 4.44; 95% confidence interval, 1.17-16.87) and dizziness (risk ratio, 2.78; 95% confidence interval, 1.65-4.68). Bayesian analyses showed posterior probabilities of any benefit of 74.0% for UPDRS III and 71.0% for cognition; probabilities of exceeding the prespecified standardized effect threshold of 0.20 were 42.8% and 54.8%, respectively, with substantial uncertainty across outcomes. CONCLUSION: Current randomized evidence is insufficient to establish clinically meaningful benefits of cannabinoid-based interventions in Parkinson's disease and suggests increased risk of some adverse events. Interpretation is limited by few trials and participants, short follow-up, intervention heterogeneity, and imprecise estimates."
+    },
+    {
+     "pmid": "42753475",
+     "title": "Exploring the potential benefits of combining cannabidiol and beta-caryophyllene for neuropathic and inflammatory pain: A systematic review.",
+     "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+     "year": "2026",
+     "authors": [
+      "Benamar"
+     ],
+     "doi": "10.1016/j.phymed.2026.158798",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "PURPOSE: In this review, we examined the analgesic effect of the combination of cannabidiol (CBD) and beta-caryophyllene (BCP) in different pain conditions. METHODS: A systematic review was conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines. Literature searches were performed across major academic databases (Google Scholar, Web of Science, and PubMed) from 2009 to 2026 to identify studies investigating the analgesic effect of the combination of CBD and BCP. RESULTS: The search identified 31 records. Ten reports were screened and assessed for eligibility, and five studies met the inclusion and exclusion criteria. Findings consistently demonstrate that the combination of CBD and BCP reduces neuropathic and inflammatory pain in rodent models. This effect does not result in adverse outcomes associated with cannabinoid receptor 1 (CB1). This review discusses potential mechanisms by which this combination produces synergistic analgesic effects. CONCLUSION: The literature discussed in this review suggests that the combination of CBD and BCP can work in synergy in chronic pain without cannabinoid receptor 1 central side effects. These preclinical findings provide the rationale for future preclinical and clinical studies."
+    },
+    {
+     "pmid": "43047344",
+     "title": "Effectiveness and safety of different administration routes of medical cannabis or cannabinoids for chronic pain in adults: a systematic review and network meta-analysis with GRADE assessment.",
+     "journal": "Frontiers in pharmacology",
+     "year": "2026",
+     "authors": [
+      "Zhao",
+      "Jiang",
+      "Yu"
+     ],
+     "doi": "10.3389/fphar.2026.1895235",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "BACKGROUND: Chronic pain lasting more than 3 months affects more than one billion people globally, ranking as the third most prevalent health burden, after cardiovascular diseases and malignancies. This study aimed to evaluate the effectiveness and safety of medical cannabis or cannabinoids for chronic pain in adults, with prespecified subgroup analyses stratified by pain etiology and administration route to support precision pain management. METHODS: A systematic literature search was conducted across PubMed, EMBASE, and the Cochrane Library from each database's inception to 15 March 2025. The certainty of evidence was assessed with the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) framework. The focused outcomes were pain relief, sleep quality, physical and emotional functioning, anxiety, depression, and adverse events. RESULTS: Twenty-eight studies were involved. Compared to placebo, palmitoylethanolamide (PEA) (SMD = -0.82, 95% CI:-1.36 to -0.29; very low) and tetrahydrocannabinol (THC) (SMD = -0.41, 95% CI:-0.74 to -0.07; low) provided pain relief, and a THC/cannabidiol (CBD) combination significantly improved sleep quality (SMD = -0.43, 95% CI:-0.62 to -0.24; moderate). Regarding safety outcomes, compared to placebo, THC (RR = 3.55, 95% CI: 2.21 to 5.68; low) and THC/CBD (RR = 2.70, 95% CI: 1.60 to 4.53; high) had a relatively high rate of dizziness, and THC (RR = 2.72, 95% CI: 1.76 to 4.22; low) and THC/CBD (RR = 2.92, 95% CI: 1.74 to 4.90; high) had a significant risk of somnolence. THC/CBD elevated nausea risk (RR = 1.81, 95% CI: 1.26 to 2.60; high), while THC increased dry mouth incidence (RR = 3.14, 95% CI: 1.75 to 5.63; moderate). Additionally, compared with placebo for pain relief, CBD demonstrated the greatest effectiveness for cancer-related pain (SMD = -1.62, 95% CI:-2.03 to -1.21), whereas PEA showed optimal effectiveness in non-cancer-related pain (SMD = -0.82, 95% CI:-1.31 to -0.33). CONCLUSION: This study suggested that medical cannabis or cannabinoids might have certain efficacy for adult chronic pain. PEA and THC provided pain relief, while the THC/CBD combination showed a potential benefit for sleep quality improvement. THC was associated with increased risks of dizziness, somnolence, and dry mouth, and THC/CBD was associated with dizziness, somnolence, and nausea. Subgroup analyses suggested that treatment response might vary by pain etiology and administration route. Given that the evidence certainty is mainly low to very low, the research conclusion still requires a large sample and high-quality randomized controlled trials (RCTs) to be verified. SYSTEMATIC REVIEW REGISTRATION: https://osf.io/h56g9, Unique Identifier: 10.17605/OSF.IO/H56G9."
+    }
+   ]
+  },
+  "PTSD": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (post-traumatic[tiab] OR PTSD[tiab]) AND hasabstract",
+   "matching_records": 27,
+   "selected": [
+    {
+     "pmid": "42997457",
+     "title": "Effectiveness, safety and therapeutic potential of medical cannabis across treatment-resistant neuropsychiatric disorders: systematic review and meta-analysis.",
+     "journal": "EClinicalMedicine",
+     "year": "2026",
+     "authors": [
+      "Guo",
+      "Zong",
+      "Ma"
+     ],
+     "doi": "10.1016/j.eclinm.2026.104299",
+     "types": [
+      "Journal Article"
+     ],
+     "abstract": "BACKGROUND: Medical cannabis has been suggested to have a therapeutic role in selected treatment-resistant neuropsychiatric disorders. We analyzed the available evidence to assess the effectiveness and safety of these interventions in treatment-resistant neuropsychiatric disorders. METHODS: For this systematic review and meta-analysis, we searched Web of Science, Cochrane, Embase, EBSCO, and PubMed for studies published between January 1, 1970, and April 25, 2026. We considered studies examining any type or formulation of medical cannabis in treatment-resistant neuropsychiatric disorders. Primary outcomes were disorder-specific clinical improvement measures. Safety outcomes were adverse events, serious adverse events, and withdrawals due to adverse events. Evidence from studies was synthesized as equivalent odds ratios (eORs) for comparative outcomes and as pooled proportions for single-arm safety outcomes, via random-effects meta-analyses. Risk of bias was assessed using RoB 2 for randomized trials, ROBINS-I for non-randomized studies, and structured quality assessment for case series and case reports, and certainty of evidence was assessed with GRADE. This study is registered with PROSPERO, CRD420251148868. FINDINGS: 127 eligible studies were included, of which 32 studies involving 3645 participants contributed to meta-analysis. Meta-analysis showed improvement in drug-resistant epilepsy (eOR 0.50, 95% confidence interval (CI) 0.34-0.72), refractory pain (eOR = 0.48, 95% CI = 0.30-0.78), and refractory multiple sclerosis spasticity (eOR = 0.22, 95% CI = 0.07-0.75). Evidence for psychiatric disorders was scarce. Small randomized trials reported improvement in PTSD-related nightmares and cannabis dependence after failed cessation. Uncontrolled studies reported improvements in hyperarousal, residual obsessive-compulsive symptoms, and refractory Tourette syndrome. Findings for treatment-resistant anxiety were inconsistent, and schizophrenia did not show a reliable therapeutic effect. Controlled analyses showed higher odds of any adverse events in drug-resistant epilepsy (eOR = 2.22, 95% CI = 1.52-3.23) and refractory multiple sclerosis (eOR = 1.89, 95% CI = 1.01-3.52), with higher odds of serious adverse events and withdrawals due to adverse events also observed in drug-resistant epilepsy. In single-arm and real-world studies, pooled proportions of any adverse events ranged from 15.5% in multiple sclerosis to 66.0% in Tourette syndrome, with substantial heterogeneity. INTERPRETATION: Adjunctive pharmaceutical cannabidiol has the most consistent comparative evidence for reducing seizure frequency in selected drug-resistant epilepsy. Evidence for refractory pain and multiple sclerosis is heterogeneous and varies by clinical indication, cannabinoid formulation, and outcome definition. Evidence in treatment-resistant psychiatric disorders remains limited and is insufficient to support routine clinical recommendations. Further high-quality studies directly examining diagnosis-specific and formulation-specific effects, safety, and tolerability are needed. FUNDING: STI2030-Major Projects and the National Natural Science Foundation of China."
+    },
+    {
+     "pmid": "42617303",
+     "title": "Cannabis and cannabinoids for the treatment of mental and substance use disorders and symptoms: A systematic review and meta-analysis of experimental and observational studies.",
+     "journal": "Psychiatry research",
+     "year": "2026",
+     "authors": [
+      "Bharat",
+      "Huang",
+      "Campbell"
+     ],
+     "doi": "10.1016/j.psychres.2026.117380",
+     "types": [
+      "Systematic Review",
+      "Journal Article",
+      "Meta-Analysis"
+     ],
+     "abstract": "BACKGROUND: Interest in cannabinoids for mental and substance use disorders is increasing. We examined experimental and observational evidence for treating these disorders and their symptoms. METHODS: Systematic review and meta-analysis (PROSPERO CRD42023467536). We searched CENTRAL, MEDLINE, Embase and PsycINFO to May 2025 for studies of cannabinoids in adults (≥18 years) with ADHD, anxiety, depression, PTSD, psychosis or Tourette syndrome, or alcohol, cannabis, opioid or tobacco use disorders. Two reviewers screened, extracted and assessed quality using a risk-of-bias tool and GRADE. RESULTS: We included 82 experimental and 118 observational studies. In RCTs, cannabinoids reduced anxiety symptoms (SMD=-0.40; 95% CI: -0.57, -0.23; I²=90%) and, in one small trial, PTSD symptoms (SMD=-2.60; 95% CI: -4.58, -0.62; n=20), with trivial-to-no effect on depression (SMD=-0.20; 95% CI: -0.43, 0.04; I²=91.6%), ADHD, psychosis and Tourette syndrome. Much anxiety and depression evidence came from symptoms measured as secondary outcomes in other primary conditions. Cannabinoids worsened cannabis use disorder severity in one RCT (SMD=2.35; 95% CI: 1.49, 3.21), with no effect on craving or withdrawal; evidence for alcohol, opioid and tobacco use disorders was very limited. Observational studies suggested improvements but had high risk of bias. The only significant safety finding was increased withdrawals due to adverse events with THC (OR=2.78; 95% CI: 1.66, 4.65). Certainty was predominantly very low. DISCUSSION: The evidence base shows very low certainty, high heterogeneity and methodological limitations, and is insufficient to support cannabinoids as first-line treatment. Signals for anxiety and PTSD are limited by indirectness and low certainty; no benefit was evident for depression; THC-related safety signals warrant careful consideration."
+    },
+    {
+     "pmid": "41640005",
+     "title": "Tailored psychotherapy and AI-enhanced contingency management for co-occurring disorders in cannabis use disorder: a systematic review.",
+     "journal": "Journal of addictive diseases",
+     "year": "2026",
+     "authors": [
+      "Mishra",
+      "Mishra",
+      "Rath"
+     ],
+     "doi": "10.1080/10550887.2026.2616726",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "BACKGROUND: Cannabis use disorder (CUD) commonly co-occurs with depression, post-traumatic stress disorder (PTSD), anxiety, and attention-deficit/hyperactivity disorder (ADHD), resulting in poorer outcomes and underscoring the need for tailored interventions. Contingency management (CM) is one of the most effective behavioral treatments for substance use disorders, and emerging applications of artificial intelligence (AI) may enhance CM by predicting relapse risk and personalizing incentives. This review evaluates evidence on integrated interventions for CUD with co-occurring disorders and the developing role of AI-enhanced CM. METHODS: A systematic search of PubMed, PsycINFO, Embase, and Web of Science (through October 2025) identified clinical studies and systematic reviews on tailored interventions for CUD with depression, PTSD, anxiety, or ADHD, as well as research on AI-driven CM. Data were extracted on study design, interventions, and outcomes. RESULTS: Thirty-eight studies met inclusion criteria. Integrated cognitive-behavioral therapies improved psychiatric symptoms and reduced cannabis use, particularly in depression and PTSD. Pharmacotherapies showed inconsistent benefits, while ADHD-focused behavioral and stimulant-based approaches demonstrated promising reductions in cannabis use. AI applications such as machine-learning prediction of relapse using smartphone/sensor data, remote CM delivery, and reinforcement-learning-based incentive optimization-improved attendance, abstinence verification, and reward efficiency. CONCLUSION: Integrated psychosocial approaches and AI-augmented CM offer complementary pathways for improving outcomes in individuals with CUD and co-occurring disorders. Combining personalized psychotherapy with adaptive, technology-assisted reinforcement may strengthen treatment efficacy."
+    }
+   ]
+  },
+  "psychosis (harm)": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (psychosis[tiab] OR schizophrenia[tiab]) AND hasabstract",
+   "matching_records": 114,
+   "selected": [
+    {
+     "pmid": "43149474",
+     "title": "Antipsychotic-like effects of cannabidiol in animal models of schizophrenia: A systematic review.",
+     "journal": "Schizophrenia research",
+     "year": "2026",
+     "authors": [
+      "Leite",
+      "Borsato",
+      "Rosário"
+     ],
+     "doi": "10.1016/j.schres.2026.11.024",
+     "types": [
+      "Journal Article",
+      "Review"
+     ],
+     "abstract": "Schizophrenia involves positive, negative, and cognitive symptom domains. Conventional antipsychotics inadequately address negative and cognitive impairments, fostering persistent functional disability. Cannabidiol (CBD) has emerged as a potential therapeutic candidate, but its across-model efficacy and neurobiological mechanisms require critical synthesis. A systematic review was conducted by searching electronic databases (PubMed/MEDLINE, Embase, and APA PsycINFO up to October 2026). Preclinical studies utilizing pharmacological, genetic, or neurodevelopmental animal models of schizophrenia evaluating the therapeutic potential of CBD were included. Methodological factors influencing translational validity were systematically assessed. A total of 41 publications (39 independent studies) met the inclusion criteria. Most studies reported antipsychotic-like effects of CBD, with the clearest and most reproducible benefits in negative and cognitive symptom domains. Findings were not uniform, however: a minority of studies reported no effect, and one reported impairment of social recognition memory by CBD itself. Substantial heterogeneity exists across experimental paradigms, notably regarding administration routes. The predominance of intraperitoneal injection in animal models, contrasting with clinical oral administration, introduces critical pharmacokinetic variability affecting central nervous system bioavailability. Preclinical data supports the therapeutic potential of CBD for negative and cognitive symptoms in schizophrenia. However, procedural heterogeneity limits definitive conclusions. Future research must delineate precise molecular and circuit-level mechanisms, optimize translational dosing routes, and standardize experimental paradigms."
+    },
+    {
+     "pmid": "43041760",
+     "title": "Cannabis use and duration of untreated psychosis: a systematic review of clinical predictors and neurobiological correlates.",
+     "journal": "Frontiers in psychiatry",
+     "year": "2026",
+     "authors": [
+      "Ricci",
+      "Chiappini",
+      "Martinotti"
+     ],
+     "doi": "10.3389/fpsyt.2026.1986256",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "BACKGROUND: Duration of untreated psychosis (DUP) is an established prognostic factor in first-episode psychosis, and cannabis use is highly prevalent in these populations, yet whether and in which direction the two are related remains unclear. OBJECTIVE: To review the evidence on cannabis use and DUP in first-episode psychosis, with attention to how exposure and outcome have been defined. METHODS: Five databases were searched for observational studies reporting DUP in relation to cannabis use, either directly or alongside other variables. Quality was appraised with Newcastle-Ottawa Scale, and findings were synthesised narratively. RESULTS: Twenty-three studies were included, with samples ranging from 33 to 1,266 patients. The direction of the associations varied with the definition of exposure. Among studies assessing current or recent use, one small sample reported a significantly shorter DUP and two pointed in the same direction, whereas the two largest samples reported a longer untreated period and several found no difference. Among studies assessing lifetime use or a cannabis use disorder, none reported a shorter DUP. Both studies examining adolescents reported longer DUP among users, and where cannabis was analysed jointly with social or genetic moderators its association depended on the context of use. Smaller unadjusted samples tended to favour shorter DUP, larger representative ones did not. CONCLUSIONS: The evidence does not support a consistently shorter DUP among cannabis users. The direction of the association appears to depend on how exposure is defined, on age and on setting, and the variability in the operationalisation of DUP further limits comparability."
+    },
+    {
+     "pmid": "42997457",
+     "title": "Effectiveness, safety and therapeutic potential of medical cannabis across treatment-resistant neuropsychiatric disorders: systematic review and meta-analysis.",
+     "journal": "EClinicalMedicine",
+     "year": "2026",
+     "authors": [
+      "Guo",
+      "Zong",
+      "Ma"
+     ],
+     "doi": "10.1016/j.eclinm.2026.104299",
+     "types": [
+      "Journal Article"
+     ],
+     "abstract": "BACKGROUND: Medical cannabis has been suggested to have a therapeutic role in selected treatment-resistant neuropsychiatric disorders. We analyzed the available evidence to assess the effectiveness and safety of these interventions in treatment-resistant neuropsychiatric disorders. METHODS: For this systematic review and meta-analysis, we searched Web of Science, Cochrane, Embase, EBSCO, and PubMed for studies published between January 1, 1970, and April 25, 2026. We considered studies examining any type or formulation of medical cannabis in treatment-resistant neuropsychiatric disorders. Primary outcomes were disorder-specific clinical improvement measures. Safety outcomes were adverse events, serious adverse events, and withdrawals due to adverse events. Evidence from studies was synthesized as equivalent odds ratios (eORs) for comparative outcomes and as pooled proportions for single-arm safety outcomes, via random-effects meta-analyses. Risk of bias was assessed using RoB 2 for randomized trials, ROBINS-I for non-randomized studies, and structured quality assessment for case series and case reports, and certainty of evidence was assessed with GRADE. This study is registered with PROSPERO, CRD420251148868. FINDINGS: 127 eligible studies were included, of which 32 studies involving 3645 participants contributed to meta-analysis. Meta-analysis showed improvement in drug-resistant epilepsy (eOR 0.50, 95% confidence interval (CI) 0.34-0.72), refractory pain (eOR = 0.48, 95% CI = 0.30-0.78), and refractory multiple sclerosis spasticity (eOR = 0.22, 95% CI = 0.07-0.75). Evidence for psychiatric disorders was scarce. Small randomized trials reported improvement in PTSD-related nightmares and cannabis dependence after failed cessation. Uncontrolled studies reported improvements in hyperarousal, residual obsessive-compulsive symptoms, and refractory Tourette syndrome. Findings for treatment-resistant anxiety were inconsistent, and schizophrenia did not show a reliable therapeutic effect. Controlled analyses showed higher odds of any adverse events in drug-resistant epilepsy (eOR = 2.22, 95% CI = 1.52-3.23) and refractory multiple sclerosis (eOR = 1.89, 95% CI = 1.01-3.52), with higher odds of serious adverse events and withdrawals due to adverse events also observed in drug-resistant epilepsy. In single-arm and real-world studies, pooled proportions of any adverse events ranged from 15.5% in multiple sclerosis to 66.0% in Tourette syndrome, with substantial heterogeneity. INTERPRETATION: Adjunctive pharmaceutical cannabidiol has the most consistent comparative evidence for reducing seizure frequency in selected drug-resistant epilepsy. Evidence for refractory pain and multiple sclerosis is heterogeneous and varies by clinical indication, cannabinoid formulation, and outcome definition. Evidence in treatment-resistant psychiatric disorders remains limited and is insufficient to support routine clinical recommendations. Further high-quality studies directly examining diagnosis-specific and formulation-specific effects, safety, and tolerability are needed. FUNDING: STI2030-Major Projects and the National Natural Science Foundation of China."
+    }
+   ]
+  },
+  "cannabis use disorder (harm)": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (cannabis use disorder[tiab] OR dependence[tiab]) AND hasabstract",
+   "matching_records": 137,
+   "selected": [
+    {
+     "pmid": "41173239",
+     "title": "Barriers and facilitators to implementing brief motivational interventions for cannabis use disorder in routine practice: a systematic review.",
+     "journal": "Journal of addictive diseases",
+     "year": "2027",
+     "authors": [
+      "Mishra",
+      "Mishra",
+      "Rath"
+     ],
+     "doi": "10.1080/10550887.2025.2573362",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Review"
+     ],
+     "abstract": "Cannabis use disorder (CUD) is an escalating global public health issue, especially amid growing legalization. Despite its cognitive, psychological, and social harms, many individuals with CUD do not access treatment, often due to stigma, limited awareness, or service inaccessibility. Brief Motivational Interventions (BMIs), based on motivational interviewing, offer a promising, accessible, and cost-effective approach to addressing CUD in routine clinical settings. However, qualitative evidence on the practical implementation and perceived effectiveness of BMIs remains limited. This systematic review aims to synthesize qualitative evidence on the barriers and facilitators to implementing and delivering BMIs for CUD in routine practice, as perceived by healthcare providers, patients, and other stakeholders. A systematic search will be conducted across PubMed, Embase, PsycINFO, CINAHL, Web of Science, and Scopus. The search strategy will incorporate four conceptual domains: cannabis use disorder, brief motivational interventions, implementation/perceptions, and clinical setting. Eligible studies will include qualitative or mixed-methods designs with distinct qualitative components, published in English since 2000. Methodological quality will be assessed using the Joanna Briggs Institute (JBI) checklist, and data will be synthesized using thematic synthesis. The review will identify key contextual factors influencing BMI adoption and success, offering evidence to guide policy, professional training, and implementation strategies for improving cannabis intervention practices. This review highlights that successful implementation of Brief Motivational Interventions for Cannabis Use Disorder depends on provider readiness, training adequacy, systemic support, and culturally sensitive approaches. Addressing these multilevel factors is essential for wider adoption in clinical practice."
+    },
+    {
+     "pmid": "43147706",
+     "title": "Pharmacological Smoking Cessation Interventions in People with Cannabis, Opioid, or Stimulant Use Disorders: A Systematic Review.",
+     "journal": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
+     "year": "2026",
+     "authors": [
+      "Brar",
+      "Brula",
+      "Ballard"
+     ],
+     "doi": "10.1093/ntr/ntag275",
+     "types": [
+      "Journal Article"
+     ],
+     "abstract": "INTRODUCTION: Tobacco use disorder (TUD) is highly prevalent among people with cannabis use disorder (CUD), opioid use disorder (OUD), and stimulant use disorder (StUD), encompassing cocaine use disorder and methamphetamine use disorder. TUD increases the severity of other substance use disorders and leads to increased incidence of health complications, resulting in elevated mortality. We reviewed studies that examined the impact of approved pharmacological smoking cessation strategies, either alone or in combination with behavioral interventions, in people with CUD, OUD, and StUD who smoke tobacco cigarettes. METHODS: We registered the systematic review on PROSPERO (CRD42023467758). We searched three databases (PubMed/Medline, Google Scholar, and EMBASE) using specific MeSH terms to identify human clinical trials published in English between January 1st, 2000, and September 30th, 2024. RESULTS: We selected 27 eligible studies, encompassing 1) CUD (n=7); 2) OUD (n=15); and 3) StUD (n=5). Approved pharmacological smoking cessation interventions, such as nicotine replacement therapy (NRT), varenicline, and bupropion, demonstrated poor efficacy in CUD, OUD, and StUD. We identified just four placebo-controlled trials for varenicline (1 in CUD, 2 in OUD, and 1 in StUD). Varenicline showed the most promise in StUD, short-term benefit in CUD, and, paradoxically, no benefit over placebo in two well-controlled OUD trials. Just four studies performed the recommended biochemical verification using both exhaled carbon monoxide (CO) and urine cotinine. CONCLUSIONS: Across the three disorders, pharmacological smoking cessation interventions demonstrated poor efficacy. More importantly, these conclusions were drawn from a sparse number of studies. Outcome measures were inconsistent across studies."
+    },
+    {
+     "pmid": "42603629",
+     "title": "Varenicline for the management of cannabis use disorder: A systematic review.",
+     "journal": "Journal of substance use and addiction treatment",
+     "year": "2026",
+     "authors": [
+      "Craig",
+      "Waldmann",
+      "Daglish"
+     ],
+     "doi": "10.1016/j.josat.2026.210090",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "INTRODUCTION: Cannabis use disorder (CUD) is one of the highest prevalence mental health conditions globally. Psychosocial treatments for CUD have modest efficacy. There are currently no approved adjunctive pharmacological approaches for CUD. Varenicline, a nicotinic receptor partial agonist approved for use in smoking cessation, has shown promise as a treatment for CUD. This study aims to synthesise the literature on the efficacy of varenicline in treating CUD. A secondary aim is to examine the tolerability of varenicline and its effect on concurrent tobacco use within CUD treatment. METHODS: A pre-registered systematic review of records extracted from Ovid MEDLINE ALL, CINAHL Complete, APA PsycInfo, Embase, Cochrane Central Register of Controlled Trials, Web of Science Core Collection, Scopus, Clinicaltrials.gov, the WHO International Clinical Trials Registry, and Google Scholar (final extraction March 2025). Original peer-reviewed studies assessing the effect of varenicline on cannabis use or CUD in adolescents (13-18 years) or adults (18-65 years) were included. Risk of bias and study quality assessments were conducted. RESULTS: Five studies were identified as eligible for inclusion (total N = 299). Four studies were Randomized Controlled Trials and one was a case series. Two studies were assessed as poor quality, two as fair quality and one good quality. Narrative synthesis of studies was conducted because of lack of compatible study methodologies required for meta-analytic approaches. Mixed results were found on the efficacy of varenicline on cannabis use across studies. The single high-quality study demonstrated significant reductions in cannabis use and cannabis withdrawal symptoms. The three studies reporting on the secondary outcome of tolerability also demonstrated inconsistent findings. The high-quality study found no difference in participants experiencing at least one adverse event between the varenicline and placebo groups, however nausea was reported more frequently in the varenicline group. Inconsistent findings were observed across the four studies that measured concurrent tobacco use, with the one high-quality study reporting no differences in cigarettes per day over the treatment phase between the varenicline and placebo groups. CONCLUSIONS: There is currently insufficient data to draw confident conclusions about the efficacy and tolerability of varenicline as treatment for CUD in youth and adult populations."
+    }
+   ]
+  },
+  "driving and cognition (harm)": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (driving[tiab] OR cognit*[tiab] OR crash*[tiab]) AND hasabstract",
+   "matching_records": 164,
+   "selected": [
+    {
+     "pmid": "41173239",
+     "title": "Barriers and facilitators to implementing brief motivational interventions for cannabis use disorder in routine practice: a systematic review.",
+     "journal": "Journal of addictive diseases",
+     "year": "2027",
+     "authors": [
+      "Mishra",
+      "Mishra",
+      "Rath"
+     ],
+     "doi": "10.1080/10550887.2025.2573362",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Review"
+     ],
+     "abstract": "Cannabis use disorder (CUD) is an escalating global public health issue, especially amid growing legalization. Despite its cognitive, psychological, and social harms, many individuals with CUD do not access treatment, often due to stigma, limited awareness, or service inaccessibility. Brief Motivational Interventions (BMIs), based on motivational interviewing, offer a promising, accessible, and cost-effective approach to addressing CUD in routine clinical settings. However, qualitative evidence on the practical implementation and perceived effectiveness of BMIs remains limited. This systematic review aims to synthesize qualitative evidence on the barriers and facilitators to implementing and delivering BMIs for CUD in routine practice, as perceived by healthcare providers, patients, and other stakeholders. A systematic search will be conducted across PubMed, Embase, PsycINFO, CINAHL, Web of Science, and Scopus. The search strategy will incorporate four conceptual domains: cannabis use disorder, brief motivational interventions, implementation/perceptions, and clinical setting. Eligible studies will include qualitative or mixed-methods designs with distinct qualitative components, published in English since 2000. Methodological quality will be assessed using the Joanna Briggs Institute (JBI) checklist, and data will be synthesized using thematic synthesis. The review will identify key contextual factors influencing BMI adoption and success, offering evidence to guide policy, professional training, and implementation strategies for improving cannabis intervention practices. This review highlights that successful implementation of Brief Motivational Interventions for Cannabis Use Disorder depends on provider readiness, training adequacy, systemic support, and culturally sensitive approaches. Addressing these multilevel factors is essential for wider adoption in clinical practice."
+    },
+    {
+     "pmid": "43160503",
+     "title": "Behavioral and neurobiological effects of isolated and combined cannabidiol interventions in rodent models of autism spectrum disorder: A systematic review.",
+     "journal": "Pharmacology, biochemistry, and behavior",
+     "year": "2026",
+     "authors": [
+      "Domingues",
+      "Félix",
+      "Bezerra"
+     ],
+     "doi": "10.1016/j.pbb.2026.174310",
+     "types": [
+      "Journal Article",
+      "Review"
+     ],
+     "abstract": "Autism Spectrum Disorder (ASD) is a neurodevelopmental condition characterized by persistent challenges in social communication and interaction, along with restricted and repetitive behaviors. Although growing evidence suggests that cannabidiol (CBD) may offer a promising therapeutic approach for ASD, preclinical research remains fragmented, with substantial variation in experimental models, treatment protocols, CBD formulations, and reported outcomes. This systematic review (PROSPERO registration: CRD420251177933) critically assessed the psychopharmacological effects of CBD in rodent models of ASD, focusing on behavioral outcomes, underlying neurobiological mechanisms, and methodological quality. Systematic searches of PubMed, Embase, Web of Science, Scopus, and ProQuest Dissertations & Theses identified 14 eligible articles. Owing to substantial methodological and experimental heterogeneity across studies, a qualitative synthesis was performed using the Synthesis Without Meta-analysis (SWiM) approach. Overall, CBD and CBD-based preparations improved several ASD-relevant behavioral domains, including social interaction, repetitive behaviors, anxiety-like responses, and cognitive impairments in specific models. Neurobiological analyses showed modulation of the endocannabinoid system, restoration of the excitation/inhibition balance, anti-inflammatory and antioxidant effects, and changes in gene transcription. Positive outcomes were observed across pharmacological, genetic, and maternal immune activation models, suggesting that CBD acts through convergent neurobiological pathways implicated in ASD pathophysiology. Nevertheless, important caveats were identified, including marked variability in experimental protocols and methodological shortcomings, such as insufficient reporting of randomization, blinding, and allocation concealment, and the underrepresentation of female animals. Overall, this review synthesizes current behavioral, neurobiological, and methodological evidence on CBD and CBD-based preparations in rodent models of ASD. It highlights their therapeutic potential and the need for standardized preclinical studies that directly compare isolated CBD with CBD-based formulations and combinations."
+    },
+    {
+     "pmid": "43149474",
+     "title": "Antipsychotic-like effects of cannabidiol in animal models of schizophrenia: A systematic review.",
+     "journal": "Schizophrenia research",
+     "year": "2026",
+     "authors": [
+      "Leite",
+      "Borsato",
+      "Rosário"
+     ],
+     "doi": "10.1016/j.schres.2026.11.024",
+     "types": [
+      "Journal Article",
+      "Review"
+     ],
+     "abstract": "Schizophrenia involves positive, negative, and cognitive symptom domains. Conventional antipsychotics inadequately address negative and cognitive impairments, fostering persistent functional disability. Cannabidiol (CBD) has emerged as a potential therapeutic candidate, but its across-model efficacy and neurobiological mechanisms require critical synthesis. A systematic review was conducted by searching electronic databases (PubMed/MEDLINE, Embase, and APA PsycINFO up to October 2026). Preclinical studies utilizing pharmacological, genetic, or neurodevelopmental animal models of schizophrenia evaluating the therapeutic potential of CBD were included. Methodological factors influencing translational validity were systematically assessed. A total of 41 publications (39 independent studies) met the inclusion criteria. Most studies reported antipsychotic-like effects of CBD, with the clearest and most reproducible benefits in negative and cognitive symptom domains. Findings were not uniform, however: a minority of studies reported no effect, and one reported impairment of social recognition memory by CBD itself. Substantial heterogeneity exists across experimental paradigms, notably regarding administration routes. The predominance of intraperitoneal injection in animal models, contrasting with clinical oral administration, introduces critical pharmacokinetic variability affecting central nervous system bioavailability. Preclinical data supports the therapeutic potential of CBD for negative and cognitive symptoms in schizophrenia. However, procedural heterogeneity limits definitive conclusions. Future research must delineate precise molecular and circuit-level mechanisms, optimize translational dosing routes, and standardize experimental paradigms."
+    }
+   ]
+  },
+  "sleep": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (sleep[tiab] OR insomnia[tiab]) AND hasabstract",
+   "matching_records": 85,
+   "selected": [
+    {
+     "pmid": "43164537",
+     "title": "Cannabinoid-based medicines for sleep outcomes in pain trials: a systematic review and meta-analysis of randomized controlled trials.",
+     "journal": "Scandinavian journal of pain",
+     "year": "2026",
+     "authors": [
+      "Aviram",
+      "Gendler"
+     ],
+     "doi": "10.1515/sjpain-2026-0047",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+     ],
+     "abstract": "OBJECTIVES: Cannabinoid-based medicines (CBMs) are increasingly used for pain, but their effects on sleep remain uncertain. We examined whether randomized pain trials provide clinically interpretable evidence of sleep benefit and evaluated sleep- and sedation-related adverse events (AEs). CONTENT: We conducted a systematic review and meta-analysis/meta-regression of double-blind randomized controlled trials (RCTs) evaluating CBMs for chronic non-cancer pain (CNCP), cancer-related pain, acute pain, or postoperative pain that reported sleep outcomes or sleep-related AEs. PubMed, Google Scholar, and ClinicalTrials.gov were searched through May 2026. SUMMARY: Seventy RCTs involving 8,630 randomized participants were included; 39 contributed to sleep-efficacy analyses and 57 to sleep-related AE analyses. Across heterogeneous subjective sleep instruments, the primary standardized mean-difference (SMD) analysis included 28 CBM arms from 21 RCTs and showed no statistically significant benefit vs. control (Hedges' g=-0.04, 95 % confidence interval [CI] -0.24 to 0.16; p=0.688; I2=86.8 %). A secondary mean-difference (MD) analysis restricted to common 0-10 sleep scales included 39 arms from 30 RCTs and showed a modest benefit favoring CBMs (MD=-0.35, 95 % CI -0.50 to -0.20; I2=61.7 %). Sleep effects were moderated by CBM formulation (QM(5)=26.27, p<0.001) and neuropathic vs. non-neuropathic CNCP (QM(1)=8.49, p<0.005). Study-arm analyses showed that sleep effects were significantly associated with analgesic effects (β=0.813, 95 % CI 0.420 to 1.205; p<0.001). Fatigue, sedation, and somnolence were significantly more frequent with CBMs. OUTLOOK: Randomized evidence does not demonstrate a robust, generalizable sleep benefit of CBMs in pain populations. Any subjective sleep signal appears small, context-dependent, partly aligned with analgesic response, and must be weighed against increased sedation-type AEs."
+    },
+    {
+     "pmid": "43177764",
+     "title": "Cannabidiol Use During Pregnancy: A Systematic Review of Human, Placental and Fetal Evidence.",
+     "journal": "Birth defects research",
+     "year": "2026",
+     "authors": [
+      "Poupin",
+      "Desbourdes",
+      "Pillet"
+     ],
+     "doi": "10.1002/bdr2.70148",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "BACKGROUND: Cannabidiol (CBD) use has increased substantially among women of reproductive age and is frequently perceived as a safe, nonpsychoactive alternative to cannabis. Pregnant women increasingly report using CBD products to manage nausea, anxiety, insomnia, and pain. However, the safety of prenatal CBD exposure remains poorly understood. METHODS: We conducted a systematic review of the literature following PRISMA recommendations. Searches were performed in PubMed, Embase, PsycINFO, the Cochrane Library, and gray literature sources. Studies evaluating CBD exposure during pregnancy and reporting outcomes related to pregnancy, placental function, fetal development, or offspring health were considered eligible. Human observational studies and ex vivo studies using human placental or fetal tissues were included. Data extraction and quality assessment were performed using standardized methods. RESULTS: A total of six human-based studies met the inclusion criteria, including four ex vivo studies and two epidemiological observational studies. Experimental evidence demonstrated that CBD crosses the placental barrier, accumulates within placental tissue, and alters key placental protective mechanisms, including inhibition of the breast cancer resistance protein (BCRP) transporter. Human fetal tissue studies reported reduced testosterone secretion and altered testicular development following CBD exposure. Epidemiological studies suggested associations between prenatal CBD exposure and several congenital anomalies, although the certainty of evidence was low and causality could not be established. Additional placental studies identified disruptions in tryptophan metabolism and pathways involved in fetal neurodevelopment. CONCLUSION: Current evidence regarding CBD use during pregnancy is limited and predominantly based on experimental and observational studies with a low level of certainty. Nevertheless, available data raise concerns regarding placental function, fetal endocrine development, and potential congenital and neurodevelopmental effects. In the absence of robust safety data, CBD cannot currently be considered safe during pregnancy, and healthcare professionals should counsel pregnant women accordingly."
+    },
+    {
+     "pmid": "42574897",
+     "title": "Efficacy of cannabinoids for insomnia and sleep disturbance: A systematic review and meta-analysis of randomized controlled trials.",
+     "journal": "Sleep medicine",
+     "year": "2026",
+     "authors": [
+      "Asim",
+      "Azeem",
+      "Wijdan"
+     ],
+     "doi": "10.1016/j.sleep.2026.109193",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+     ],
+     "abstract": "BACKGROUND: Insomnia is a common sleep disorder that presents with difficulty falling asleep or staying asleep. Standard hypnotics often lead to tolerance and dependency, prompting interest in cannabinoids as alternative sleep aids. This study evaluated the efficacy and safety of cannabinoids in improving sleep among adults with insomnia or poor sleep quality. METHODS: PubMed, EMBASE, Cochrane Library, Scopus, and Web of Science were searched from inception to January 2025 for randomized controlled trials (RCTs) comparing cannabinoids with placebo or melatonin. Primary outcomes were changes in Insomnia Severity Index (ISI) and Pittsburgh Sleep Quality Index (PSQI). Pooled mean differences (MD) or risk ratios (RR) with 95% confidence intervals (CI) were calculated using random-effects models. RESULTS: Ten RCTs involving 2134 participants were included. Cannabinoids significantly reduced insomnia severity (MD -3.73; 95% CI -5.04 to -2.42; p < 0.001) and improved sleep quality (MD -3.94; 95% CI -5.47 to -2.40; p < 0.001). Total sleep time increased by 33.99 min (95% CI 20.39 to 47.60), and sleep efficiency improved by 4.31% (95% CI 3.00 to 5.62). Sleep onset latency was modestly reduced (MD -12.0 min; 95% CI -22.6 to -1.4; p = 0.03). Adverse events, mostly mild dizziness and dry mouth, were more frequent with cannabinoids (RR 3.96; 95% CI 1.75 to 9.00), but no serious harms were observed. CONCLUSION: Cannabinoids improve sleep quality and duration with acceptable safety, offering a potential alternative for managing insomnia. Larger, long-term trials are warranted to define optimal dosing and sustained efficacy."
+    }
+   ]
+  },
+  "cancer": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (cancer[tiab] OR oncolog*[tiab]) AND hasabstract",
+   "matching_records": 100,
+   "selected": [
+    {
+     "pmid": "43197609",
+     "title": "Efficacy and safety of cannabinoids for pain treatment: systematic overview of reviews and updated meta-analysis and meta-regression of RCTs.",
+     "journal": "Scandinavian journal of pain",
+     "year": "2026",
+     "authors": [
+      "Aviram",
+      "Gendler"
+     ],
+     "doi": "10.1515/sjpain-2026-0041",
+     "types": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Systematic Review"
+     ],
+     "abstract": "OBJECTIVES: Pain management remains a major clinical challenge, and cannabis-based medicines (CBMs) have been proposed as potential alternatives, though their efficacy remains uncertain. We conducted a systematic review, meta-analysis and meta-regression of randomized controlled trials (RCTs) evaluating CBMs for clinical pain. CONTENT: PubMed, Google Scholar and ClinicalTrials.gov were searched through August 2026 for double-blind RCTs comparing CBMs with placebo or active comparators in chronic non-cancer pain (CNCP), cancer-related pain, acute clinical pain, or postoperative pain. Random-effects models were used as the primary analytical approach. Risk of bias was assessed using RoB 2, and GRADE domains were evaluated descriptively. SUMMARY: Ninety-four RCTs (10,348 randomized participants; 126 CBM arms) contributed to the efficacy synthesis. CBMs modestly reduced pain overall (mean differenc (MD)=-0.42 on a 0-10 scale; 95 % CI -0.55 to -0.30; I2=91.2 %; p<0.001) and in CNCP (MD=-0.37), with a larger effect estimate in cancer pain (MD=-1.01). No significant benefit was observed in postoperative pain, and sustained efficacy was not demonstrated in CNCP trials lasting ≥12 weeks (MD=-0.08; 95 % CI -0.27 to 0.10). Cluster-robust analyses did not materially alter overall estimates; funnel-plot asymmetry suggested small-study effects. Exploratory meta-regression associated non-first-pass administration with larger effects than oral administration in CNCP (p<0.05), whereas intermediate-duration exposure was associated with smaller effects than acute/short-term exposure (p<0.05); formulation also moderated efficacy overall (p<0.05). CBMs were associated with an increased risk of nervous system (RR=1.81), gastrointestinal (RR=1.67), psychiatric (RR=2.09), and general/administration-site adverse events (AEs) (RR=1.64). OUTLOOK: CBMs provide modest short-term analgesic benefit, but durability is uncertain and non-serious AEs are frequent. Use should be individualized and periodically reassessed."
+    },
+    {
+     "pmid": "43164537",
+     "title": "Cannabinoid-based medicines for sleep outcomes in pain trials: a systematic review and meta-analysis of randomized controlled trials.",
+     "journal": "Scandinavian journal of pain",
+     "year": "2026",
+     "authors": [
+      "Aviram",
+      "Gendler"
+     ],
+     "doi": "10.1515/sjpain-2026-0047",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+     ],
+     "abstract": "OBJECTIVES: Cannabinoid-based medicines (CBMs) are increasingly used for pain, but their effects on sleep remain uncertain. We examined whether randomized pain trials provide clinically interpretable evidence of sleep benefit and evaluated sleep- and sedation-related adverse events (AEs). CONTENT: We conducted a systematic review and meta-analysis/meta-regression of double-blind randomized controlled trials (RCTs) evaluating CBMs for chronic non-cancer pain (CNCP), cancer-related pain, acute pain, or postoperative pain that reported sleep outcomes or sleep-related AEs. PubMed, Google Scholar, and ClinicalTrials.gov were searched through May 2026. SUMMARY: Seventy RCTs involving 8,630 randomized participants were included; 39 contributed to sleep-efficacy analyses and 57 to sleep-related AE analyses. Across heterogeneous subjective sleep instruments, the primary standardized mean-difference (SMD) analysis included 28 CBM arms from 21 RCTs and showed no statistically significant benefit vs. control (Hedges' g=-0.04, 95 % confidence interval [CI] -0.24 to 0.16; p=0.688; I2=86.8 %). A secondary mean-difference (MD) analysis restricted to common 0-10 sleep scales included 39 arms from 30 RCTs and showed a modest benefit favoring CBMs (MD=-0.35, 95 % CI -0.50 to -0.20; I2=61.7 %). Sleep effects were moderated by CBM formulation (QM(5)=26.27, p<0.001) and neuropathic vs. non-neuropathic CNCP (QM(1)=8.49, p<0.005). Study-arm analyses showed that sleep effects were significantly associated with analgesic effects (β=0.813, 95 % CI 0.420 to 1.205; p<0.001). Fatigue, sedation, and somnolence were significantly more frequent with CBMs. OUTLOOK: Randomized evidence does not demonstrate a robust, generalizable sleep benefit of CBMs in pain populations. Any subjective sleep signal appears small, context-dependent, partly aligned with analgesic response, and must be weighed against increased sedation-type AEs."
+    },
+    {
+     "pmid": "43136167",
+     "title": "Real-world effectiveness and safety of Cannabis sativa-derived medicinal products for chronic pain: a systematic review and meta-analysis of prospective observational studies.",
+     "journal": "Scandinavian journal of pain",
+     "year": "2026",
+     "authors": [
+      "Aviram",
+      "Gendler"
+     ],
+     "doi": "10.1515/sjpain-2026-0044",
+     "types": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Systematic Review"
+     ],
+     "abstract": "OBJECTIVES: Cannabis sativa-derived medicinal products are increasingly used for chronic pain, but their real-world effectiveness and safety remain uncertain. We synthesized prospective observational evidence and examined sources of variation in reported outcomes. CONTENT: PubMed/MEDLINE, Google Scholar, and reference lists were searched through April 2026 for prospective non-interventional observational studies, including single-cohort studies and studies with concurrently observed non-randomized comparison groups of cannabinoid treatments for chronic non-cancer or cancer-related pain. Within-arm pain change was standardized to a 0-10 scale and pooled using random-effects models. The primary analysis included botanical products assessed at 3-6 months. Exploratory analyses examined pain type, preparation, route, follow-up, participant characteristics, and attrition. Adverse events (AEs) were coded using MedDRA. SUMMARY: Seventy analyses from 62 publications included 27,539 exposed participants. The primary analysis comprised 25 estimates from 23 studies and 11,282 participants showing a mean 3-6-month pain reduction of 1.59 points (MD=-1.59, 95 % CI -2.14 to -1.04; I2=99.7 %). The standardized analysis was consistent (Hedges' g=-0.99, 95 % CI -1.33 to -0.65). Longer follow-up remained associated with greater improvement after adjustment for dropout in study-level analyses, while greater dropout was independently associated with smaller improvement. Thirty studies reported 21,532 adverse event occurrences; reporting of AEs and serious AEs was heterogeneous, and their relatedness to the cannabinoid treatment could not be verified. OUTLOOK: Prospective cohorts reported pain improvement after treatment initiation; however, the predominantly uncontrolled observational designs, extreme heterogeneity, incomplete exposure characterization, and attrition precluded causal or product-specific conclusions. Standardized reporting is needed before optimal patient-product combinations can be identified."
+    }
+   ]
+  },
+  "inflammatory bowel disease": {
+   "query": "(cannabis[ti] OR cannabinoids[ti] OR cannabinoid[ti] OR cannabidiol[ti] OR dronabinol[ti] OR nabilone[ti] OR nabiximols[ti] OR marijuana[ti]) AND (systematic review[pt] OR meta-analysis[pt] OR systematic review[ti] OR meta-analysis[ti]) AND (\"2018/01/01\"[dp] : \"2026/12/31\"[dp]) AND (inflammatory bowel[tiab] OR Crohn*[tiab] OR ulcerative colitis[tiab]) AND hasabstract",
+   "matching_records": 16,
+   "selected": [
+    {
+     "pmid": "41804536",
+     "title": "Efficacy of Exogenous Cannabinoids in Pre-Clinical Models of Inflammatory Bowel Disease: A Systematic Review and Meta-Analysis.",
+     "journal": "Cannabis and cannabinoid research",
+     "year": "2026",
+     "authors": [
+      "Wang",
+      "Lin",
+      "Liao"
+     ],
+     "doi": "10.1177/25785125261428842",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+     ],
+     "abstract": "BACKGROUND: Exogenous cannabinoids are considered promising therapeutic candidates for inflammatory bowel disease (IBD). However, robust pre-clinical evidence supporting its efficacy remains limited. This systematic review and meta-analysis aimed to evaluate the therapeutic effects of exogenous cannabinoids in animal models of IBD. METHODS: Controlled experimental studies involving animal models of IBD that evaluated the effects of exogenous cannabinoids compared to untreated models were included. Four databases (PubMed, Embase, Web of Science, and the Cochrane Library) were searched up to August 26, 2025. Two independent reviewers conducted study selection, data extraction, and the risk-of-bias assessment. The risk-of-bias assessment was performed using the Systematic Review Center for Laboratory Animal Experimentation tool. Meta-analyses were performed using standardized mean differences (SMDs) and random-effects models. The study was registered in INPLASY (INPLASY202540009). RESULTS: Twenty-seven pre-clinical studies involving 408 animals were included. Compared with controls, exogenous cannabinoids significantly reduced disease activity index (SMD = -3.43; 95% confidence interval [CI]: -4.98 to -1.89; I2 = 83%) and histopathological score (SMD = -4.46; 95% CI: -6.37 to -2.54; I2 = 84%). It also decreased levels of myeloperoxidase (MPO), TNF-α, IL-6, and IL-1β. However, substantial heterogeneity was noted across several outcomes. INTERPRETATION: Exogenous cannabinoids show beneficial effects in pre-clinical IBD models, likely through anti-inflammatory, antioxidant, and barrier-enhancing mechanisms. These findings provide a supportive foundation for future translational research. Nevertheless, the overall certainty of the evidence is limited by unclear randomization, lack of blinding, high heterogeneity, and small sample sizes. Although some clinical trials have already begun exploring its therapeutic potential, further rigorous and standardized animal studies are needed to clarify mechanisms, optimize dosing, and reinforce the translational pathway."
+    },
+    {
+     "pmid": "42231518",
+     "title": "Effectiveness of THC-containing cannabis for inflammatory bowel disease: a systematic review.",
+     "journal": "Journal of cannabis research",
+     "year": "2026",
+     "authors": [
+      "Jugl",
+      "Perez-Vilar",
+      "Galati"
+     ],
+     "doi": "10.1186/s42238-026-00456-2",
+     "types": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "abstract": "BACKGROUND: Patients with inflammatory bowel disease (IBD) increasingly use cannabis. Studies investigating the effectiveness and safety of cannabis as a therapeutic option for IBD have reported conflicting findings, and recent reviews have not incorporated evidence from real-world studies. This systematic review assessed controlled non-interventional studies and interventional trials evaluating the effectiveness of delta-9-tetrahydrocannabinol (THC)-containing cannabis products in patients with IBD. METHODS: The systematic review procedures-including search strategy across four databases, literature screening, data extraction, qualitative result synthesis, and risk of bias assessment-followed the Cochrane Handbook and adhered to PRISMA-compliant reporting. We used the GRADE approach to rate evidence quality for each outcome. INCLUSION CRITERIA: peer-reviewed research on effectiveness or safety of cannabis as treatment modality, control group must be present, quantitative measure of effect/safety on IBD. EXCLUSION CRITERIA: published before 2000, non-English, non-human research, non-cannabis/THC exposures, < 0.3% THC exposure, topical formulations. RESULTS: Four randomized clinical trials (RCTs), and four non-interventional studies met all inclusion criteria. Non-interventional studies exhibited serious or critical risk of bias, leading to their exclusion from evidence ratings. The four RCTs demonstrated high risk of bias, although their evidence quality ratings varied. RCTs assessed adverse events; however, limited safety information was provided. Improvements in one trial were reported for bloating (n = 56) and appetite (n = 56), both rated as low evidence quality. Results for clinical disease activity scores (4 trials, n = 180), daily function, general well-being, general effect on health (1 trial, n = 56), bowel movement frequency (3 trials, n = 148), generic quality of life (3 trials, n = 122) and pain (2 trials, n = 88) were mixed. The outcomes of remission (3 trials, n = 150), weight (1 trial, n = 56), IBDQ (1 trial, n = 60), endoscopic scores (2 trials, n = 88), and nausea (1 trial, n = 56), consistently failed to differ meaningfully between intervention and control. The evidence quality rating for these null or inconclusive results varied from low to medium, with the exception of weight, rated as high, though no effect was reported. CONCLUSIONS: Current evidence is inconclusive as to whether THC-containing cannabis products might have a positive effect in IBD, given heterogenous findings and mostly low-to-moderate evidence quality. Higher quality cannabis research is needed given widespread utilization. TRIAL REGISTRATION: PROSPERO: CRD42023411910."
+    },
+    {
+     "pmid": "39821383",
+     "title": "Cannabis use in Crohn's disease: a systematic review and meta-analysis of randomized controlled trials (RCTs).",
+     "journal": "Irish journal of medical science",
+     "year": "2025",
+     "authors": [
+      "Vaid",
+      "Fareed",
+      "Qader"
+     ],
+     "doi": "10.1007/s11845-024-03844-w",
+     "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+     ],
+     "abstract": "OBJECTIVE: This meta-analysis aims to systematically evaluate the efficacy and safety of cannabis in the management of Crohn's disease (CD) by synthesizing evidence from randomized controlled trials (RCTs). By adhering to the 2020 PRISMA guidelines and registering the study protocol with PROSPERO, this research intends to offer robust, evidence-based recommendations for healthcare practitioners on the therapeutic potential and clinical implications of cannabis use in CD management. METHODS: A literature search encompassing PubMed, Google Scholar, and the Cochrane Library was conducted to identify relevant RCTs comparing cannabis to placebo or standard therapy in CD patients. Inclusion criteria focused on outcomes such as remission rates, C-reactive protein (CRP) levels, quality of life (QoL), and adverse events (AEs). Statistical analysis using RevMan 5.3 involved weighted mean differences (MD) and 95% confidence intervals to compare outcomes between the cannabis and control groups. RESULTS: The meta-analysis revealed significant findings regarding the impact of cannabis on CD management. The cannabis group exhibited significantly higher clinical remission rates at 8 weeks compared to the control group, with low heterogeneity [MD = - 67.98; 95% CI: (- 100.68, - 35.29)]. However, a statistically significant improvement in QoL was observed in the placebo group compared to the cannabis-treated group [MD = 19.62; 95% CI (14.24 to 25.00)]. There was a non-significant lowering in serum CRP levels compared to the placebo group [MD: - 0.51; 95% CI: (- 1.05, 0.02)]. CONCLUSION: The study concludes that cannabis shows promise as a therapeutic option for CD, demonstrating higher remission rates and potential benefits for disease management. However, it also highlights the need for larger, standardized research studies to solidify conclusions regarding efficacy, safety, and biomarker responses in CD patients."
+    }
+   ]
+  }
+ },
+ "total_reviews_2018_2026": 1008
+}
