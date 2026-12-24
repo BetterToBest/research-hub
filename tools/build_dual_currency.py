@@ -27,6 +27,16 @@ SIMULATION = {  # data/studies/cp-means.json and cp-cost.json, Reference environ
     "opt-in design": [38267, 8.0, 16.0, 14.3, 323882, 0.1],
     "basic income, same total cost as opt-in": [38138, 0.0, 9.8, 11.6, 319526, 0.1],
     "basic income, cost of the opt-in Basic Units only": [12107, 14.8, 27.8, 21.1, 253412, 0.1],
+    # the same files after the Dec 24 correction (engine option yc: 'cash'): half backed, then not backed
+    "corrected, columns": ["backed share", "below 30 days of basic living, %", "below the cost of living, %", "too little wealth, %", "median real wealth, $", "inflation, points a year"],
+    "corrected": {
+        "full-coverage design": [[0.5, 0.5, 4.1, 4.8, 360008, 20.0], [0, 0.5, 4.5, 5.2, 318241, 38.8]],
+        "basic income, same total cost": [[0.5, 0.0, 1.4, 3.0, 329890, 27.2], [0, 0.0, 1.8, 4.3, 296986, 51.0]],
+        "negative income tax, same total cost": [[0.5, 0.0, 0.7, 2.0, 317993, 28.9], [0, 0.0, 1.0, 2.7, 289457, 54.2]],
+        "basic income, cost of the Basic Units only": [[0.5, 9.2, 24.5, 15.7, 289494, 10.1], [0, 8.6, 24.8, 14.9, 278497, 20.0]],
+        "opt-in design": [[0.5, 5.0, 16.2, 10.8, 311757, 19.0], [0, 4.8, 16.6, 10.7, 286459, 36.5]],
+        "basic income, same total cost as opt-in": [[0.5, 0.0, 10.6, 9.0, 309399, 18.1], [0, 0.0, 11.9, 9.6, 285822, 34.3]],
+        "basic income, cost of the opt-in Basic Units only": [[0.5, 11.8, 27.6, 17.6, 281091, 7.8], [0, 10.9, 27.7, 16.6, 276631, 15.5]]},
     # data/studies/r2-backing.json, 20 years: programme inflation by backed share 0, 0.25, 0.5, 0.75, 1, then the share where it reaches 5 points
     "inflation by backed share": {
         "full coverage, Reference": [38.8, 29.5, 20.0, 10.0, 0.2, 0.88], "full coverage, Adverse": [43.8, 33.0, 22.3, 11.2, 0.2, 0.89],
