@@ -11,28 +11,28 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 25997 of 25997; keyword fallbacks: 0.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 26000 of 26000; keyword fallbacks: 0.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **25997** on 76 pages and PDFs. 919 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **26000** on 76 pages and PDFs. 922 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
 | simulation | 10054 | 10054 | 0 | 0 | 0 |
 | derived | 1612 | 1420 | 138 | 54 | 0 |
-| external source | 6861 | 6773 | 88 | 0 | 0 |
+| external source | 6862 | 6774 | 88 | 0 | 0 |
 | design parameter | 1765 | 1647 | 71 | 47 | 0 |
 | illustrative projection | 508 | 441 | 12 | 55 | 0 |
-| corpus metadata | 2662 | 2658 | 0 | 0 | 4 |
-| no basis found | 2535 | 14 | 427 | 392 | 1702 |
-| **all** | 25997 | 23007 | 736 | 548 | 1706 |
+| corpus metadata | 2665 | 2661 | 0 | 0 | 4 |
+| no basis found | 2534 | 13 | 427 | 392 | 1702 |
+| **all** | 26000 | 23010 | 736 | 548 | 1706 |
 
 On the front page, research summary, paper index, wiki and parameters file (17919 figures): simulation 9866, derived 225, external source 6171, design parameter 296, illustrative projection 62, corpus metadata 1253, no basis found 46.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 25997. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 26000. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
@@ -44,7 +44,7 @@ Some figures from papers whose PDF has not been rebuilt since the page was edite
 
 Simulation: the Hub's simulation figures are generated blocks from release v5.9.23 (`tools/build_figures.py`, `data/releases/`); the BLEI paper still cites v4.4 (Full Integration, N = 5,000) with no command, seeds or results file, so those rows are marked to be rerun on a release with a recorded command.
 
-External sources: opened 6385, named in the text, not opened 314, cited, not opened 154, a standard fact or definition, not cited 8. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
+External sources: opened 6385, named in the text, not opened 315, cited, not opened 154, a standard fact or definition, not cited 8. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
 
 - Pencavel (2015), The Economic Journal, opened for the Nov 20, 2026 note: opened
 - Thaden (2010, 2011), Lincoln Institute working papers, opened by the provenance thread: opened (other thread)
@@ -69,7 +69,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | citizens-internet-portal.html | 0 | 10 | 7 | 35 | 0 | 18 | 26 |
 | comedy.md | 0 | 0 | 0 | 0 | 0 | 34 | 0 |
 | community-monetary-development.html | 0 | 38 | 2 | 6 | 19 | 24 | 17 |
-| corporate-transformation.html | 0 | 133 | 56 | 24 | 8 | 52 | 7 |
+| corporate-transformation.html | 0 | 133 | 56 | 24 | 8 | 53 | 7 |
 | corrections.html | 0 | 14 | 0 | 10 | 0 | 418 | 11 |
 | cultural-value-integration.html | 0 | 0 | 5 | 9 | 16 | 9 | 5 |
 | data/cannabis-evidence/protocol.md | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -106,7 +106,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | papers/pdfs/cco-ptf-integrated-framework.pdf | 5 | 0 | 16 | 21 | 7 | 14 | 52 |
 | papers/pdfs/citizens-internet-portal.pdf | 0 | 10 | 6 | 35 | 0 | 18 | 28 |
 | papers/pdfs/community-monetary-development.pdf | 0 | 42 | 2 | 4 | 19 | 16 | 18 |
-| papers/pdfs/corporate-transformation.pdf | 0 | 126 | 62 | 24 | 3 | 54 | 7 |
+| papers/pdfs/corporate-transformation.pdf | 0 | 126 | 63 | 24 | 3 | 56 | 6 |
 | papers/pdfs/cultural-value-integration.pdf | 0 | 0 | 5 | 7 | 16 | 8 | 6 |
 | papers/pdfs/democratic-governance-pth.pdf | 0 | 0 | 3 | 10 | 0 | 14 | 42 |
 | papers/pdfs/drug-policy-reform.pdf | 0 | 0 | 45 | 10 | 0 | 80 | 529 |
@@ -1492,9 +1492,8 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 - `8196375c71` **250%**: projection, relabel [B026]. …reads the paper's own figures as year 6) Self-financing: Year 6+ ROI: 250% over 10 years (illustrative projection; no derivation is given) Insti…
 - `2f1d944942` **10**: projection, relabel [B026]. …paper's own figures as year 6) Self-financing: Year 6+ ROI: 250% over 10 years (illustrative projection; no derivation is given) Institutional…
 
-### papers/pdfs/corporate-transformation.pdf (7)
+### papers/pdfs/corporate-transformation.pdf (6)
 
-- `70dd3a57c3` **75%**: fact, keep. …The later rise to 75%…
 - `89f2fe7abc` **35%**: fact, keep. …No calculation was found for the "35% efficiency gain" (unverified).…
 - `f228000811` **80%**: fact, keep. …The 80% cut in compliance costs claimed earlier is unverified.…
 - `cb5f4adfea` **2-5%**: fact, keep. …Lower denial rates (2-5%) and higher satisfaction (75-90%, from 40-55%) are targets, and a 30%…
