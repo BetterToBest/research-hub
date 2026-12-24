@@ -504,18 +504,20 @@ REVIEW = [
     (r"integrated-digital-governance", r"^9\.1 Key Performance", PAR, "target", "keep", "a target set by the paper", "", "the $70,000 target conflicts with other wealth figures (B066)"),
     (r"integrated-digital-governance", r".", NONE, "simulation result", "remove", "", "", "'modeling demonstrates' with no model run published"),
 
+    # ---- us-real-estate-transformation, revised Dec 24, 2026 (S137): rules for the new text come first
+    (r"^data/real-estate-transformation\.json$", r".", DER, "calculation", "keep", "tools/build_real_estate.py", "recomputed Dec 24, 2026", "sourced and assumed inputs are listed in the file"),
+    (r"us-real-estate-transformation", r"\$8,950|\$746 a month, the national", EXT, "fact", "keep", "Yardi Matrix, January 2024", "read in a search result, not opened", "", r"8,950|746"),
+    (r"us-real-estate-transformation", r"\$109,000-199,000|\$1,406 \(2023 national|\$450,000|\$70,000 average, reconciled|^4\.3 .*\| \$", DER, "calculation", "keep", "tools/build_real_estate.py (data/real-estate-transformation.json)", "recomputed Dec 24, 2026", "the $1,406 rent is from Census ACS-61", r"^(?!\$1,406)"),
+    (r"us-real-estate-transformation", r"[Ee]arlier (?:text|versions)|[Rr]evised Dec|revised December|Added Dec 24|Reference note|Two earlier figures|2025 draft", META, "note", "keep", "the page itself", "", "figures quoted in a dated revision note"),
+    (r"us-real-estate-transformation", r"\$1,406|\$10,400|\$396,200|44\.6 million|44 million|22\.4 million|771,480|33% of 27|5\.1 times|seven of the 100", EXT, "fact", "keep", "Census ACS-61 and ACS 2019-2023; Federal Reserve SCF 2022; Harvard JCHS 2024; HUD AHAR 2024; Redfin 2025", "opened Dec 2026 (the count of seven markets read in a search result)", ""),
+    (r"us-real-estate-transformation", r"^1\.3 |quarter to a third|25-33%", EXT, "fact", "keep", "Suttor et al. 2022; Temkin et al. 2010; Wang et al. 2019; Thaden 2011", "opened Dec 2026", ""),
+    (r"us-real-estate-transformation", r"Jacob|4 percentage points", EXT, "fact", "keep", "Jacob and Ludwig 2012", "abstract read in a search result", ""),
+    (r"us-real-estate-transformation", r"^3\.5 ", SIM, "model result", "keep", "tools/charter_model.py (data/charter-credit-study.json, research-hub PR 56)", "", "illustrative scores of a small model"),
+    (r"us-real-estate-transformation", r"^4\.3 |^4\.4 |134,400|\$54,000|\$109,000|\$337,000|\$1,120|\$125,000|\$13,400|0\.4-0\.9%|124%|\$9,000|40 times|\$970|\$160-420|6,720|\$560|1\.3-1\.7|218,400|\$50,000-100,000", DER, "calculation", "keep", "tools/build_real_estate.py (data/real-estate-transformation.json)", "recomputed Dec 24, 2026", "assumed inputs are labelled in the text"),
+    (r"us-real-estate-transformation", r"200,000-400,000|\$14-28 billion", PAR, "target", "keep", "the paper's rollout targets (Section 4.2)", "", "the text says no model produced them"),
     # ---- us-real-estate-transformation (HTML and PDF)
     (r"us-real-estate-transformation", r"Date: August", META, "date", "keep", "the page itself", "", ""),
-    (r"us-real-estate-transformation", r"Over 770,000 Americans experienced homelessness", NONE, "fact", "correct", "", "", "matches HUD's 2024 AHAR (771,480, +18%) but uncited"),
-    (r"us-real-estate-transformation", r"20\.5 million renter households|Only 33% of 27-year-olds|44 million renter", NONE, "fact", "correct", "", "", "plausible but uncited (Harvard JCHS, Census): cite"),
-    (r"us-real-estate-transformation", r"15-20% market penetra|15–20% market penetra", NONE, "simulation result", "correct", "", "", "[S5-03] contradicted by the paper's own rollout table (8-12% in years 8-12) (C24)", r"15-20%"),
-    (r"us-real-estate-transformation", r"\$70,000", ILL, "simulation result", "correct", "Section 4.3 (20-year figure; no model published)", "", "[S5-04] say it is a 20-year illustrative figure (C24, B066)", r"70,000"),
-    (r"us-real-estate-transformation", r"\$380,000|\$450,000", NONE, "calculation", "relabel", "", "", "rent paid over 20 years, not derived on the page; $450,000 = $70,000 + $380,000"),
-    (r"us-real-estate-transformation", r"Average 20-year accumulation: \$168,000-336,000", DER, "calculation", "correct", "Section 3.1", "recomputed: 70-80% of $800-1,400 over 240 months gives $134,400-268,800", "the PDF version gives 134,400-268,800"),
-    (r"us-real-estate-transformation", r"Cash equivalent: \$67,000|Annual accumulation: 6,720|Equity accumulation: \$560", DER, "calculation", "keep", "Section 2.2/3.1", "recomputed", "the exit haircut (40%) is unstated"),
-    (r"us-real-estate-transformation", r"^2\.\d |^3\.1 |^5\.\d |^6\.\d ", PAR, "specification", "keep", "the framework's design", "", ""),
-    (r"us-real-estate-transformation", r"40-60 participating households|Minimum Viable Network|^4\.1 Sustainability", PAR, "assumption", "relabel", "the paper's sustainability thresholds", "", "'mathematical modeling demonstrates' but no model is published: assumed thresholds"),
-    (r"us-real-estate-transformation", r".", NONE, "projection", "relabel", "", "", "growth, penetration and cost effects with no model: label as illustrative"),
+    (r"us-real-estate-transformation", r".", PAR, "target or proposal", "keep", "the paper's proposals and targets (labelled Dec 24, 2026)", "", "no model; the text says so"),
 
     # ---- universal-implementation-framework (HTML and PDF)
     (r"universal-implementation-framework", r"Date: |OAuth 2\.0|TLS 1\.3|AES-256|Apache 2\.0|Android 5\.0|iOS 10", META, "date or technical standard", "keep", "the page itself", "", ""),
