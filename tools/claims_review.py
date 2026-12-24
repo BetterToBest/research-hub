@@ -533,13 +533,15 @@ REVIEW = [
     (r"universal-implementation-framework", r"^8\.3 Target Outcomes|User satisfaction <60%", PAR, "target", "keep", "a target set by the framework", "", ""),
     (r"universal-implementation-framework", r".", PAR, "plan", "keep", "the framework's implementation timelines and specifications", "", "planned durations and settings, not forecasts"),
 
-    # ---- democratic-governance-pth (HTML and PDF)
-    (r"democratic-governance-pth", r"Date: August", META, "date", "keep", "the page itself", "", ""),
-    (r"democratic-governance-pth", r"Scholz & Schneider|Whyte & Whyte|Arando et al", EXT, "fact", "keep", "cited in the paper", "cited, not opened", ""),
-    (r"democratic-governance-pth", r"Mondragon demonstrates successful worker", EXT, "fact", "keep", "Mondragon annual reports (named, not cited)", "not opened", "check against the current annual report"),
-    (r"democratic-governance-pth", r"^3\.2 PTH Charter|^3\.3 Governance Structure|^5\.3 Voluntary Participation|^6\.2 PTH Safeguards|^7\.1 Graduated|Members can build modest equity", PAR, "specification", "keep", "the paper's charter and governance design", "", ""),
-    (r"democratic-governance-pth", r"^8\.1 Quantitative Outcomes", NONE, "fact", "correct", "", "", "B058: cooperative vs HOA statistics with no source: cite or remove"),
-    (r"democratic-governance-pth", r".", NONE, "fact", "correct", "", "", "case figures (CLTs, cooperatives, CCAs, HOAs) with no citation: cite a source for each or remove"),
+    # ---- democratic-governance-pth (HTML and PDF), revised Dec 24, 2026 (S25)
+    (r"democratic-governance-pth", r"Date: August|[Rr]evised Dec|Corrected Dec|Earlier versions|The 2025 version|listed in 2025", META, "note", "keep", "the page itself", "", "dates and figures quoted in a dated revision note"),
+    (r"democratic-governance-pth", r"[Uu]nverified|^8\.1 .*¦ (?:Resident Participation|Satisfaction Scores|Conflict Resolution|Financial Stability|Leadership Retention)|\+(?:325|44|98|52|78)%", NONE, "fact", "keep", "", "not verified", "B058: no source found; kept and marked unverified in the text"),
+    (r"democratic-governance-pth", r"search summar|press reports|Larsen, 2019|1,850|85 members|2,400 foreclosure|92,773", EXT, "fact", "keep", "named in the text", "read in a search summary, not opened", ""),
+    (r"democratic-governance-pth", r"^3\.2 PTH Charter|^3\.3 Governance|^5\.3 Voluntary|^6\.2 PTH Safeguards|^7\.1 |^7\.2 |67% supermajority|^A\.|^B\.", PAR, "specification", "keep", "the paper's charter and governance design", "", ""),
+    (r"democratic-governance-pth", r"\b2\.1%|3,635", DER, "calculation", "keep", "9 of 424 homes; 2,929 + 706 homes", "recomputed Dec 24, 2026", ""),
+    (r"democratic-governance-pth", r"^2\.1 |^2\.2 ", EXT, "fact", "keep", "Lalley & Weyl 2019; Georgescu et al. 2024; Campbell et al. 2022; Mooers et al. 2026", "opened Dec 24, 2026", ""),
+    (r"democratic-governance-pth", r"^3\.1 |^4\.|^5\.1 |^8\.", EXT, "fact", "keep", "named in the text (Mondragon 2026; Arando et al. 2010; Thomas & Logan 1982; Champlain Housing Trust 2025; Davis & Stokes 2010; Saegert & Benitez 2005; Commission on Co-operative and Mutual Housing 2009; CalCCA 2026)", "opened Dec 24, 2026", ""),
+    (r"democratic-governance-pth", r".", EXT, "fact", "keep", "named in the text", "see the paper's reference notes", ""),
 
     # ---- cultural-value-integration (HTML and PDF)
     (r"cultural-value-integration", r"Date: August", META, "date", "keep", "the page itself", "", ""),
