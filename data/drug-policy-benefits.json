@@ -675,5 +675,26 @@
    ]
   },
   "note": "If all 2.353 million people who received medication in 2022 had the mortality gap of one drug, the model would say existing treatment averts this many overdose deaths a year; compare 81,806 opioid-involved overdose deaths in 2022. The true mix of drugs is not in the sources opened. A scale check only, not a validation."
+ },
+ "price_cross_check_medicare_otp_rate_not_opened": {
+  "source": "CMS, Medicare payment rates for opioid treatment programs, CY2026 national unadjusted rate for the methadone weekly bundle (HCPCS G2067): $277.29 a week ($44.41 drug, $232.88 non-drug). Reported in a search summary; the CMS page was NOT opened, so this is a cross-check only, not a model input. It is a Medicare payment rate, not a cost, and covers the bundle of dosing, counselling and related services.",
+  "price_per_person_year_usd": 14419,
+  "ratio_to_model_central_price_per_person_year": 4.1,
+  "25% methadone": {
+   "person_years_funded": 336011,
+   "deaths_averted_per_year_at_causal_share_0.25_0.5_1": [
+    848,
+    1697,
+    3394
+   ]
+  },
+  "50% methadone": {
+   "person_years_funded": 672023,
+   "deaths_averted_per_year_at_causal_share_0.25_0.5_1": [
+    1697,
+    3394,
+    6787
+   ]
+  }
  }
 }

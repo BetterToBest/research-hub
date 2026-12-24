@@ -174,6 +174,20 @@ existing['note'] = ('If all 2.353 million people who received medication in 2022
 price_level = {'medical_care_services': round(sourced['price_level_2006_to_2025']['medical_care_services_2025'] / sourced['price_level_2006_to_2025']['medical_care_services_2006'], 2),
                'all_items': round(sourced['price_level_2006_to_2025']['all_items_2025'] / sourced['price_level_2006_to_2025']['all_items_2006'], 2)}
 
+
+# ---- Price cross-check (added Dec 24, 2026). NOT an opened source: the figure below was reported in a web search summary of the CMS page and the page itself was not opened. ----
+cms = {'source': 'CMS, Medicare payment rates for opioid treatment programs, CY2026 national unadjusted rate for the methadone weekly bundle (HCPCS G2067): $277.29 a week ($44.41 drug, $232.88 non-drug). '
+                 'Reported in a search summary; the CMS page was NOT opened, so this is a cross-check only, not a model input. It is a Medicare payment rate, not a cost, and covers the bundle of dosing, counselling and related services.',
+       'weekly_usd': 277.29}
+cms_py = cms['weekly_usd'] * 52
+cms_check = {'source': cms['source'], 'price_per_person_year_usd': round(cms_py),
+             'ratio_to_model_central_price_per_person_year': round(cms_py / (sourced['treatment_cost_per_patient_month_usd']['clinic_methadone'] * 12 * 2.0), 1)}
+for share in (0.25, 0.5):
+    annual = share * supply_reduction_busd * 1e9
+    py = min(annual / cms_py, untreated_with_medication)
+    gap = (m_all['methadone']['overdose_out'] - m_all['methadone']['overdose_in']) / 1000
+    cms_check[f'{int(share*100)}% methadone'] = {'person_years_funded': round(py),
+        'deaths_averted_per_year_at_causal_share_0.25_0.5_1': [round(py * gap * c) for c in (0.25, 0.5, 1.0)]}
 obj = {'note': 'Illustrative benefit model for section 7 (derived calculation, labelled design parameters swept). Treatment expansion only; the primary outcome is overdose deaths (the all-cause outcome is shown for the central case). Enforcement effects, '
                'who would enter treatment and stay, and costs of delivery beyond the multiplier are not modelled. Not a forecast.',
        'sourced_inputs': sourced, 'design_parameters': design, 'central_case': central,
@@ -182,7 +196,8 @@ obj = {'note': 'Illustrative benefit model for section 7 (derived calculation, l
        'price_level_factor_2006_to_2025': price_level,
        'phased_design_parameters': phased_design, 'phased_results_by_scenario': phased_table,
        'mean_person_years_per_enrolment_over_30_years_by_tail_hazard': mean_days,
-       'plausibility_check_existing_treatment': existing}
+       'plausibility_check_existing_treatment': existing,
+       'price_cross_check_medicare_otp_rate_not_opened': cms_check}
 txt = json.dumps(obj, indent=1) + '\n'
 if '--check' in sys.argv:
     sys.exit(0 if OUT.exists() and OUT.read_text() == txt else 1)
