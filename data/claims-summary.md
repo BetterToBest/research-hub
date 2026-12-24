@@ -11,28 +11,28 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 24594 of 26277; keyword fallbacks: 1683.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 24596 of 26279; keyword fallbacks: 1683.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **26277** on 78 pages and PDFs. 1086 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **26279** on 78 pages and PDFs. 1087 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
 | simulation | 10052 | 10052 | 0 | 0 | 0 |
-| derived | 2480 | 2331 | 129 | 20 | 0 |
-| external source | 6923 | 6835 | 88 | 0 | 0 |
+| derived | 2478 | 2329 | 129 | 20 | 0 |
+| external source | 6926 | 6838 | 88 | 0 | 0 |
 | design parameter | 1800 | 1678 | 57 | 65 | 0 |
 | illustrative projection | 609 | 533 | 21 | 55 | 0 |
-| corpus metadata | 1631 | 1614 | 2 | 0 | 15 |
-| no basis found | 2782 | 16 | 392 | 495 | 1879 |
-| **all** | 26277 | 23059 | 689 | 635 | 1894 |
+| corpus metadata | 1634 | 1617 | 2 | 0 | 15 |
+| no basis found | 2780 | 13 | 393 | 495 | 1879 |
+| **all** | 26279 | 23060 | 690 | 635 | 1894 |
 
 On the front page, research summary, paper index, wiki and parameters file (18113 figures): simulation 9864, derived 1102, external source 6210, design parameter 318, illustrative projection 52, corpus metadata 309, no basis found 258.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 26277. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 26279. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
@@ -44,9 +44,10 @@ Some figures from papers whose PDF has not been rebuilt since the page was edite
 
 Simulation: the Hub's simulation figures are generated blocks from release v5.9.23 (`tools/build_figures.py`, `data/releases/`); the BLEI paper still cites v4.4 (Full Integration, N = 5,000) with no command, seeds or results file, so those rows are marked to be rerun on a release with a recorded command.
 
-External sources: opened 6453, cited, not opened 300, named in the text, not opened 160, a standard fact or definition, not cited 10. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
+External sources: opened 6459, cited, not opened 300, named in the text, not opened 157, a standard fact or definition, not cited 10. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
 
 - NLIHC FY24 budget chart; Public Law 118-42: opened Dec 24, 2026
+- National Alliance to End Homelessness (2017): opened Dec 24, 2026
 - Pencavel (2015), The Economic Journal, opened for the Nov 20, 2026 note: opened
 - Thaden (2010, 2011), Lincoln Institute working papers, opened by the provenance thread: opened (other thread)
 - WIR Bank Genossenschaft, annual report 2024, Wichtigste Zahlen 2024 (gb.wir.ch): opened
@@ -116,13 +117,13 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | papers/pdfs/economic-modeling-simulation.pdf | 5 | 8 | 10 | 50 | 5 | 33 | 247 |
 | papers/pdfs/integrated-digital-governance.pdf | 0 | 0 | 1 | 20 | 0 | 19 | 50 |
 | papers/pdfs/optimal-transfer-design.pdf | 15 | 1 | 4 | 25 | 0 | 30 | 2 |
-| papers/pdfs/pth-government-integration.pdf | 0 | 101 | 58 | 86 | 59 | 39 | 8 |
+| papers/pdfs/pth-government-integration.pdf | 0 | 99 | 59 | 86 | 59 | 41 | 8 |
 | papers/pdfs/pth-independent-financing.pdf | 0 | 151 | 17 | 72 | 94 | 20 | 0 |
 | papers/pdfs/public-trust-financial.pdf | 0 | 9 | 0 | 43 | 13 | 3 | 54 |
 | papers/pdfs/risk-mitigation-framework.pdf | 0 | 0 | 0 | 33 | 0 | 14 | 0 |
 | papers/pdfs/universal-implementation-framework.pdf | 0 | 0 | 0 | 49 | 1 | 7 | 17 |
 | papers/pdfs/us-real-estate-transformation.pdf | 0 | 6 | 0 | 29 | 4 | 2 | 43 |
-| pth-government-integration.html | 0 | 126 | 59 | 92 | 42 | 42 | 8 |
+| pth-government-integration.html | 0 | 126 | 61 | 92 | 42 | 43 | 6 |
 | pth-independent-financing.html | 0 | 160 | 13 | 68 | 121 | 19 | 0 |
 | public-trust-financial.html | 0 | 8 | 0 | 47 | 14 | 4 | 54 |
 | publications.html | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
@@ -2769,11 +2770,11 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 
 ### papers/pdfs/pth-government-integration.pdf (8)
 
-- `5697648c0b` **4.7 million**: estimate, keep. …Outcomes and Limitations: Households served: about 4.7 million (unverified; HUD's FY 2025 budget summary says more than 4.5 million,…
-- `da85480ac7` **$8,000**: estimate, keep. …to End Homelessness, found by search, not opened) Healthcare savings: $8,000 per household annually (unverified; the Oregon study in Section 2.3 f…
-- `69b9496a12` **$576**: estimate, keep. …household annually (unverified; the Oregon study in Section 2.3 found $576 a year per person) Crime reduction: $12,000 per neighborhood annually…
-- `c346a2b0b0` **$12,000**: estimate, keep. …n study in Section 2.3 found $576 a year per person) Crime reduction: $12,000 per neighborhood annually (unverified) Educational improvements: $15,…
-- `fa40d2cedd` **$15,000**: estimate, keep. …,000 per neighborhood annually (unverified) Educational improvements: $15,000 per child annually (unverified; the experiment in Section 2.3 support…
+- `8868434e23` **$3,900**: fact, correct. …0,803 on average, but few graduated, and those who left early gave up $3,900 on average (MDRC, summary of the final evaluation) Waiting lists: 28…
+- `252e303205` **$8,000**: estimate, keep. …nce to End Homelessness, 2017, an advocacy group) Healthcare savings: $8,000 per household annually (unverified; the Oregon study in Section 2.3 f…
+- `129cfd23f8` **$576**: estimate, keep. …household annually (unverified; the Oregon study in Section 2.3 found $576 a year per person) Crime reduction: $12,000 per neighborhood annually…
+- `6a7c9b0de3` **$12,000**: estimate, keep. …n study in Section 2.3 found $576 a year per person) Crime reduction: $12,000 per neighborhood annually (unverified) Educational improvements: $15,…
+- `f5c37a7f9a` **$15,000**: estimate, keep. …,000 per neighborhood annually (unverified) Educational improvements: $15,000 per child annually (unverified; the experiment in Section 2.3 support…
 - `57bae51bb2` **1.8x**: estimate, keep. …rchases (2012 report, found by search, not opened) Local procurement: 1.8x community spending (unverified) Employment: 200,000-350,000 new jobs…
 - `6813bc1a9e` **200,000-350,000**: estimate, keep. …) Local procurement: 1.8x community spending (unverified) Employment: 200,000-350,000 new jobs (assumed, as in Section 3.2) Tax base expansion: $20-40B ann…
 - `99fb2538a9` **$20-40B**: estimate, keep. …000-350,000 new jobs (assumed, as in Section 3.2) Tax base expansion: $20-40B annually (unverified; full property tax exemption, proposed in Sectio…
@@ -2901,10 +2902,8 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 - `e19a679440` **12-15**: projection, relabel. …Shelterforce, 167, 12-15.…
 - `335baee156` **24**: projection, relabel. …(2025, March 24).…
 
-### pth-government-integration.html (8)
+### pth-government-integration.html (6)
 
-- `cdcc76e3d7` **4.7 million**: estimate, keep. …Households served: about 4.7 million (unverified; HUD's FY 2025 budget summary says more than 4.5 million,…
-- `e356bc5c9c` **4.5 million**: estimate, keep. …4.7 million (unverified; HUD's FY 2025 budget summary says more than 4.5 million, found by search and not opened)…
 - `43e960d8fa` **$8,000**: estimate, keep. …Healthcare savings: $8,000 per household annually (unverified; the Oregon study in Section 2.3 f…
 - `a3f6714405` **$576**: estimate, keep. …household annually (unverified; the Oregon study in Section 2.3 found $576 a year per person)…
 - `4d7fbafad6` **$12,000**: estimate, keep. …Crime reduction: $12,000 per neighborhood annually (unverified)…
