@@ -38,6 +38,18 @@ sourced = {
  'retention_in_opioid_treatment_programs': {
    'source': 'DeLisle, Mark, Katz, Dowd, Barch & Kluckman (2026), JAMA Network Open 9(1):e2553538 (abstract opened via PubMed; no conflicts reported). Medicaid patients at 1,138 US opioid treatment programs, measurement year 2023: median share of an episode retained beyond 30, 90 and 180 days.',
    'beyond_30_days': 0.612, 'beyond_90_days': 0.415, 'beyond_180_days': 0.275},
+ 'medicare_otp_weekly_bundle_usd': {
+   'source': 'CMS, Final Rule Payment Rates for Opioid Treatment Programs (page text pasted from the CMS site by the author on Dec 24, 2026, page last modified Nov 23, 2026; national rates, no locality adjustment). '
+             'Medicare payment rates for the weekly bundle of dispensing, counselling, therapy and toxicology testing in a Medicare-enrolled opioid treatment programme: a price paid, not a measured cost. '
+             'Intake (G2076: $234.59 in 2026) and periodic assessment (G2077: $151.93 in 2026) are billed on top and are not included here. The 2026 and earlier rows are as relayed from the same page.',
+   'methadone_G2067': {'2024': 259.80, '2025': 268.89, '2026': 277.29, '2027': 283.93},
+   'buprenorphine_oral_G2068': {'2024': 290.85, '2025': 295.87, '2026': 296.57, '2027': 308.87}},
+ 'regulated_market_miron_waldock_2010': {
+   'source': 'Miron & Waldock (2010), The Budgetary Impact of Ending Drug Prohibition, Cato Institute white paper (PDF pasted by the author and read: executive summary, tables 5 and the assumptions text, funding note). '
+             'Billions of 2008 dollars a year. Published by the Cato Institute, where Miron is a senior fellow; the authors acknowledge a grant from the Criminal Justice Policy Foundation (a reform advocacy foundation). Not peer reviewed. Assumes legal prices of 50% (marijuana), 20% (cocaine), 5% (heroin and other drugs) of current prices, demand elasticity -0.5, unchanged use, and excise taxes of 50% of retail price on top of ordinary taxes.',
+   'enforcement_savings_all_drugs_busd': 41.3, 'enforcement_savings_state_local_busd': 25.7, 'enforcement_savings_federal_busd': 15.6,
+   'enforcement_savings_marijuana_busd': 8.7, 'tax_revenue_all_drugs_busd': 46.7, 'tax_revenue_marijuana_busd': 8.7,
+   'cpi_all_items_2008': 215.25, 'cpi_all_items_2025': 321.96},
  'context_only': {
    'source': 'Florence, Luo & Rice (2021), Drug and Alcohol Dependence 218:108350 (abstract opened). Not used in the model.',
    'opioid_use_disorder_and_fatal_overdose_cost_2017_trillion_usd': 1.02}}
@@ -46,17 +58,22 @@ sourced = {
 design = {
  'share_redirected': {'values': [0.25, 0.5, 0.75, 1.0], 'note': 'Share of FY2023 federal supply-reduction spending redirected (section 7.1).'},
  'treatment_type': {'values': ['methadone', 'buprenorphine'], 'note': 'Which mortality gap and which monthly cost is used (clinic methadone and office buprenorphine).'},
- 'cost_multiplier': {'values': [1.0, 2.0, 3.0], 'note': 'Applied to the Jones monthly cost: price level since the mid-2000s plus counselling, outreach and start-up not in clinic dosing costs.'},
+ 'cost_multiplier': {'values': ['jones_cpi', 'medicare_2026', 'medicare_2026_x1.5'], 'note': 'Price per person-year of treatment. jones_cpi: Jones et al. (2009) 2006 costs of providing treatment for stable patients, times the CPI medical-care factor of 1.8. medicare_2026 (central): the 2026 Medicare weekly bundle times 52. medicare_2026_x1.5: a labelled assumption of 50% more, for intake, periodic assessment, outreach and start-up billed or spent outside the weekly bundle.'},
  'causal_share': {'values': [0.25, 0.5, 1.0], 'note': 'Share of the in-treatment versus out-of-treatment mortality gap that is caused by treatment, not by who enters or stays in it.'},
  'vsl_case': {'values': ['low', 'central', 'high'], 'note': 'HHS value per statistical life.'}}
+
+def price_py(ttype, case):
+    j = sourced['treatment_cost_per_patient_month_usd']['clinic_methadone' if ttype == 'methadone' else 'office_buprenorphine'] * 12
+    fac = sourced['price_level_2006_to_2025']['medical_care_services_2025'] / sourced['price_level_2006_to_2025']['medical_care_services_2006']
+    mc = sourced['medicare_otp_weekly_bundle_usd']['methadone_G2067' if ttype == 'methadone' else 'buprenorphine_oral_G2068']['2026'] * 52
+    return {'jones_cpi': j * fac, 'medicare_2026': mc, 'medicare_2026_x1.5': mc * 1.5}[case]
 
 pop = sourced['oud_population_2022']
 untreated_with_medication = pop['needed_treatment'] - pop['received_medication']   # most that could be added
 
 def run(share, ttype, cm, cs, vsl, outcome='overdose'):
     annual = share * supply_reduction_busd * 1e9
-    month = sourced['treatment_cost_per_patient_month_usd']['clinic_methadone' if ttype == 'methadone' else 'office_buprenorphine']
-    per_py = month * 12 * cm
+    per_py = price_py(ttype, cm)
     py_wanted = annual / per_py
     py = min(py_wanted, untreated_with_medication)          # capacity cap: cannot treat more people than lack medication today
     m = sourced['mortality_per_1000_person_years'][ttype]
@@ -70,7 +87,7 @@ def run(share, ttype, cm, cs, vsl, outcome='overdose'):
             'deaths_averted_per_year': round(deaths), 'value_busd_per_year': round(value / 1e9, 1),
             'cost_per_death_averted_usd': round(per_py / (gap * cs)), 'benefit_cost_ratio': round(value / spent, 1)}
 
-central = dict(cm=2.0, cs=0.5, vsl='central')
+central = dict(cm='medicare_2026', cs=0.5, vsl='central')
 table = {}
 for share in design['share_redirected']['values']:
     for ttype in design['treatment_type']['values']:
@@ -83,7 +100,7 @@ for share in design['share_redirected']['values']:
             'high_end_of_grid': {k: max(g[k] for g in grid) for k in grid[0] if k != 'cap_binds'}}
 
 # one-at-a-time sweep around the central case (25% of spending, methadone) so the reader sees which input matters
-base = dict(share=0.25, ttype='methadone', cm=2.0, cs=0.5, vsl='central')
+base = dict(share=0.25, ttype='methadone', cm='medicare_2026', cs=0.5, vsl='central')
 oat = {}
 for name, key in (('cost_multiplier', 'cm'), ('causal_share', 'cs'), ('vsl_case', 'vsl'), ('treatment_type', 'ttype')):
     oat[name] = {str(v): run(**{**base, key: v})['value_busd_per_year'] for v in design[{'cm':'cost_multiplier','cs':'causal_share','vsl':'vsl_case','ttype':'treatment_type'}[key]]['values']}
@@ -120,8 +137,7 @@ def py_by_lag(tail_hazard, years=10):
 
 def phased(share, ttype, cm, cs, cap_growth, tail_hazard, years=10):
     annual = share * supply_reduction_busd * 1e9
-    month = sourced['treatment_cost_per_patient_month_usd']['clinic_methadone' if ttype == 'methadone' else 'office_buprenorphine']
-    per_py = month * 12 * cm
+    per_py = price_py(ttype, cm)
     funded_py = min(annual / per_py, untreated_with_medication)
     lag = py_by_lag(tail_hazard, years)
     cap_enrol = cap_growth * pop['received_medication']        # most people that can newly start treatment in a year
@@ -149,8 +165,7 @@ phased_design = {
      'note': 'Design parameter, no source: the most people who can newly start medication in a year, as a share of the 2.353 million who received it in 2022. Stands for workforce, clinic and prescriber limits, which this paper has no data to measure.'},
  'tail_hazard_per_day_after_180_days': {'values': [0.0046, 0.0020],
      'note': 'Daily chance of leaving treatment after 180 days. 0.0046 continues the observed 90 to 180 day rate (ln(0.275/0.415)/90); 0.0020 is a labelled assumption that long-stay patients leave more slowly. Neither is observed beyond 180 days in the source opened.'},
- 'cost_multiplier': {'values': [1.8, 2.0, 3.0],
-     'note': '1.8 is the price-level change alone (CPI medical care services 2006 to 2025); 2 and 3 add allowance for counselling, outreach and start-up, as in the main grid.'},
+ 'cost_multiplier': design['cost_multiplier'],
  'causal_share': design['causal_share']}
 phased_table = {}
 for share in (0.25, 0.5):
@@ -159,7 +174,7 @@ for share in (0.25, 0.5):
                 for cm, cs, cap, th in itertools.product(phased_design['cost_multiplier']['values'], phased_design['causal_share']['values'],
                                                          phased_design['enrolment_cap_as_share_of_current_recipients_per_year']['values'],
                                                          phased_design['tail_hazard_per_day_after_180_days']['values'])]
-        cen = phased(share, ttype, 2.0, 0.5, 0.25, 0.0046)
+        cen = phased(share, ttype, 'medicare_2026', 0.5, 0.25, 0.0046)
         phased_table[f'{int(share*100)}% {ttype}'] = {'central': cen,
             'low_end_of_grid': {k: min(g[k] for g in grid) for k in grid[0]},
             'high_end_of_grid': {k: max(g[k] for g in grid) for k in grid[0]}}
@@ -175,19 +190,25 @@ price_level = {'medical_care_services': round(sourced['price_level_2006_to_2025'
                'all_items': round(sourced['price_level_2006_to_2025']['all_items_2025'] / sourced['price_level_2006_to_2025']['all_items_2006'], 2)}
 
 
-# ---- Price cross-check (added Dec 24, 2026). NOT an opened source: the figure below was reported in a web search summary of the CMS page and the page itself was not opened. ----
-cms = {'source': 'CMS, Medicare payment rates for opioid treatment programs, CY2026 national unadjusted rate for the methadone weekly bundle (HCPCS G2067): $277.29 a week ($44.41 drug, $232.88 non-drug). '
-                 'Reported in a search summary; the CMS page was NOT opened, so this is a cross-check only, not a model input. It is a Medicare payment rate, not a cost, and covers the bundle of dosing, counselling and related services.',
-       'weekly_usd': 277.29}
-cms_py = cms['weekly_usd'] * 52
-cms_check = {'source': cms['source'], 'price_per_person_year_usd': round(cms_py),
-             'ratio_to_model_central_price_per_person_year': round(cms_py / (sourced['treatment_cost_per_patient_month_usd']['clinic_methadone'] * 12 * 2.0), 1)}
-for share in (0.25, 0.5):
-    annual = share * supply_reduction_busd * 1e9
-    py = min(annual / cms_py, untreated_with_medication)
-    gap = (m_all['methadone']['overdose_out'] - m_all['methadone']['overdose_in']) / 1000
-    cms_check[f'{int(share*100)}% methadone'] = {'person_years_funded': round(py),
-        'deaths_averted_per_year_at_causal_share_0.25_0.5_1': [round(py * gap * c) for c in (0.25, 0.5, 1.0)]}
+# ---- Price comparison (the Medicare rate is now a sourced input) ----
+price_compare = {t: {c: round(price_py(t, c)) for c in design['cost_multiplier']['values']} for t in ('methadone', 'buprenorphine')}
+
+# ---- Regulated-market scenario from Miron & Waldock (2010): their figures, updated for prices only ----
+mw = sourced['regulated_market_miron_waldock_2010']
+cpi_factor = mw['cpi_all_items_2025'] / mw['cpi_all_items_2008']
+def upd(x): return round(x * cpi_factor, 1)
+regulated = {'note': 'Miron and Waldock (2010) figures in billions of 2008 dollars a year, multiplied by the CPI all-items factor 2008 to 2025 only. Quantities (use, prices, enforcement) are NOT updated; this is a 2008 scenario in 2025 prices, not a forecast.',
+             'cpi_factor_2008_to_2025': round(cpi_factor, 3),
+             'all_drugs': {'enforcement_savings_2008': mw['enforcement_savings_all_drugs_busd'], 'tax_revenue_2008': mw['tax_revenue_all_drugs_busd'],
+                           'total_2008': round(mw['enforcement_savings_all_drugs_busd'] + mw['tax_revenue_all_drugs_busd'], 1),
+                           'enforcement_savings_2025_prices': upd(mw['enforcement_savings_all_drugs_busd']), 'tax_revenue_2025_prices': upd(mw['tax_revenue_all_drugs_busd']),
+                           'total_2025_prices': upd(mw['enforcement_savings_all_drugs_busd'] + mw['tax_revenue_all_drugs_busd'])},
+             'marijuana_only': {'enforcement_savings_2008': mw['enforcement_savings_marijuana_busd'], 'tax_revenue_2008': mw['tax_revenue_marijuana_busd'],
+                                'total_2008': round(mw['enforcement_savings_marijuana_busd'] + mw['tax_revenue_marijuana_busd'], 1),
+                                'total_2025_prices': upd(mw['enforcement_savings_marijuana_busd'] + mw['tax_revenue_marijuana_busd'])},
+             'federal_share_of_enforcement_savings_2025_prices': upd(mw['enforcement_savings_federal_busd']),
+             'compare_federal_supply_reduction_2023_busd': round(supply_reduction_busd, 1)}
+
 obj = {'note': 'Illustrative benefit model for section 7 (derived calculation, labelled design parameters swept). Treatment expansion only; the primary outcome is overdose deaths (the all-cause outcome is shown for the central case). Enforcement effects, '
                'who would enter treatment and stay, and costs of delivery beyond the multiplier are not modelled. Not a forecast.',
        'sourced_inputs': sourced, 'design_parameters': design, 'central_case': central,
@@ -197,7 +218,8 @@ obj = {'note': 'Illustrative benefit model for section 7 (derived calculation, l
        'phased_design_parameters': phased_design, 'phased_results_by_scenario': phased_table,
        'mean_person_years_per_enrolment_over_30_years_by_tail_hazard': mean_days,
        'plausibility_check_existing_treatment': existing,
-       'price_cross_check_medicare_otp_rate_not_opened': cms_check}
+       'price_per_person_year_usd_by_case': price_compare,
+       'regulated_market_scenario_miron_waldock': regulated}
 txt = json.dumps(obj, indent=1) + '\n'
 if '--check' in sys.argv:
     sys.exit(0 if OUT.exists() and OUT.read_text() == txt else 1)
