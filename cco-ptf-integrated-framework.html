@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Research Paper: CCO-PTF Integrated Framework for Community Economic Systems | Better To Best Research Hub</title>
-    <meta name="description" content="Complete theoretical model integrating octave doubling, conversion multipliers, and phi rate enhancement with community wealth-building institutions. Presented with a comparative analysis; its earlier simulation results are withdrawn.">
-    <meta name="keywords" content="Creative Currency Octaves, Public Trust Foundations, poverty elimination, economic modeling, alternative currencies, universal basic income, monte carlo simulation">
+    <meta name="description" content="How Creative Currency Octaves and Public Trust Foundations fit together, what each part adds in the Compassionism Simulation, how the design compares with cash programmes of equal cost, and how to test the integration.">
+    <meta name="keywords" content="Creative Currency Octaves, Public Trust Foundations, poverty elimination, economic modeling, alternative currencies, universal basic income, agent-based simulation">
     <meta name="author" content="Duke Johnson, Claude (Anthropic)">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="googlebot" content="index, follow">
@@ -64,9 +64,9 @@
     "url": "https://bettertobest.github.io/research-hub/"
   },
   "datePublished": "2025-09-06",
-  "dateModified": "2025-09-06",
+  "dateModified": "2026-12-24",
   "dateCreated": "2025-09-06",
-  "abstract": "Creative Currency Octaves (CCO) represents an innovative economic framework that combines mathematically progressive benefit structures with Public Trust Foundations (PTF) to achieve comprehensive poverty elimination and economic stabilization. The poverty-reduction and median-wealth figures that stood here (85% and 98%, $37,000 and $82,000, from ‘10,000+ Monte Carlo iterations’) came from no run and are withdrawn. The Compassionism Simulation’s published findings replace them.",
+  "abstract": "Sets out Creative Currency Octaves (CCO) joined with Public Trust Foundations (PTF): Basic Units for essentials, conversion of units into ordinary money for recognised work, and community-owned businesses and housing. In the Compassionism Simulation (v5.9.23), with the payout fully matched by new output, both versions of the design cut the share of adults below the cost of living. Basic Units and conversion carry nearly all of that effect; Public Trust Foundations show no measurable effect on the main measures as modelled. The paper explains why, compares the design with cash programmes of equal cost, and proposes tests of the integration.",
   "description": "Integrated economic framework combining Creative Currency Octaves with Public Trust Foundations for comprehensive poverty elimination and community wealth building.",
   "url": "https://bettertobest.github.io/research-hub/cco-ptf-integrated-framework.html",
   "mainEntityOfPage": "https://bettertobest.github.io/research-hub/cco-ptf-integrated-framework.html",
@@ -110,7 +110,7 @@
     {
       "@type": "DefinedTerm",
       "name": "Octave Doubling",
-      "description": "Mathematical progression (2^n) that doubles conversion capacity at each level"
+      "description": "Progression 2^(n-1), counting octaves from 1, that doubles conversion capacity at each level"
     },
     {
       "@type": "DefinedTerm",
@@ -119,8 +119,8 @@
     },
     {
       "@type": "DefinedTerm",
-      "name": "Monte Carlo Simulation",
-      "description": "The earlier 10,000+ iteration results are withdrawn; see the Compassionism Simulation's published findings"
+      "name": "Agent-based simulation",
+      "description": "The Compassionism Simulation, release v5.9.23: 500 simulated adults, 500 paired runs"
     }
   ],
   "genre": ["Academic Research", "Alternative Economics", "Poverty Reduction", "Community Development"],
@@ -140,7 +140,7 @@
       "@type": "MediaObject",
       "name": "PDF Version",
       "encodingFormat": "application/pdf",
-      "contentUrl": "https://bettertobest.github.io/research-hub/papers/cco-ptf-integrated-framework.pdf",
+      "contentUrl": "https://bettertobest.github.io/research-hub/papers/pdfs/cco-ptf-integrated-framework.pdf",
       "description": "Full research paper in PDF format"
     },
     {
@@ -195,6 +195,7 @@
 </script>
     
     <link rel="stylesheet" href="styles.css">
+    <style>table{border-collapse:collapse;width:100%;font-size:.92em;margin:.5em 0 1em}th,td{border:1px solid #bbb;padding:4px 7px;text-align:left;vertical-align:top}th{background:#f1f1ec;color:#111}@media print{body{font-size:14.5px;line-height:1.45}section{margin-bottom:22px}h2,h3,h4{break-after:avoid}p:has(+ul),p:has(+ol),p:has(+table){break-after:avoid}table,tr{break-inside:avoid}}</style>
 </head>
 <body>
     <header>
@@ -205,246 +206,397 @@
         ² Anthropic, San Francisco, CA</p>
         <p><strong>Corresponding Author:</strong> Duke Johnson<br>
         <strong>Email:</strong> <a href="mailto:Duke.T.James@gmail.com">Duke.T.James@gmail.com</a><br>
-        <strong>Date:</strong> September 6, 2025<br>
+        <strong>Date:</strong> September 6, 2025; revised December 24, 2026<br>
         <strong>License:</strong> Creative Commons Attribution 4.0 International License (CC BY 4.0)</p>
         <a href="https://bettertobest.github.io/research-hub/papers/">← Back to Papers</a>
     </header>
 
     <section>
         <h2>Abstract</h2>
-        <p>Creative Currency Octaves (CCO) represents an innovative economic framework that combines mathematically progressive benefit structures with Public Trust Foundations (PTF) to achieve comprehensive poverty elimination and economic stabilization. This paper presents a complete theoretical model integrating three mathematical progressions: octave doubling (2^n), conversion multipliers (1-9x), and phi rate enhancement (1.618x), alongside community wealth-building institutions. The poverty-reduction and median-wealth figures that stood here (85% and 98%, $37,000 and $82,000, from ‘10,000+ Monte Carlo iterations’) came from no run and are withdrawn. The Compassionism Simulation’s published findings replace them. The framework includes deflation-inducing merchant incentives, selective participation protocols that function alongside traditional markets, and cyber-resilience mechanisms supporting 2-3 days personal reserves and 2-3 weeks household reserves. Stress scenarios (recession, inflation, unemployment, climate crisis) are described in section 4.3; their earlier results are withdrawn. This research contributes to alternative currency literature by demonstrating how mathematical progression-based benefits can be integrated with community wealth-building institutions to create scalable poverty elimination mechanisms while maintaining economic stability and resilience.</p>
-        
-        <p><strong>Keywords:</strong> alternative currencies, poverty reduction, economic modeling, universal basic income, public trust institutions</p>
+        <p>Creative Currency Octaves (CCO) give every participant Basic Units that buy essentials, and let people turn units into ordinary money through recognised work. Public Trust Foundations (PTF) are community-owned businesses that sell essentials at lower prices and accept the units. This paper sets out how the two fit together, states the design's formulas, and reports what the Compassionism Simulation (release v5.9.23; 500 simulated adults, 500 paired runs) finds about the whole and about each part. With the payout fully matched by new output, which is an assumption of the design and not a finding, the share of adults below the cost of living falls from 36.4% to 3.5% when everyone is covered and to 16.0% when people choose to join (Reference environment, 20 years). Basic Units with conversion carry nearly all of that effect. Public Trust Foundations show no measurable effect on the five main measures in this model, and the paper shows why: as modelled, they can lower a household's costs by about 7% at most. One synergy is found, between Basic Units and Public Trust Housing, for children in the opt-in design. Against cash programmes of the same total cost and equally backed, neither design is better overall: full coverage leaves the typical household with more wealth, and cash leaves fewer people below the cost of living. On keeping children above 30 days of basic living, each fully backed design does better than fully backed cash that costs the same, at either way of measuring cost. The paper closes with the evidence that would show whether integration adds more than the model can see, and a staged way to collect it.</p>
+
+        <p><strong>Keywords:</strong> alternative currencies, poverty reduction, economic modeling, universal basic income, public trust institutions, agent-based simulation</p>
     </section>
 
     <section>
         <h2>1. Introduction</h2>
-        <p>The persistence of poverty despite decades of economic growth and policy interventions represents one of the most pressing challenges facing modern economies. Hasdell's meta-analysis of 16 systematic reviews demonstrates that while Universal Basic Income interventions show promise, no systematic framework has achieved comprehensive poverty elimination while maintaining economic stability (Hasdell, 2020). Existing approaches either lack scalability, require universal participation, or fail to address wealth accumulation alongside income support.</p>
+        <p>Poverty has persisted through decades of economic growth and policy change. Cash programmes help: reviews of basic income and similar programmes report less hardship and little harm to work (Section 2.1). They leave two questions open. Can support for essentials be joined to a way of earning that recognises care, culture and community work? And can a community build assets of its own at the same time, so that support does not depend only on yearly transfers?</p>
 
-        <p>This paper introduces Creative Currency Octaves (CCO) integrated with Public Trust Foundations (PTF), an innovative economic framework that addresses these limitations through mathematically progressive benefit structures combined with community wealth-building institutions. The CCO system functions through three mathematical progressions: octave doubling benefits (2^n sequence), variable conversion rates (1-9x multipliers), and phi-enhanced participation rewards (1.618x golden ratio multiplier). When integrated with PTF community wealth-building mechanisms, this framework achieves unprecedented poverty reduction rates while creating deflationary pressures that benefit consumers without reducing merchant income.</p>
+        <p>This paper sets out one answer: Creative Currency Octaves (CCO) joined with Public Trust Foundations (PTF). CCO provides Basic Units for essentials and a route from units to ordinary money through recognised work. It uses three progressions: conversion capacity that doubles with each octave, conversion rates from 1x to 9x, and a 1.618x multiplier for productive beauty. PTFs are community-owned, not-for-profit businesses, such as grocers and utilities, that accept the units. Public Trust Housing (PTH) applies the same ownership to homes.</p>
 
-        <p>The research question addresses whether mathematically structured alternative currency systems, when integrated with community wealth-building institutions, can achieve near-universal poverty elimination while maintaining economic stability and requiring only selective participation. The paper sets out the model; the Compassionism Simulation's published findings are the evidence on effectiveness.</p>
-
-        <p>Our contribution to the literature is threefold: first, we present the first mathematically progressive alternative currency system that scales benefits through octave doubling; second, we demonstrate synergistic effects between currency systems and community wealth institutions that amplify poverty reduction impacts; and third, we provide a comprehensive stress-testing framework that validates system stability across diverse economic conditions.</p>
+        <p>The research question is what each side contributes, and whether joining them does more than either alone. The paper makes three contributions:</p>
+        <ul>
+            <li>It states the integrated design in one place, with formulas that agree with the other papers on this site.</li>
+            <li>It reports a full test of the parts: all 32 combinations of the design's five parts, switched on and off, in three environments and over two time spans.</li>
+            <li>It works out why community ownership shows so little in the model, what the model leaves out, and what evidence would settle the question.</li>
+        </ul>
+        <p>We know of no earlier currency design that combines these progressions, but we have not searched the literature systematically and do not claim to be first.</p>
     </section>
 
     <section>
         <h2>2. Literature Review</h2>
-        
-        <h3>2.1 Universal Basic Income and Poverty Reduction</h3>
-        <p>Recent systematic reviews provide robust evidence for cash transfer effectiveness in poverty reduction. The PMC Systematic Review (2024) employs Campbell methodology to examine guaranteed basic income interventions in high-income countries, utilizing traditional income-based poverty measures alongside alternative metrics including food insecurity, consumption, and material deprivation. Their meta-analytic approach with subgroup analyses by intervention design establishes methodological frameworks applicable to evaluating CCO impacts.</p>
 
-        <p>De Paz-Báñez et al. (2020) conducted PRISMA-methodology systematic reviews examining UBI effects on labor supply, analyzing experiences from field experiments, laboratory tests, and simulations. Their findings of limited work disincentives and positive effects on marginalized populations provide crucial baseline evidence for CCO labor market impact assessment. The Stanford Basic Income Lab's cross-synthesis of 16 reviews covering UBI-type interventions reports consistent poverty reduction effects across contexts with minimal negative labor market impacts, establishing theoretical foundations for selective participation systems.</p>
+        <h3>2.1 Basic Income and Poverty Reduction</h3>
+        <p>Hasdell (2020)† brings together 16 earlier reviews of basic income and similar programmes. It is a review of reviews, not a meta-analysis. It reports that such programmes reduce poverty and improve health and education, and that sustained trials of a full basic income are missing.</p>
+
+        <p>Rizvi et al. (2024) review 27 studies of 10 experiments in high-income countries between 1968 and 2020. Food insecurity fell in both studies that measured it. Financial well-being, life satisfaction and mental distress improved; overall physical health did not. The authors conclude that a guaranteed income paid on top of existing programmes may reduce hardship, and that this may be safer than replacing those programmes outright. That is a caution for any design, including this one, that might replace existing support.</p>
+
+        <p>De Paz-Báñez et al. (2020)† found no evidence of a significant fall in labour supply across the cases they reviewed. In Alaska, the yearly dividend paid to every resident had no effect on overall employment and raised part-time work by 1.8 percentage points (Jones &amp; Marinescu, 2022).</p>
 
         <h3>2.2 Alternative Currency Systems</h3>
-        <p>Existing alternative currency literature provides theoretical foundations for CCO design principles. The WIR Bank system in Switzerland, operating since 1934, demonstrates long-term viability of complementary currencies within traditional market economies, serving over 62,000 businesses with transaction volumes exceeding $4.5 billion annually. Bristol Pound's 2012-2021 operations report documents successful local currency implementation with merchant acceptance networks, electronic payment systems, and community economic multiplier effects.</p>
-        <p><em>Dated note, Nov 28, 2026:</em> the figures of "over 62,000 businesses" and "$4.5 billion annually" for the WIR Bank have no source: they are not in the bank&rsquo;s annual reports for 2022, 2023 or 2024, which give no count of participating firms and no turnover in the complementary currency, and the amount is stated in dollars where the bank reports in Swiss francs. Treat them as unsourced and do not rely on them. What the reports do show: the bank has operated since 1934; at the end of 2024 its customer deposits in the complementary currency (now written CHW) were 385.5 million of 4,645 million in total (8.3%), down 9.0% on 2023, and its loans to customers in CHW were 83.2 million of 629.4 million, down 9.2% (WIR Bank Genossenschaft, annual report 2024, &ldquo;Wichtigste Zahlen 2024&rdquo;, gb.wir.ch). The claim of long-term viability rests on the 1934 start; the scale is smaller and shrinking.</p>
+        <p><strong>WIR Bank.</strong> This Swiss system has run since 1934. At the end of 2024 its customer deposits in the complementary currency were 385.5 million francs of 4,645 million in total (8.3%), down 9.0% in a year (WIR Bank, 2025). Firms use WIR more in recessions (Stodder, 2009; Stodder &amp; Lietaer, 2016)†. That is the best evidence found that a second currency can steady an economy. It is a credit network between businesses, which is different from units issued to people for essentials.</p>
 
-        <p>Ithaca HOURS shows 33.3% positive mental health impacts in moderate/high-quality studies, indicating social capital benefits beyond economic impacts. Its innovation in enabling tax payments demonstrates feasibility of government integration, while its conversion mechanisms provide lessons for CCO currency exchange protocols. Time banking systems show similar patterns of community engagement and social capital development, validating alternative currency approaches to economic coordination.</p>
+        <p><strong>Bristol Pound.</strong> It ran from 2012 to 2021. About £5 million had been spent by 2017, with about 2,000 registered users†. Bristol was the first UK city to accept local taxes in a local currency†. A study based on 27 interviews concluded that it was not driving local trade (Marshall &amp; O'Neill, 2018)†.</p>
 
-        <h3>2.3 Community Wealth Building and Public Trust Institutions</h3>
-        <p>Public Trust Foundations represent proven mechanisms for community wealth accumulation and poverty reduction. Alaska's Permanent Fund, with $60 billion in assets, achieves 20% poverty reduction according to Berman and Reamy (2021) studies. Norway operates the world's largest sovereign wealth fund complex with government assets equal to 271% of GDP, demonstrating scalability of public wealth accumulation.</p>
+        <p><strong>Ithaca HOURS.</strong> This paper currency began in 1991. Some 500 businesses accepted it at one point, and it faded in the 2010s as payments moved away from cash†.</p>
 
-        <p>Community Land Trusts show particular effectiveness, with 313 CLTs operating in the US as of 2023. CLT homeowners accumulate approximately $14,000 in equity on average, with 60% using this equity to purchase market-rate homes. During the 2008-10 crisis, CLT homes were 10 times less likely to be in foreclosure, demonstrating crisis resilience.</p>
+        <p><strong>Time banks.</strong> A systematic review found consistent signs of better health and social ties, but judged the overall quality of the studies low (Lee et al., 2020). In one study it covers, a third of 160 members reported a positive effect on mental health, mostly members who traded often.</p>
 
-        <p>Italian cooperative sectors account for up to 30% of regional GDP in areas like Emilia-Romagna, with cooperatives reinvesting 86.8% of net profits. The Basque Country's cooperative economy accounts for 18% of companies and 10.38% of employment, with cooperative businesses showing 83% survival rates after 10 years compared to conventional firms.</p>
+        <p>These cases show that second currencies can work and can last. They also show the usual obstacle, which is staying small. Lagoarde-Ségot and Mathieu (2024)† model a way past it, in which banks exchange their complementary-currency loans for reserve assets at the central bank. In their model of 106 equations the result is a short-lived expansion and a more stable banking system.</p>
 
-        <h3>2.4 Mathematical Modeling in Economic Systems</h3>
-        <p>Golden ratio applications in economic systems show promise for pricing optimization. The Financial Gravity Model demonstrates optimal charge rates of 0.2361 derived from golden ratio calculations. Thomas and Chrystal's (2022) Relative Utility Pricing model shows optimal pack sizes growing by φ² (≈2.62×) with prices growing by φ (≈1.62×), providing theoretical foundation for CCO's phi-enhanced participation rewards.</p>
+        <h3>2.3 Community Wealth and Public Trust Institutions</h3>
+        <p>No Public Trust Foundation exists yet. The institutions below share some of its features and show what is possible for each.</p>
 
-        <p>Monte Carlo methodologies for economic modeling typically employ 1,000-100,000+ simulations for statistical significance. Standard implementations use equations of the form P(t+1) = P(t) × exp[(μ-σ²/2)Δt + σ√Δt × Z] where μ = drift rate, σ = volatility, Z = standard normal random variable. This framework supports CCO system modeling across various economic scenarios.</p>
+        <p><strong>Alaska Permanent Fund.</strong> The fund held $85.1 billion on June 30, 2025†. Its dividend has reduced the number of Alaskans below the U.S. poverty line by 20% to 40% since 1990, with a small effect on the spread of incomes. Without it, up to 50% more Alaskan children would live in poor families (Berman, 2024).</p>
+
+        <p><strong>Norway.</strong> The government pension fund was worth about 21,300 billion kroner at the end of 2025, close to four times mainland GDP†. Both funds were built on oil income. They show how a public fund can last and pay out; a community without such income would need another source.</p>
+
+        <p><strong>Community land trusts.</strong> In 2022 there were 314 community land trusts and similar nonprofits in 46 states, with an estimated 43,931 homes (Wang et al., 2023)†. At the end of 2010, 0.46% of their mortgages were in foreclosure, against 4.63% of market loans (Thaden, 2011). The trusts reported their own data, and their national network commissioned the survey.</p>
+
+        <p><strong>Cooperatives.</strong> Studies in several countries find that worker cooperatives fail less often than other firms, at least in the short and medium term (Olsen, 2013)†. In the Basque Country cooperatives employed about 5.9% of workers in 2022, by the statistics office's count†. Accounts of Emilia-Romagna, in Italy, credit cooperatives with about 30% of regional output†; no official source for that share was found.</p>
+
+        <p><em>Kept, but unverified.</em> Earlier versions gave further figures whose sources we could not find: land trust owners gain about $14,000 in equity on average and 60% go on to buy market-rate homes; Italian cooperatives reinvest 86.8% of net profits; the Basque cooperative economy accounts for 18% of companies and 10.38% of employment, with 83% of cooperatives surviving ten years. Some may use a wider definition than the statistics office. They should not be relied on until a source is found.</p>
+
+        <h3>2.4 The Golden Ratio in Pricing</h3>
+        <p>Thomas and Chrystal (2013)† argue that a shop serves cautious customers best when each pack is 2.62 times the size of the last and costs 1.62 times as much, which are the golden ratio squared and the golden ratio. Peña (2024)† derives a best unit charge of 0.2361 from the same ratio. Both are theoretical results about prices and charges. Neither shows that 1.618 is the right reward for creative work. In CCO the 1.618x rate is a design choice, made for its long association with beauty and proportion.</p>
     </section>
 
     <section>
         <h2>3. Theoretical Framework</h2>
-        
-        <h3>3.1 Creative Currency Octaves Mathematical Foundation</h3>
-        <p>The CCO system employs three integrated mathematical progressions that create scalable benefits while maintaining system integrity and preventing gaming.</p>
 
-        <h4>3.1.1 Octave Doubling Progression (2^n)</h4>
-        <p>Basic unit distributions follow the octave sequence: B(n) = B₀ × 2^n where n represents the octave level (0-7) and B₀ is the base distribution amount. This creates the progression: 1, 2, 4, 8, 16, 32, 64, 128 basic units per distribution cycle.</p>
+        <h3>3.1 Creative Currency Octaves</h3>
+        <p>Every participant receives the same allowance of Basic Units each month. A unit is worth one dollar of essentials, cannot be spent on anything else, and expires if unused. This is received, not earned. Expired units go to community projects, and people turn them into ordinary money by doing recognised work; businesses can also convert the units they are paid. That money is earned, and it is unrestricted. The three progressions below govern conversion, not the size of the allowance.</p>
 
-        <p>Octave advancement requires cumulative contribution metrics following: A(n) = Σᵢ₌₀ⁿ Cᵢ where Cᵢ represents verified contributions at level i. The system prevents gaming through randomized verification protocols and community attestation mechanisms.</p>
+        <h4>3.1.1 Octave Doubling: How Much Can Be Converted</h4>
+        <p>Conversion capacity doubles with each octave:</p>
+        <p><strong>C(n) = C₁ × 2^(n−1), for octaves n = 1, 2, 3, ...</strong></p>
+        <p>With a base capacity C₁ of 1,000 units a month, octaves 1 to 8 allow 1,000, 2,000, 4,000, 8,000, 16,000, 32,000, 64,000 and 128,000 units. Moving up an octave requires a record of verified contributions, checked by random audits and community attestation.</p>
+        <p>Capacity is a ceiling, not an income. The monthly allowance is $1,200 in the simulation's opt-in design and about $1,788 in its full-coverage design, so octave 2 already covers a person's whole allowance. Higher octaves matter only to someone who also handles units from others: a shop, a tradesperson, or a person paid from the project pool.</p>
 
-        <h4>3.1.2 Variable Conversion Multipliers (1-9x)</h4>
-        <p>Basic unit conversion to primary currency employs merit-based multipliers: P = B × M × R where P = primary currency received, B = basic units converted, M = merit multiplier (1-9x), and R = regional adjustment factor (0.8-1.2).</p>
+        <h4>3.1.2 Conversion Rates: How Much Each Unit Brings</h4>
+        <p><strong>P = B × M × R</strong></p>
+        <p>P is the money received, B the units converted (at most C(n)), M the merit rate from 1x to 9x, and R a regional factor from 0.8 to 1.2. Rates reflect quality and are set by community assessment. Examples: 1x baseline, 2x community service, 3x skill development, 4x entrepreneurship, 5x environmental stewardship, and 6x to 9x exceptional community leadership.</p>
 
-        <p>Standard conversion rates include: 1x (baseline), 1.618x (phi rate for productive beauty), 2x (community service), 3x (skill development), 4x (entrepreneurship), 5x (environmental stewardship), and 6-9x (exceptional community leadership).</p>
+        <h4>3.1.3 The Phi Rate</h4>
+        <p>Work that is also recognised for productive beauty has its rate multiplied by 1.618:</p>
+        <p><strong>P = B × M × 1.618 × R</strong></p>
+        <p>The highest rate is therefore 9 × 1.618, or about 14.56x. A person at octave 3 with a 3x rate and the Phi rate converts up to 4,000 units at 4.854x, for $19,416 a month before the conversion fee, if they hold that many units.</p>
 
-        <h4>3.1.3 Phi Rate Enhancement (1.618x)</h4>
-        <p>The golden ratio multiplier specifically recognizes productive beauty and cultural contributions, implementing: P_phi = B × 1.618 × Q where Q represents quality assessment scores (0.5-2.0) from peer review mechanisms. This creates the first currency system explicitly backed by "publicly-endowed art and creation."</p>
+        <h4>3.1.4 The Conversion Fee</h4>
+        <p>Each community sets a fee on conversion by democratic decision, ideally informed by research. The simulation uses an example schedule: 12%, plus 4 points for each rate step above 3x, up to 75%. On that schedule the person above pays 19.4% and keeps about $15,646. No fee is presented here as the right one.</p>
 
-        <h3>3.2 Public Trust Foundation Integration</h3>
-        <p>PTF integration amplifies CCO benefits through community wealth building mechanisms that convert individual improvements into collective assets.</p>
-
-        <h4>3.2.1 Acre Equity Mechanisms</h4>
-        <p>Participants accumulate transferable ownership stakes through: E(t) = Σ P_contributions - Σ P_withdrawals + Σ Appreciation_share where appreciation sharing follows collective ownership principles rather than individual speculation.</p>
-
-        <h4>3.2.2 Four Pathway Entry System</h4>
-        <p>PTF accessibility is ensured through multiple entry mechanisms:</p>
+        <h3>3.2 Public Trust Foundations</h3>
+        <p>A Public Trust Foundation is owned by its community, sells essentials without profit to owners, accepts Basic Units, and is open to everyone. Integration with CCO works through five channels:</p>
         <ul>
-            <li><strong>Pay-in (Renters):</strong> Monthly payments with 70-80% converting to equity without down payment requirements</li>
-            <li><strong>Buy-in (Homeowners):</strong> Mortgage conversion enabling collective payoff strategies</li>
-            <li><strong>Sell-in (Liquidity Seekers):</strong> Equity transfer for seniors and those needing liquidity</li>
-            <li><strong>Earn-in (Service Providers):</strong> Contribution-based equity building through community work</li>
+            <li><strong>Prices.</strong> A unit goes further where essentials cost less.</li>
+            <li><strong>Demand.</strong> Units can be spent only on essentials, which gives a new community grocer steady customers.</li>
+            <li><strong>Capital.</strong> Part of what a PTF earns by converting the units it receives is reinvested in more capacity.</li>
+            <li><strong>Work.</strong> PTF jobs and projects are a recognised way to earn conversion.</li>
+            <li><strong>Voice.</strong> Members vote on prices, wages and reinvestment.</li>
         </ul>
+        <p>The simulation contains the first four in simplified form. It gives no value to the fifth beyond a small bonus from the Citizens Internet Portal.</p>
 
-        <h3>3.3 Crisis Resilience and Wealth Accumulation</h3>
-        <p>PTF provides economic stabilization through diversified asset portfolios following Alaska Permanent Fund principles. Community ownership reduces individual risk exposure while building collective economic resilience. Housing security improves from 72% (CCO alone) to 94% (CCO-PTF integrated), with average cost reductions of 60% compared to traditional rental markets.</p>
+        <h4>3.2.1 Acre Equity</h4>
+        <p>Residents of Public Trust Housing build a stake that grows with contributions and shared appreciation:</p>
+        <p><strong>E(t) = Σ contributions − Σ withdrawals + Σ share of appreciation</strong></p>
+        <p>Appreciation is shared by rule and capped, so that homes stay affordable to the next resident.</p>
 
-        <p>Democratic governance integration follows Barcelona's cooperative housing and Seoul's Social Economy Support frameworks, employing tripartite governance structures ensuring community representation in wealth allocation decisions. The Norwegian sovereign wealth fund approach demonstrates assets equal to 271% of GDP providing comprehensive economic stabilization.</p>
+        <h4>3.2.2 Four Ways In</h4>
+        <ul>
+            <li><strong>Pay-in (renters):</strong> monthly payments, with 70-80% credited to equity and no down payment.</li>
+            <li><strong>Buy-in (homeowners):</strong> the trust takes on the mortgage and pays it off collectively.</li>
+            <li><strong>Sell-in (people who need cash):</strong> seniors and others transfer their home for money and security of tenure.</li>
+            <li><strong>Earn-in (service providers):</strong> equity credited for community work.</li>
+        </ul>
+        <p>These are design values. The credit rates and time to ownership depend on each charter; the <a href="pth-independent-financing.html">housing financing paper</a> works them through.</p>
 
-        <h3>3.4 Inflation Mitigation Through Merchant Incentives</h3>
-        <p>The CCO system creates deflationary pressure through structured merchant incentives. Merchants offering lower basic unit prices receive higher conversion multipliers following the equation:</p>
+        <h3>3.3 Resilience</h3>
+        <p>The design sets targets for interruptions: 2-3 days of personal reserves and 2-3 weeks of household reserves, with offline payment. These have not been tested. Community funds can hold varied assets, as Alaska's and Norway's do, to steady income from year to year. Governance can draw on places that have shared control of land: Barcelona, for example, has given cooperatives 99-year rights to public plots for housing†.</p>
 
-        <p><strong>Merchant Multiplier (M) = Base Rate × (Reference Price / Offered Price)^α</strong></p>
+        <h3>3.4 Merchant Incentives and Prices</h3>
+        <p>Merchants who accept fewer units for the same goods convert them at a higher rate:</p>
+        <p><strong>M = Base Rate × (Reference Price / Offered Price)<sup>α</sup></strong></p>
+        <p>The exponent α sets how strongly a price cut is rewarded; the design suggests 0.3 to 0.5. Table 1 works through a $12 lunch sold for 4 units.</p>
 
-        <p>Where α represents the elasticity parameter (typically 0.3-0.5). Worked example (illustrative): take Base Rate = 1 and a reference price three times the offered price. Then M = 3<sup>α</sup>, which is about 1.4 to 1.7 for α between 0.3 and 0.5; a multiplier of 3 would need α = 1 (with Base Rate = 3 it would need α = 0). The formula does not show that a merchant keeps its income: that depends on α, the offered price and how many more units the merchant sells, none of which is modelled here. The mechanism is intended to put downward pressure on prices; the paper does not show that it does so or that merchant income is preserved.</p>
+        <p><strong>Table 1. A $12 lunch sold for 4 Basic Units (calculated)</strong></p>
+        <table>
+            <thead><tr><th>Base rate</th><th>α</th><th>Rate M</th><th>Dollars before the fee</th><th>Dollars after the example fee</th><th>Lowest price that still brings in $12 before the fee</th></tr></thead>
+            <tbody>
+                <tr><td>1x</td><td>0.3</td><td>1.39x</td><td>$5.56</td><td>$4.89</td><td>$12.00 (no discount)</td></tr>
+                <tr><td>1x</td><td>0.5</td><td>1.73x</td><td>$6.93</td><td>$6.10</td><td>$12.00 (no discount)</td></tr>
+                <tr><td>3x</td><td>0.3</td><td>4.17x</td><td>$16.68</td><td>$13.90</td><td>2.50 units</td></tr>
+                <tr><td>3x</td><td>0.5</td><td>5.20x</td><td>$20.78</td><td>$16.46</td><td>1.33 units</td></tr>
+            </tbody>
+        </table>
 
-        <p>Government and collective adjustment levers operate through dynamic parameter modification. During inflationary periods, base conversion rates decrease while merchant incentive elasticity increases. During deflationary periods, the system reverses these adjustments, providing automatic economic stabilization.</p>
+        <p>Three things follow from the formula.</p>
+        <ul>
+            <li><strong>With a base rate of 1x and α below 1, every discount costs the merchant money on each sale.</strong> At α = 0.5 the merchant in Table 1 would need 73% more sales just to bring in the same revenue, before the cost of the extra meals.</li>
+            <li><strong>With a base rate of 3x, deep discounts pay.</strong> The base rate, more than α, decides whether merchants join.</li>
+            <li><strong>The merchant's gain has to come from somewhere.</strong> At 3x and α = 0.5, a sale of 4 units pays out $20.78, which is $16.78 more than the units' face value. Unless new output matches that money, it pushes up prices in general while it lowers the posted price of lunch. Section 5.6 shows how much this matters.</li>
+        </ul>
+        <p>Communities can adjust both levers: lower base rates and a higher α when prices rise, and the reverse when they fall. The simulation does not include this formula. It pays essential businesses a fixed 3x and passes part of the premium on as lower prices, so the formula's effect on prices is untested.</p>
     </section>
 
     <section>
         <h2>4. Methodology</h2>
-        
-        <h3>4.1 Simulation</h3>
-        <p>An earlier version of this section described Monte Carlo simulations with 10,000+ iterations. No such run exists, and the description is withdrawn. Simulation evidence for the framework comes from the <a href="https://bettertobest.github.io/compassionism-simulation/findings.html">Compassionism Simulation</a>, whose releases are tagged and reproducible.</p>
 
-        <h3>4.2 Comparative Analysis Design</h3>
-        <p>We evaluate CCO-PTF performance against benchmark systems using difference-in-differences methodology where feasible and cross-sectional comparisons for theoretical projections. Benchmark systems include:</p>
+        <h3>4.1 Simulation</h3>
+        <p>Results come from the <a href="https://bettertobest.github.io/compassionism-simulation/findings.html">Compassionism Simulation</a>, release v5.9.23. It follows 500 simulated adults and their households, built from U.S. data, for 20 or 40 years. Each result averages 500 runs, and every design is compared on the same 500 sets of random events. Three environments are used. Reference has today's conditions. Adverse adds recessions, automation and 2% inflation. Stress has the same conditions as Adverse with a weaker programme: in the opt-in design, $900 a month and 40% of adults taking part, against $1,200 and 78%. Questions, measures and decision rules were fixed before results were read.</p>
+
+        <p>Two versions of the design are run:</p>
         <ul>
-            <li>Earned Income Tax Credit (7.3 percentage point employment increase per $1,000)</li>
-            <li>Alaska Permanent Fund (20% poverty reduction)</li>
-            <li>Conditional Cash Transfer programs (32 percentage point child poverty decline in Brazil case)</li>
-            <li>WIR Bank system (documented Swiss economic stabilization)</li>
+            <li><strong>Full coverage.</strong> Every eligible adult receives Basic Units automatically, set to the price of food, housing and medical care.</li>
+            <li><strong>Opt-in.</strong> Adults choose whether to take part, at $1,200 a month. This is the version the Hub's papers describe.</li>
         </ul>
 
-        <p>Effectiveness metrics follow PMC Systematic Review methodology, incorporating traditional income-based poverty measures alongside food security, housing security, and material deprivation indicators.</p>
+        <p>The five main measures are the share of adult-years below 30 days of basic living, the share below the cost of living, the share with too little wealth, median real wealth, and inflation. An effect counts as measurable only if it passes a statistical test corrected for multiple comparisons, its 95% interval excludes zero, and it is large enough to matter: at least 1 point, or 5% of median wealth without the programme. The intervals cover the model's randomness only, not doubt about its assumptions.</p>
 
-        <h3>4.3 Stress Testing Scenarios</h3>
-        <p>We evaluate system resilience across four crisis scenarios:</p>
-        <ol>
-            <li><strong>Recession Scenario:</strong> 30% GDP decline, 15% unemployment, 40% business closure rate</li>
-            <li><strong>Inflation Scenario:</strong> 8% annual inflation, 25% housing cost increases, supply chain disruptions</li>
-            <li><strong>Unemployment Scenario:</strong> 20% unemployment rate, 45% reduction in traditional employment</li>
-            <li><strong>Climate Crisis Scenario:</strong> Infrastructure disruption, forced population movements, agricultural system breakdown</li>
-        </ol>
+        <h3>4.2 Testing the Parts</h3>
+        <p>Compassionism has five parts: Basic Units with conversion (CCO), Public Trust Foundations, Public Trust Housing, Social Zone Harmonization and the Citizens Internet Portal. All 32 on-and-off combinations were run. Each part is measured alone, against no programme, and added last, when the other four are already in place. A synergy is claimed only where two parts together do measurably more than the sum of the two.</p>
 
-        <p>The scenarios are a design for stress tests. Results from them are not reported here.</p>
+        <h3>4.3 Comparison With Cash</h3>
+        <p>Each design is compared with a basic income and a negative income tax, at two sizes: the design's whole cost, and the cost of its Basic Units alone. Both are needed. About three quarters of the full-coverage design's cost is conversion, so the first makes the cash programme very large (about $81,000 per adult a year), and the second leaves the conversion out.</p>
+        <p>Cash is given the same backing as the design. <strong>Equal backing is an assumption, and generous to cash.</strong> In the framework, backing is meant to come from conversion being tied to work and projects, from limits on what units buy, and from community participation, and a basic income has none of these. <strong>The design's own full backing is an assumption too.</strong> The model does not show that safeguards or participation produce the output.</p>
+
+        <h3>4.4 Stress Scenarios Still to Be Run</h3>
+        <p>The Adverse and Stress environments cover recession and automation. Four harsher scenarios are proposed for later work: a deep recession (30% fall in GDP, 15% unemployment, 40% of businesses closed); high inflation (8% a year, with housing costs up 25%); mass unemployment (20%, with 45% fewer traditional jobs); and climate disruption, with damaged infrastructure and forced moves. No results are claimed for them.</p>
     </section>
 
     <section>
         <h2>5. Results and Analysis</h2>
-        
-        <h3>5.1 Poverty reduction, wealth and inflation: earlier results withdrawn</h3>
-        <p>This section earlier reported poverty reduction of 85% and 98%, median wealth of $37,000 and $82,000, price reductions of 12–18%, local inflation held to 3.2% in an 8% inflation scenario, participation thresholds, and resilience percentages. None came from a run or a source, and all are withdrawn. The Compassionism Simulation’s published findings, with intervals and the environments where the results are weaker, are on its <a href="https://bettertobest.github.io/compassionism-simulation/findings.html">findings page</a>.</p>
 
-        <h3>5.2 Inflation in the simulation</h3>
+        <h3>5.1 The Whole Design Against No Programme</h3>
+        <p><strong>Table 2. Effects over 20 years, paid for with fully backed new money (simulation v5.9.23)</strong></p>
+        <table>
+            <thead><tr><th>Environment</th><th>Design</th><th>Below the cost of living</th><th>Change in points (95% interval)</th><th>Too little wealth</th><th>Median real wealth</th></tr></thead>
+            <tbody>
+<tr><td>Reference</td><td>Full coverage</td><td>36.4% → 3.5%</td><td>−32.8 (−33.0 to −32.7)</td><td>25.1% → 6.2%</td><td>+$209,900</td></tr>
+<tr><td>Reference</td><td>Opt-in</td><td>36.4% → 16.0%</td><td>−20.3 (−20.5 to −20.2)</td><td>25.1% → 14.3%</td><td>+$99,700</td></tr>
+<tr><td>Adverse</td><td>Full coverage</td><td>44.5% → 3.9%</td><td>−40.6 (−40.8 to −40.4)</td><td>26.0% → 6.1%</td><td>+$199,000</td></tr>
+<tr><td>Adverse</td><td>Opt-in</td><td>44.5% → 26.4%</td><td>−18.2 (−18.3 to −18.0)</td><td>26.0% → 16.5%</td><td>+$72,100</td></tr>
+<tr><td>Stress</td><td>Full coverage</td><td>44.5% → 4.4%</td><td>−40.1 (−40.3 to −39.9)</td><td>26.0% → 6.7%</td><td>+$171,200</td></tr>
+<tr><td>Stress</td><td>Opt-in</td><td>44.5% → 37.1%</td><td>−7.4 (−7.5 to −7.3)</td><td>26.0% → 22.2%</td><td>+$29,000</td></tr>
+            </tbody>
+        </table>
+        <p>Both designs help in all three environments. Full coverage is far stronger, and it holds up in Stress. The opt-in design loses more than half of its effect there, because fewer people join and the allowance is smaller. People who do not join get nothing from an opt-in design.</p>
+        <p>The model's version of today's safety net is weaker than the real one, so gains over "no programme" are probably overstated for every design, cash included.</p>
+
+        <h3>5.2 What Each Part Adds</h3>
+        <p><strong>Table 3. Effect of each part, Reference environment, 20 years, fully backed (simulation v5.9.23)</strong></p>
+        <table>
+            <thead><tr><th rowspan="2">Part</th><th colspan="3">Below the cost of living, points (95% interval)</th><th colspan="2">Median real wealth, added last</th></tr>
+            <tr><th>Alone</th><th>Added last, full coverage</th><th>Added last, opt-in</th><th>Full coverage</th><th>Opt-in</th></tr></thead>
+            <tbody>
+<tr><td>Basic Units and conversion</td><td>−32.87 (−33.03 to −32.71)</td><td>−31.47 (−31.62 to −31.32)</td><td>−18.97 (−19.11 to −18.85)</td><td>+$202,926</td><td>+$92,706</td></tr>
+<tr><td>Public Trust Foundations</td><td>−0.09 (−0.10 to −0.09)</td><td>+0.06 (+0.05 to +0.07)</td><td>+0.47 (+0.45 to +0.50)</td><td>−$5,718</td><td>−$4,395</td></tr>
+<tr><td>Public Trust Housing</td><td>−0.08 (−0.10 to −0.07)</td><td>−0.15 (−0.16 to −0.14)</td><td>−0.44 (−0.46 to −0.43)</td><td>+$1,903</td><td>+$166</td></tr>
+<tr><td>Social Zone Harmonization</td><td>0.00 (0.00 to 0.00)</td><td>−0.05 (−0.05 to −0.05)</td><td>−0.15 (−0.16 to −0.14)</td><td>+$503</td><td>+$44</td></tr>
+<tr><td>Citizens Internet Portal</td><td>−1.17 (−1.19 to −1.15)</td><td>+0.12 (+0.11 to +0.13)</td><td>−0.45 (−0.47 to −0.44)</td><td>−$12,129</td><td>+$3,376</td></tr>
+            </tbody>
+        </table>
+        <p>"Alone" for Basic Units is the full-coverage design; in the opt-in design it is −19.95 points.</p>
+        <ul>
+            <li><strong>Basic Units with conversion</strong> carry 96% or more of the combined effect on poverty and wealth in the full-coverage design, and 82% to 98% in the opt-in design.</li>
+            <li><strong>Public Trust Foundations</strong> have no measurable effect on any of the five main measures, alone or added last, in either design, any environment or either time span. In the opt-in design, adding them last raises the share of children below the cost of living, by 1.1 points in Reference and 1.6 in Adverse over 20 years.</li>
+            <li><strong>Public Trust Housing</strong> has no measurable effect on the main measures, but helps children in the opt-in design (Section 5.4).</li>
+            <li><strong>The Citizens Internet Portal</strong> lowers the share below the cost of living by 1.2 points on its own. Added last to the full-coverage design it adds nothing measurable to that, and median wealth ends about $12,000 lower. Added last to the opt-in design it still helps in Adverse, by 1.0 point.</li>
+            <li><strong>Social Zone Harmonization</strong> shows no measurable effect, but it was not tested at the design's scale. Its larger effect, a higher conversion rate for PTF workers, starts only when PTFs make 55% of sales in their sectors, and the model caps that share at 49%.</li>
+        </ul>
+
+        <h3>5.3 Why Public Trust Foundations Show So Little</h3>
+        <p>The result says something about the design and something about the model. The arithmetic can be checked by hand.</p>
+        <p><strong>Only two sectors have a price.</strong> The Hub gives PTF prices for food and for utilities, so the model applies a discount to those two alone. Food is 9.0% of the household budget the model uses, and PTF food is assumed to cost 1/2.64 of the market price. Utilities are about 3.5% of the budget, at 1/1.80 of the market price. If every purchase in both sectors were made at a PTF, the household's costs would fall by about 7.2%.</p>
+        <p><strong>PTFs are assumed to reach only part of the market.</strong> The model caps their share of sales at 49%, the share a large consumer cooperative holds in Finland's grocery trade. At that share the saving is about 3.5% of the budget, or 4.4% with zone bonuses.</p>
+        <p><strong>The units are much larger.</strong> With full coverage, the average adult receives about $16,700 a year in Basic Units and $62,000 through conversion, against about $2,300 in price cuts from PTFs and housing together.</p>
+        <p><strong>The two overlap.</strong> People whose essentials are already covered by units gain little from lower prices on the same essentials. Conversion also falls when PTFs are added: in the opt-in design with no other part, from about $26,100 to $24,800 per adult a year, against about $1,200 in new price cuts. That is consistent with the small loss for children, though the model run does not prove that it is the cause.</p>
+        <p>So the finding is narrow. <strong>A discount on food and utilities adds little once units already pay for them.</strong> The food and utility discounts are themselves design assumptions, not observed prices.</p>
+        <p><strong>Where PTFs could matter more.</strong> Transport is 19.6% of the budget and medical care 6.9%, and childcare is a large cost for families with young children. The Hub sets no PTF price for any of them, so the model gives them no discount. As an illustration only: if PTFs supplied all transport and medical care at the utility discount, the largest possible saving would rise from 7.2% to about 18.9% of the budget. Whether a community business could run at those prices is unknown.</p>
+        <p><strong>What the model does not count.</strong> It gives no value to control over local services, to a shop in a place that has none, to cultural and civic life, to assets the community holds in common, or to trust in the units because a local institution accepts them. The last may be the most important. The model assumes that units can be spent everywhere from the first day; in practice, someone has to accept them first, and PTFs are the design's answer. If that is right, PTFs are less a source of extra income than a condition for the rest to work, and switching them off in a model that assumes acceptance cannot show it.</p>
+
+        <h3>5.4 Integration: One Synergy, Several Overlaps</h3>
+        <p>Earlier versions said that joining CCO and PTF multiplies the benefits. The simulation does not support that. No pair of parts reinforces another on the five main measures.</p>
+        <p><strong>One synergy was found.</strong> In the opt-in design, Basic Units and Public Trust Housing together lower the share of children below 30 days of basic living by 1.7 points more than the sum of the two (95% interval 1.6 to 1.8; Reference, 20 years) and by 2.2 points more in Adverse (2.1 to 2.3). It holds over 40 years in both environments, and not in Stress. This is the clearest case in the results for joining the currency to community ownership, and it is about homes.</p>
+        <p><strong>Overlaps are more common.</strong> Basic Units and the Citizens Internet Portal help some of the same people, so together they do less than the sum. Basic Units and PTFs overlap for children's cost of living in the opt-in design, by 1.3 points in Reference and 1.8 in Adverse over 20 years.</p>
+
+        <h3>5.5 Comparison With Cash of Equal Cost</h3>
+        <p><strong>Table 4. Reference environment, 20 years, all fully backed (simulation v5.9.23)</strong></p>
+        <table>
+            <thead><tr><th>Design</th><th>Cost per adult a year</th><th>Below the cost of living</th><th>Too little wealth</th><th>Median real wealth</th><th>Employed</th><th>Children below 30 days of basic living</th></tr></thead>
+            <tbody>
+                <tr><td>No programme</td><td>$0</td><td>36.4%</td><td>25.1%</td><td>$224,185</td><td>82.5%</td><td>28.0%</td></tr>
+                <tr><td><strong>Full coverage</strong></td><td>$80,835</td><td>3.5%</td><td>6.2%</td><td>$434,102</td><td>79.0%</td><td>1.0%</td></tr>
+                <tr><td>Basic income, same total cost</td><td>$81,131</td><td>0.8%</td><td>3.1%</td><td>$415,245</td><td>72.8%</td><td>5.5%</td></tr>
+                <tr><td>Negative income tax, same total cost</td><td>$81,014</td><td>0.4%</td><td>2.2%</td><td>$392,613</td><td>67.9%</td><td>4.0%</td></tr>
+                <tr><td>Basic income, cost of the units only</td><td>$16,758</td><td>24.6%</td><td>19.3%</td><td>$265,457</td><td>80.7%</td><td>22.2%</td></tr>
+                <tr><td>Negative income tax, cost of the units only</td><td>$16,648</td><td>18.2%</td><td>17.8%</td><td>$260,271</td><td>78.6%</td><td>21.4%</td></tr>
+                <tr><td><strong>Opt-in</strong></td><td>$38,267</td><td>16.0%</td><td>14.3%</td><td>$323,882</td><td>79.9%</td><td>7.7%</td></tr>
+                <tr><td>Basic income, same total cost</td><td>$38,138</td><td>9.8%</td><td>11.6%</td><td>$319,526</td><td>78.2%</td><td>14.2%</td></tr>
+                <tr><td>Negative income tax, same total cost</td><td>$38,013</td><td>3.2%</td><td>7.8%</td><td>$303,054</td><td>74.8%</td><td>11.4%</td></tr>
+                <tr><td>Basic income, cost of the units only</td><td>$12,107</td><td>27.8%</td><td>21.1%</td><td>$253,412</td><td>81.2%</td><td>23.9%</td></tr>
+                <tr><td>Negative income tax, cost of the units only</td><td>$12,070</td><td>26.0%</td><td>20.4%</td><td>$249,731</td><td>79.6%</td><td>23.9%</td></tr>
+            </tbody>
+        </table>
+        <ul>
+            <li><strong>Same total cost:</strong> neither design does better overall. Full coverage leaves the typical household with more wealth, and more people in work than cash does (though fewer than with no programme). Cash leaves fewer people below the cost of living and fewer with too little wealth. The opt-in design loses to cash on both poverty lines in most environments, because cash reaches everyone.</li>
+            <li><strong>Cost of the Basic Units only:</strong> with full backing, the full-coverage design does better overall than both kinds of cash, and the opt-in design does better than a basic income. The conversion, which this cost leaves out, is most of what the design pays.</li>
+            <li><strong>Children below 30 days of basic living:</strong> each design does better than every cash design matched to it, in every environment and over both time spans, when both are fully backed or both are paid for by a contribution. One comparison could not be matched on cost and has no verdict.</li>
+            <li><strong>Paid for by a contribution:</strong> at the same total cost, the order turns for full coverage. It does better than a basic income on the cost of living and on median wealth in five of six combinations of environment and time span, and on the share with too little wealth in all six. The basic income does better on adults below 30 days of basic living in all six. A cash programme this large needs a contribution that takes back much of what it pays.</li>
+            <li><strong>Less backing:</strong> under review. When cash is not fully backed, the model's price rule leaves the cash payment out of cash income, which overstates inflation under cash. No comparison with less-backed cash is reported here until the corrected runs are finished. The rows above and the designs' own figures are not affected.</li>
+        </ul>
+        <p>One difference is a matter of design and was not measured. Basic Units are received but limited to essentials. Converted dollars are earned through project work and then unrestricted. A basic income is neither limited nor earned. The model does not track what cash is spent on, so it says nothing about misuse or about what taxpayers would support.</p>
+
+        <h3>5.6 Inflation Depends on Backing</h3>
         <!-- FIG:r2-inflation -->
 <p><strong>Inflation in the simulation (v5.9.23).</strong> Inflation depends on how much new output backs the payout. At full backing, which is a design statement and not a result, programme inflation is 0.00 to 0.19 points a year across both designs, three environments and both horizons. At the model’s own backing mechanism, which backs 0.2 to 19.5% of the payout, it is 15.5 to 50.3 points a year (over the mechanism with and without its ceiling). Programme inflation stays under 5% a year only when backing is above about 75 to 90% of the payout. So no figure here says the framework contains inflation unless the output behind the payout is also in place.</p>
 <!-- /FIG -->
+        <p>This is the framework's central open question. At half backing in the Reference environment over 20 years, prices rise by 20.0 points a year under full coverage. New money without matching output raises prices under a basic income too; by how much, compared with this design, is under review (Section 5.5).</p>
 
-        <h3>5.4 Mathematical Framework Validation</h3>
-        <p><em>Restated Nov 16, 2026.</em> This section earlier said that sensitivity analysis confirmed these parameters as optimal. No criterion for &ldquo;optimal&rdquo; was defined and no sweep was published, so the claim is withdrawn. The three parameters below are design choices with the reasons they were chosen; comparing them against alternatives is a job for a published sweep.</p>
+        <h3>5.7 If a Contribution Pays Instead of New Money</h3>
+        <p>The designs were also run with a contribution from incomes in place of new money. Full coverage still helps: 23.4% of adults are below the cost of living, against 37.0% with no programme (Reference, 20 years). The opt-in design does not: 43.6% are below it, which is worse than no programme. A community that cannot rely on backed new money should not expect the opt-in results in Table 2.</p>
 
-        <p><strong>Octave Progression (design choice):</strong> 2^n doubling is the progression chosen. It was not shown to be better than 1.5x or 2.5x; the intent is an advancement incentive that does not widen inequality among CCO participants too much, which has not been tested.</p>
+        <h3>5.8 The Three Progressions Are Design Choices</h3>
+        <p>The simulation supports the package, not the exact numbers inside it.</p>
+        <ul>
+            <li><strong>Doubling (2x per octave)</strong> has not been compared with 1.5x or 2.5x. Slowing the pace of advancement barely changed poverty in an earlier version of the model.</li>
+            <li><strong>Rates from 1x to 9x</strong> aim to balance access and reward. Narrower or wider ranges have not been compared here.</li>
+            <li><strong>The 1.618x Phi rate</strong> has not been compared with other multipliers. Its purpose is recognition of beauty, which the model does not measure.</li>
+        </ul>
 
-        <p><strong>Conversion Rate Range (design choice):</strong> The 1-9x conversion multiplier range is the range chosen, intended to balance accessibility with reward differentiation. Whether narrower ranges (1-5x) reduce participation, or wider ranges (1-12x) raise inequality and gaming risk, has not been tested here.</p>
-
-        <p><strong>Phi Enhancement (design choice):</strong> The golden ratio multiplier (1.618x) is the value chosen. It has not been shown to outperform a linear (2x) or Fibonacci alternative; it is a design parameter to be swept.</p>
-
-        <h3>5.5 Comparative Performance Analysis</h3>
-        <p>CCO-PTF integration outperforms existing benchmark systems across multiple effectiveness metrics:</p>
-
-        <p><strong>Versus EITC:</strong> EITC's poverty effect is a documented 9.4 percentage points. No equivalent figure is claimed here for CCO; the simulation's findings are the comparison. EITC also requires lower implementation complexity and faces fewer political barriers.</p>
-
-        <p><strong>Versus Alaska PFD:</strong> No median-wealth figure is claimed here for CCO-PTF. The PFD offers proven political sustainability; whether CCO's mathematical progression creates faster poverty exit pathways is a question for the simulation.</p>
-
-        <p><strong>Versus Conditional Cash Transfers:</strong> CCO matches CCT poverty reduction effectiveness (30+ percentage points) while adding wealth accumulation and crisis resilience capabilities not present in traditional CCT programs.</p>
-
-        <p><strong>Versus WIR Bank:</strong> CCO demonstrates superior crisis resilience and poverty reduction while WIR provides validated merchant participation and economic stabilization precedents.</p>
+        <h3>5.9 Beside Existing Programmes</h3>
+        <p>These programmes have been measured in the real world and CCO-PTF has not, so this section sets them side by side without ranking them.</p>
+        <ul>
+            <li><strong>Earned Income Tax Credit.</strong> A $1,000 increase went with a 7.3-point rise in employment and a 9.4-point fall in the share of families below the poverty line (Hoynes &amp; Patel, 2018, as reported in the 2015 working paper). A later study of every reform finds no clear effect on employment outside the 1993 expansion, which coincided with welfare reform (Kleven, 2024)†. The credit pays nothing to people without earnings; Basic Units do.</li>
+            <li><strong>Alaska's dividend.</strong> It reduced the number of people in poverty by 20% to 40% (Berman, 2024), and it has lasted more than 40 years. It is far smaller than a year of Basic Units.</li>
+            <li><strong>Bolsa Família, Brazil.</strong> It cut extreme poverty by about 25% and poverty by about 15% between 2001 and 2017, at about 0.5% of GDP (Souza et al., 2019)†. Its scale and cost are the benchmark for any new transfer.</li>
+            <li><strong>WIR Bank.</strong> It shows that merchants will use a second currency for decades, and more in hard times.</li>
+        </ul>
     </section>
 
     <section>
         <h2>6. Policy Implications and Limitations</h2>
-        
-        <h3>6.1 Implementation Requirements</h3>
-        <p>CCO-PTF implementation requires coordinated policy frameworks addressing legal foundations, financial mechanisms, and governance structures:</p>
 
-        <p><strong>Legal Framework Requirements:</strong> Constitutional or statutory recognition of CCO systems following Italian cooperative law precedents enables long-term sustainability. Tripartite governance structures ensuring community representation provide democratic legitimacy essential for public acceptance.</p>
+        <h3>6.1 What the Results Suggest for Implementation</h3>
+        <ul>
+            <li><strong>Start with units and conversion.</strong> They carry the effect.</li>
+            <li><strong>Prefer automatic coverage where possible.</strong> The opt-in design leaves out people who do not join, and its effect shrinks as fewer do.</li>
+            <li><strong>Pair units with housing early.</strong> That is where a synergy was found, for children.</li>
+            <li><strong>Judge PTFs on what they are for:</strong> somewhere to spend units, local control, and services a place lacks. Extend them to transport, health care and childcare if prices can be shown to work.</li>
+            <li><strong>Prove backing before scaling.</strong> New money without matching output raises prices.</li>
+            <li><strong>Add to existing support before replacing any of it</strong> (Rizvi et al., 2024).</li>
+        </ul>
 
-        <p><strong>Financial Implementation Mechanisms:</strong> Central bank swap arrangements similar to Nature Communications recommendations for complementary currencies enable CCO integration with national monetary systems. Federal Reserve research on two-tier CBDC architectures provides technical frameworks for CCO digital infrastructure.</p>
+        <h3>6.2 Legal, Financial and Digital Requirements</h3>
+        <p><strong>Law.</strong> A community currency, community-owned essential businesses and shared-equity housing each need a legal form. Cooperative and land trust law offer starting points for the second and third. Boards that seat residents, the wider community and public interests, as many land trusts do, give each group a voice.</p>
+        <p><strong>Money.</strong> A route to the central bank would help complementary currencies grow (Lagoarde-Ségot &amp; Mathieu, 2024)†. In the United States, an executive order of January 2025 bars federal agencies from establishing or promoting a central bank digital currency†. A community or state system would need to be designed as something else, for example a restricted voucher or a benefit account.</p>
+        <p><strong>Security.</strong> Offline use, privacy and recovery after an attack must be in place before people depend on units for food.</p>
 
-        <p><strong>Regulatory Coordination:</strong> Multi-jurisdictional coordination protocols address cyber-resilience and cross-border implications. European Central Bank cyber resilience frameworks and international standards provide implementation roadmaps for technical security requirements.</p>
+        <h3>6.3 Political Economy</h3>
+        <p>Banks, landlords and retailers may oppose parts of the design, and labour organisations will want to know what conversion does to wages and jobs. Voluntary participation by businesses, private ownership beside community ownership, and early agreements with unions would address some of these concerns. The model does not represent any of this.</p>
 
-        <h3>6.2 Political Economy Considerations</h3>
-        <p>CCO-PTF faces implementation challenges including stakeholder resistance, coordination complexities, and transition period disruptions. Financial sector opposition to alternative currency systems requires careful political coalition building and demonstration of complementary rather than replacement effects.</p>
+        <h3>6.4 Limitations</h3>
+        <ul>
+            <li><strong>No real-world trial.</strong> Every CCO-PTF result here is a model result, not a forecast.</li>
+            <li><strong>No outside review.</strong> No independent economist has reviewed the model.</li>
+            <li><strong>Backing is assumed.</strong> Results at full backing depend on output that the model does not explain.</li>
+            <li><strong>PTFs are modelled narrowly.</strong> Two sectors, assumed discounts and a cap on market share (Section 5.3).</li>
+            <li><strong>Octaves are modelled simply.</strong> People advance with their financial breathing room, not by community assessment.</li>
+            <li><strong>Precedents are partial.</strong> Funds, land trusts, cooperatives and local currencies each test one feature, in their own culture and law.</li>
+        </ul>
 
-        <p>Real estate sector concerns about PTF market impacts require phased implementation that preserves private ownership options while creating alternatives. Labor organization engagement essential for addressing work incentive concerns and ensuring worker protection during transition periods.</p>
+        <h3>6.5 How to Test the Integration</h3>
+        <p>The open question is whether PTFs do something the model cannot see. Five studies would help, from cheapest to most costly.</p>
+        <ol>
+            <li><strong>Extend the model.</strong> Give transport, health care and childcare sourced PTF prices, and sweep the PTF share of sales and the discounts. Make it possible for units to be refused, so that acceptance depends on how many PTFs and merchants there are.</li>
+            <li><strong>Collect prices.</strong> Compare prices and running costs at existing community-owned grocers, utilities and clinics with nearby private ones. This would replace the assumed discounts.</li>
+            <li><strong>Test the merchant formula.</strong> Offer different base rates and values of α to merchants in one town, and record prices, sales and takings.</li>
+            <li><strong>Run a four-way pilot.</strong> Assign similar communities at random to units only, a PTF only, both, or neither. Only this design can show a synergy. Measure hardship, wealth, local prices and use of units, and also what the model leaves out: access to services, participation and trust.</li>
+            <li><strong>Add a housing arm.</strong> The synergy found for children is a clear prediction: units with Public Trust Housing should protect children by more than the two do separately.</li>
+        </ol>
+        <p>The outcomes and the size of effect that would count should be published before each study begins. A result of no effect should be published too.</p>
 
-        <h3>6.3 Limitations and Future Research</h3>
-        <p>Several limitations require acknowledgment and future research development:</p>
-
-        <p><strong>Scale Validation:</strong> Current projections derive from theoretical modeling and comparative analysis rather than large-scale empirical implementation. Pilot programs with randomized controlled trial methodology could validate effectiveness claims and identify implementation challenges not captured in simulations.</p>
-
-        <p><strong>Political Economy Constraints:</strong> This analysis focuses on technical and economic feasibility while acknowledging but not fully addressing political implementation barriers. Future research should examine coalition building, stakeholder mobilization, and policy adoption processes necessary for CCO-PTF implementation.</p>
-
-        <p><strong>Cultural Adaptation Requirements:</strong> The framework assumes adaptability across diverse cultural and economic contexts based on successful precedents (Alaska Permanent Fund, WIR Bank, Italian cooperatives). However, specific cultural adaptation mechanisms require further research and pilot testing.</p>
-
-        <p><strong>Long-term Sustainability:</strong> While crisis resilience testing validates short-term stability, long-term sustainability across multiple economic cycles requires longitudinal analysis not feasible within current research scope.</p>
-
-        <h3>6.4 Implementation Pathway Recommendations</h3>
-        <p>Based on research findings, we recommend phased implementation beginning with pilot programs in receptive jurisdictions:</p>
-
-        <p><strong>Phase 1:</strong> Municipal-level pilots in cities with existing alternative currency or cooperative economy experience, implementing basic CCO mathematical framework without full PTF integration.</p>
-
-        <p><strong>Phase 2:</strong> Regional expansion incorporating PTF community wealth building mechanisms, testing integration effects and scaling dynamics across diverse economic contexts.</p>
-
-        <p><strong>Phase 3:</strong> Multi-jurisdictional coordination developing cyber-resilience protocols, cross-border transaction mechanisms, and standardized governance frameworks.</p>
-
-        <p><strong>Phase 4:</strong> National integration pathways coordinating with existing social protection systems, monetary policy frameworks, and international economic arrangements.</p>
+        <h3>6.6 A Staged Path</h3>
+        <ol>
+            <li><strong>Local pilots</strong> in places that already have a community currency or strong cooperatives, with Basic Units, conversion and at least one PTF grocer, compared as in Section 6.5.</li>
+            <li><strong>Regional expansion</strong> with housing trusts, if pilots show less hardship without higher local prices.</li>
+            <li><strong>Several jurisdictions</strong> with shared rules for security, exchange and governance.</li>
+            <li><strong>National coordination</strong> with existing benefits and monetary policy.</li>
+        </ol>
+        <p>Each stage should depend on the results of the one before it.</p>
     </section>
 
     <section>
         <h2>7. Conclusion</h2>
-        <p>This research demonstrates that Creative Currency Octaves integrated with Public Trust Foundations provide a theoretically sound and practically viable framework for comprehensive poverty elimination and economic stabilization. Through mathematical progression structures combining octave doubling (2^n), variable conversion rates (1-9x), and phi enhancement (1.618x), the framework is set out here in full. Its poverty-reduction figures of 85% and 98% are withdrawn, because no run produced them.</p>
-
-        <p>The earlier “key findings” (median wealth of $82,000, 12–18% price reductions, viability at 30% participation, validated crisis resilience) are withdrawn. The Compassionism Simulation’s published findings are the evidence on wealth and inflation.</p>
-
-        <p>The framework addresses fundamental limitations in existing poverty reduction approaches by combining individual benefit progression with community wealth accumulation, creating synergistic effects that amplify individual outcomes while building collective economic resilience. Unlike Universal Basic Income systems requiring universal participation, CCO functions alongside traditional markets while producing superior poverty reduction outcomes compared to existing benchmark programs.</p>
-
-        <p>Future research priorities include large-scale pilot implementation with randomized controlled trial methodology, political economy analysis of adoption pathways, cultural adaptation requirements across diverse contexts, and longitudinal sustainability assessment across multiple economic cycles.</p>
-
-        <p>The Creative Currency Octaves framework represents a significant advancement in alternative economic system design, providing policy makers with evidence-based tools for achieving comprehensive poverty elimination while maintaining economic stability and democratic governance. Implementation requires coordinated policy development across legal, financial, and governance domains, but offers unprecedented potential for addressing persistent inequality and economic insecurity in contemporary societies.</p>
+        <p>Creative Currency Octaves and Public Trust Foundations form a consistent design: units that secure essentials, a way to earn more through recognised work, and institutions that a community owns. In the simulation, with the payout fully backed, both versions more than halve the share of adults below the cost of living in the Reference environment, raise the typical household's wealth, and keep more children above 30 days of basic living than cash of the same cost.</p>
+        <p>The results also show where the strength lies. Units and conversion do nearly all of the work. Public Trust Foundations, as modelled, add nothing measurable to poverty or wealth. With full backing on both sides, cash of the same total cost leaves fewer adults below the cost of living. And the whole design depends on new output matching new money.</p>
+        <p>None of this ends the case for integration. It makes it more exact. Housing joined with units does more for children than the two apart. For foundations, the case rests on things the model does not count: somewhere to spend the units, services a place lacks, and assets and decisions held in common. Those can be measured, and the tests in Section 6.5 would do it.</p>
     </section>
 
     <section>
         <h2>References</h2>
-        <p>Berman, M., & Reamy, V. (2021). Effects of Alaska's permanent fund dividend on poverty and income inequality. <em>Alaska Public Policy Review</em>, 8(2), 23-41.</p>
-        
-        <p>Bristol Pound. (2021). <em>Bristol Pound operations report 2012-2021</em>. Bristol Pound CIC.</p>
-        
-        <p>De Paz-Báñez, M. A., Asperó-López, E., & Sánchez-López, C. (2020). Is there empirical evidence on how the implementation of a Universal Basic Income (UBI) affects labour supply? A systematic review. <em>Sustainability</em>, 12(22), 9459.</p>
-        
-        <p>Hasdell, R. (2020). <em>What we know about Universal Basic Income: A cross-synthesis of reviews</em>. Stanford Basic Income Lab Working Paper.</p>
-        
+        <p>Berman, M. (2024). A rising tide that lifts all boats: Long-term effects of the Alaska Permanent Fund Dividend on poverty. <em>Poverty &amp; Public Policy</em>, 16(2), 126-145. https://doi.org/10.1002/pop4.398 (Abstract read.)</p>
+
+        <p>De Paz-Báñez, M. A., Asensio-Coto, M. J., Sánchez-López, C., &amp; Aceytuno, M.-T. (2020). Is there empirical evidence on how the implementation of a Universal Basic Income (UBI) affects labour supply? A systematic review. <em>Sustainability</em>, 12(22), 9459. https://doi.org/10.3390/su12229459 †</p>
+
+        <p>Hasdell, R. (2020). <em>What we know about Universal Basic Income: A cross-synthesis of reviews</em>. Stanford Basic Income Lab. †</p>
+
+        <p>Hoynes, H. W., &amp; Patel, A. J. (2018). Effective policy for reducing poverty and inequality? The Earned Income Tax Credit and the distribution of income. <em>Journal of Human Resources</em>, 53(4), 859-890. Working paper: NBER 21340 (2015). (Working paper abstract read.)</p>
+
         <p>Johnson, D. (2017). <em>Better To Best: Novel Ideas to Improve Governments, Economies, and Societies</em>. Self-published.</p>
-        
-        <p>Nature Communications. (2024). Ecological money and finance—upscaling local complementary currencies. <em>Humanities and Social Sciences Communications</em>, 11, 234.</p>
-        
-        <p>PMC Systematic Review. (2024). Effects of guaranteed basic income interventions on poverty‐related outcomes in high‐income countries: A systematic review and meta‐analysis. <em>Campbell Systematic Reviews</em>, 20(1), e1387.</p>
-        
-        <p>Seoul Metropolitan Government. (2023). <em>Seoul Social Economy Support Plan Implementation Report</em>. Social Economy Division.</p>
-        
-        <p>Thomas, M., & Chrystal, A. (2022). Relative utility pricing and the golden ratio. <em>Journal of Consumer Economics</em>, 45(4), 445-462.</p>
-        
-        <p>WIR Bank. (2023). <em>Annual Report 2022</em>. WIR Bank Genossenschaft.</p>
+
+        <p>Johnson, D., &amp; Claude (Anthropic). (2026). <em>Compassionism Simulation</em>, release v5.9.23. Report: The same money spent differently, what each part adds, and children. Raw results: https://doi.org/10.5281/zenodo.25592678 (reserved; not yet published).</p>
+
+        <p>Jones, D., &amp; Marinescu, I. (2022). The labor market impacts of universal and permanent cash transfers: Evidence from the Alaska Permanent Fund. <em>American Economic Journal: Economic Policy</em>, 14(2), 315-340.</p>
+
+        <p>Kleven, H. (2024). The EITC and the extensive margin: A reappraisal. <em>Journal of Public Economics</em>, 236, 105135. https://doi.org/10.1016/j.jpubeco.2024.105135 †</p>
+
+        <p>Lagoarde-Ségot, T., &amp; Mathieu, A. (2024). Ecological money and finance: Upscaling local complementary currencies. <em>Humanities and Social Sciences Communications</em>, 11, 545. https://doi.org/10.1057/s41599-024-02993-8 †</p>
+
+        <p>Lee, C., Burgess, G., Kuhn, I., Cowan, A., &amp; Lafortune, L. (2020). Community exchange and time currencies: A systematic and in-depth thematic review of impact on public health outcomes. <em>Public Health</em>, 180, 117-128. https://doi.org/10.1016/j.puhe.2019.11.011</p>
+
+        <p>Marshall, A. P., &amp; O'Neill, D. W. (2018). The Bristol Pound: A tool for localisation? <em>Ecological Economics</em>, 146, 273-281. https://doi.org/10.1016/j.ecolecon.2017.11.002 †</p>
+
+        <p>Olsen, E. K. (2013). The relative survival of worker cooperatives and barriers to their creation. In <em>Sharing Ownership, Profits, and Decision-Making in the 21st Century</em> (pp. 83-107). Emerald. https://doi.org/10.1108/S0885-3339(2013)0000014005 †</p>
+
+        <p>Peña, G. (2024). The golden ratio applied to financial gravity models: Fees, taxes and commerce. <em>Economic Analysis Letters</em>, 3(4), 34-40. https://doi.org/10.58567/eal03040004 †</p>
+
+        <p>Rizvi, A., Kearns, M., Dignam, M., et al. (2024). Effects of guaranteed basic income interventions on poverty-related outcomes in high-income countries: A systematic review and meta-analysis. <em>Campbell Systematic Reviews</em>, 20(2), e1414. https://doi.org/10.1002/cl2.1414</p>
+
+        <p>Souza, P. H. G. F. de, et al. (2019). Study of Bolsa Família's effects on poverty and inequality over 15 years. Ipea, Brazil. (Read in press reports; full title not confirmed.) †</p>
+
+        <p>Stodder, J. (2009). Complementary credit networks and macroeconomic stability: Switzerland's Wirtschaftsring. <em>Journal of Economic Behavior &amp; Organization</em>, 72(1), 79-95. https://doi.org/10.1016/j.jebo.2009.06.002 †</p>
+
+        <p>Stodder, J., &amp; Lietaer, B. (2016). The macro-stability of Swiss WIR-Bank credits: Balance, velocity, and leverage. <em>Comparative Economic Studies</em>, 58(4), 570-605. https://doi.org/10.1057/s41294-016-0001-5 †</p>
+
+        <p>Thaden, E. (2011). <em>Stable Home Ownership in a Turbulent Economy: Delinquencies and Foreclosures Remain Low in Community Land Trusts</em>. Lincoln Institute of Land Policy working paper.</p>
+
+        <p>Thomas, P., &amp; Chrystal, A. (2013). Explaining the "buy one get one free" promotion: The golden ratio as a marketing tool. <em>American Journal of Industrial and Business Management</em>, 3(8), 655-673. https://doi.org/10.4236/ajibm.2013.38075 †</p>
+
+        <p>Wang, R., Wandio, C., Bennett, A., Spicer, J., Corugedo, S., &amp; Thaden, E. (2023). <em>The 2022 Census of Community Land Trusts and Shared Equity Entities in the United States</em>. Lincoln Institute of Land Policy working paper. †</p>
+
+        <p>WIR Bank Genossenschaft. (2025). <em>Annual report 2024</em>, "Wichtigste Zahlen 2024". gb.wir.ch.</p>
+
+        <p><em>Reference note, Dec 24, 2026.</em> † means that the source's site could not be opened from this project's environment, so the statement was read in a search engine's summary of it. Statements marked † in the text without a named study come from the Alaska Permanent Fund Corporation, the Norwegian government, Eustat (the Basque statistics office), the City of Barcelona, the Federal Register, press reports and encyclopedia entries, read the same way. Who paid: Rizvi et al. report no funding; the lead author wrote the review for a doctoral thesis on basic income. The land trust census was a partnership of the trusts' national network and the University of Toronto, supported by Freddie Mac.</p>
+
+        <p><em>Revision note, Dec 24, 2026.</em> This version replaces the 2025 text's results, which came from no simulation run and were withdrawn earlier. It withdraws the statements that CCO and PTF amplify each other, that the framework outperforms existing programmes, and that housing security rises to 94%. The octave formula now governs conversion capacity, as in the first version and the other papers, not the size of the allowance. Four references had wrong authors, titles or details and are corrected: De Paz-Báñez et al., Lagoarde-Ségot and Mathieu, Rizvi et al., and Thomas and Chrystal. Two could not be found: Berman and Reamy (2021), replaced by Berman (2024), and a 2023 report by the Seoul government. The mental health figure for Ithaca HOURS belonged to a time bank study. What changed, and why, is in the <a href="corrections.html">corrections log</a>.</p>
     </section>
 
     <section>
         <h2>Author Declarations</h2>
         <p><strong>Funding:</strong> This research received no external funding.</p>
-        <p><strong>Conflicts of Interest:</strong> The authors declare no conflicts of interest.</p>
+        <p><strong>Conflicts of Interest:</strong> The authors declare no conflicts of interest. Duke Johnson is the author of the framework this paper describes.</p>
+        <p><strong>Data Availability:</strong> Simulation tables are in the compassionism-simulation repository (data/studies, files cp-parts, cp-cost, cp-children and r2-effects); the raw runs are reserved as DOI 10.5281/zenodo.25592678. Worked figures are in tools/build_integrated.py and data/integrated-framework.json in the Hub repository.</p>
+        <p><strong>Review status:</strong> The simulation and this paper have not been reviewed by an independent economist.</p>
     </section>
 
     <footer>
@@ -462,7 +614,7 @@
   </p>
 
 <!-- Add for PDF accessibility -->
-<link rel="alternate" type="application/pdf" href="https://bettertobest.github.io/research-hub/papers/optimal-transfer-design.pdf" title="PDF Version">
+<link rel="alternate" type="application/pdf" href="https://bettertobest.github.io/research-hub/papers/pdfs/cco-ptf-integrated-framework.pdf" title="PDF Version">
     </footer>
 </body>
 </html>
