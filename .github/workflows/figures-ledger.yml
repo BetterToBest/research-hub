@@ -1,0 +1,19 @@
+name: Figures ledger
+
+# Fails when a page states a figure that has no row in data/claims.csv.
+# How to clear it: CONTRIBUTING.md, last section.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04   # its pdftotext (24.02) is the one the ledger was built with
+    steps:
+      - uses: actions/checkout@v6
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: python3 tools/check_claims.py

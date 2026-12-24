@@ -115,3 +115,23 @@ If you're an AI model asked to draft bits for this page, follow the schema above
 - Every `key:` must be one of: `number`, `title`, `meta`, `kicker` (news only), `p` (standup/news), `punch` (standup only), `dir` (commercial/debate), `line` (commercial/debate, formatted `SPEAKER | text`).
 - Don't invent new keys — the parser only recognizes the ones listed above and will silently ignore anything else.
 - Stay within the content guidelines above, especially: no real named people, no copyrighted text, satire aimed at institutions rather than individuals.
+
+---
+
+# When the "Figures ledger" check fails
+
+This part is about the research pages, not the comedy page. Every number a page, paper, PDF or data file states has a row in `data/claims.csv` saying what it rests on: a simulation release, a calculation, an outside source, a design choice, an illustration, or nothing found yet. The check fails when a pull request adds or rewords a sentence with a number in it and the ledger was not refreshed.
+
+To clear it, check out `BetterToBest/research-update` beside this repository (the ledger carries audit ids from it, and they are lost if it is missing), then:
+
+```bash
+python3 tools/class_claims.py && python3 tools/claims_by_page.py   # rewrites the data/claims* files
+python3 tools/check_claims.py                                      # the check itself
+```
+
+1. Read the new rows in `data/claims.csv`. If a row's `rule` starts with `g:` or is `default`, its class is only a keyword guess: add a rule for it near the top of the list in `tools/claims_review.py` and run the commands again.
+2. Commit the `data/claims*` files with the page.
+
+If those files conflict when you merge `main`, do not merge them by hand. Keep either side (`git checkout --theirs data/claims.csv data/claims-summary.md data/claims-by-page.md`), then run the commands. GitHub does not run the check at all while a pull request has conflicts, so merge `main` first.
+
+You need `pdftotext` (the `poppler-utils` package), version 24.02 as in Ubuntu 24.04; another version can split PDF text differently and give different rows.
