@@ -1,0 +1,62 @@
+{
+ "note": "Written by tools/build_universal_framework.py. Gross cost floors, not programme costs.",
+ "line_per_year_2024": {
+  "extreme": 1268,
+  "lower_middle": 1775,
+  "upper_middle": 3507
+ },
+ "share_of_output_pct": {
+  "Somalia": {
+   "extreme": 68,
+   "lower_middle": 95,
+   "upper_middle": 188
+  },
+  "Togo": {
+   "extreme": 34,
+   "lower_middle": 47,
+   "upper_middle": 93
+  },
+  "Rwanda": {
+   "extreme": 33,
+   "lower_middle": 46,
+   "upper_middle": 90
+  },
+  "Ghana": {
+   "extreme": 16,
+   "lower_middle": 22,
+   "upper_middle": 44
+  },
+  "Nigeria": {
+   "extreme": 14,
+   "lower_middle": 20,
+   "upper_middle": 39
+  },
+  "India": {
+   "extreme": 12,
+   "lower_middle": 16,
+   "upper_middle": 32
+  },
+  "Indonesia": {
+   "extreme": 8,
+   "lower_middle": 11,
+   "upper_middle": 21
+  },
+  "Netherlands": {
+   "extreme": 2,
+   "lower_middle": 2,
+   "upper_middle": 4
+  }
+ },
+ "payments_per_second": {
+  "Netherlands": {
+   "average": 417,
+   "peak": 4167
+  },
+  "India": {
+   "average": 33565,
+   "peak": 335648
+  }
+ },
+ "faulty_validators_tolerated": 6,
+ "downtime_hours_per_year": 4.4
+}

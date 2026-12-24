@@ -525,13 +525,15 @@ REVIEW = [
     (r"us-real-estate-transformation", r"40-60 participating households|Minimum Viable Network|^4\.1 Sustainability", PAR, "assumption", "relabel", "the paper's sustainability thresholds", "", "'mathematical modeling demonstrates' but no model is published: assumed thresholds"),
     (r"us-real-estate-transformation", r".", NONE, "projection", "relabel", "", "", "growth, penetration and cost effects with no model: label as illustrative"),
 
-    # ---- universal-implementation-framework (HTML and PDF)
-    (r"universal-implementation-framework", r"Date: |OAuth 2\.0|TLS 1\.3|AES-256|Apache 2\.0|Android 5\.0|iOS 10", META, "date or technical standard", "keep", "the page itself", "", ""),
-    (r"universal-implementation-framework", r"detailed Netherlands scenario", ILL, "scenario", "keep", "labelled a scenario", "", ""),
-    (r"universal-implementation-framework", r"3-5x faster|40-60%|nations achieving fastest implementation|fastest implementation|within 5-7 years|Evidence from successful large-scale", NONE, "finding", "relabel", "", "", "stated as findings from evidence, with no source or model: label as the framework's expectation"),
-    (r"universal-implementation-framework", r"^6\.4 Projected Outcomes", NONE, "projection", "remove", "", "", "no model"),
-    (r"universal-implementation-framework", r"^8\.3 Target Outcomes|User satisfaction <60%", PAR, "target", "keep", "a target set by the framework", "", ""),
-    (r"universal-implementation-framework", r".", PAR, "plan", "keep", "the framework's implementation timelines and specifications", "", "planned durations and settings, not forecasts"),
+    # ---- universal-implementation-framework (HTML and PDF), revised Dec 24, 2026 (S139)
+    (r"data/universal-framework\.json", r".", DER, "calculation", "keep", "tools/build_universal_framework.py", "recomputed Dec 24, 2026", "output per person is IMF data read through Worldometer; ledger load inputs are assumed"),
+    (r"universal-implementation-framework", r"Date: September|revised December|OAuth 2\.0|TLS 1\.3|AES-256|Apache 2\.0|Android 5\.0|iOS 10|GPL v3", META, "date or technical standard", "keep", "the page itself", "", ""),
+    (r"universal-implementation-framework", r"3-5 times faster|40-60%|0\.28 to 0\.15|75% to 95%|50% better in the first|Gini, 0 is equal|limits of 30 days|(?:Year 3|creative output doubles)", NONE, "hypothesis", "keep", "", "not verified", "2025 figures quoted as unverified or as hopes with no model"),
+    (r"universal-implementation-framework", r"^2\.2 |96% or more|Table 1\b|full-coverage design still helps|43\.6%|cut the share below|v5\.9\.23|Full-coverage design|Opt-in design|Basic income, (?:same|cost)", SIM, "simulation result", "keep", "release v5.9.23 (50bc51d), compassionism-simulation dev/reports/equal-cost-and-parts.md", "read Dec 24, 2026", "US data; same-cost comparisons"),
+    (r"universal-implementation-framework", r"^2\.5 |Table 2\b|two thirds of everything|4\.4 hours|up to 6 faulty|4,200 a second|336,000|2 payments a day", DER, "calculation", "keep", "tools/build_universal_framework.py", "recomputed Dec 24, 2026", "inputs named in the text"),
+    (r"universal-implementation-framework", r"3,500|20,000|59 studies|15 studies", EXT, "fact", "keep", "named in the text (Androulaki 2018; Gorenflo 2019; Diaconu 2021; Post 2018)", "abstract opened Dec 24, 2026", ""),
+    (r"universal-implementation-framework", r"^6\.3 |^4\.\d .*(?:Weeks?|Months?|Hours) \d|(?:Weeks?|Months?|Hours) \d+-\d+|\d+-\d+ months|12 to 84 months|^3\. |Planning timeline|24-72 hours|within 24 hours|satisfaction below 60%|99\.95%|at least 21|more than 10,000|1 GB|7 days of payments|^8\.3 |These 36 months|18 months", PAR, "plan", "keep", "the framework's planning assumptions and specifications", "", "planned durations, settings and targets, not forecasts"),
+    (r"universal-implementation-framework", r".", EXT, "fact", "keep", "named in the text and reference list", "read in a search summary Dec 24, 2026, not opened (marked in the text)", ""),
 
     # ---- democratic-governance-pth (HTML and PDF)
     (r"democratic-governance-pth", r"Date: August", META, "date", "keep", "the page itself", "", ""),
