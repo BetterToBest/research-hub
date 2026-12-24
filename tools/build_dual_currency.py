@@ -37,6 +37,10 @@ SIMULATION = {  # data/studies/cp-means.json and cp-cost.json, Reference environ
         "opt-in design": [[0.5, 5.0, 16.2, 10.8, 311757, 19.0], [0, 4.8, 16.6, 10.7, 286459, 36.5]],
         "basic income, same total cost as opt-in": [[0.5, 0.0, 10.6, 9.0, 309399, 18.1], [0, 0.0, 11.9, 9.6, 285822, 34.3]],
         "basic income, cost of the opt-in Basic Units only": [[0.5, 11.8, 27.6, 17.6, 281091, 7.8], [0, 10.9, 27.7, 16.6, 276631, 15.5]]},
+    # research-update audits/2026-12-24-equal-cost-results-for-papers.md: the planned second reading, which also counts Basic Units spent as income (no verdicts)
+    "second reading, half backed, inflation, points a year": {
+        "full-coverage design": 17.2, "basic income, same total cost": 27.5, "negative income tax, same total cost": 29.2,
+        "opt-in design": 16.6, "basic income, same total cost as opt-in": 18.3, "negative income tax, same total cost as opt-in": 19.4},
     # data/studies/r2-backing.json, 20 years: programme inflation by backed share 0, 0.25, 0.5, 0.75, 1, then the share where it reaches 5 points
     "inflation by backed share": {
         "full coverage, Reference": [38.8, 29.5, 20.0, 10.0, 0.2, 0.88], "full coverage, Adverse": [43.8, 33.0, 22.3, 11.2, 0.2, 0.89],

@@ -237,6 +237,14 @@
     ]
    ]
   },
+  "second reading, half backed, inflation, points a year": {
+   "full-coverage design": 17.2,
+   "basic income, same total cost": 27.5,
+   "negative income tax, same total cost": 29.2,
+   "opt-in design": 16.6,
+   "basic income, same total cost as opt-in": 18.3,
+   "negative income tax, same total cost as opt-in": 19.4
+  },
   "inflation by backed share": {
    "full coverage, Reference": [
     38.8,
