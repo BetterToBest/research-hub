@@ -24,16 +24,17 @@ then "section ¦ sentence", then optionally the figure itself). PDF text runs ta
 together, so on a PDF a rule sees only 70 characters either side of the figure, and a
 PDF figure that also appears on the paper's HTML page takes the class reviewed there
 before any page-wide fallback rule (a rule whose sentence pattern is ".") is tried.
-The generic keyword rules below catch anything left; on the Oct 29, 2026 Hub they class
-nothing, and the summary reports how many rows they class so a new page is noticed.
-`rule` names the rule that classed each row, so every class can be traced. Rule numbers
-change when rules are added; the rule text in claims_review.py is the record.
+The generic keyword rules below catch anything left; they are a guess, not a review. The
+summary and tools/check_claims.py report how many rows they class, so a new page is noticed.
+`rule` names the rule that classed each row, so every class can be traced: "R" and a short
+hash of the rule's page, sentence and figure patterns (rule_id below), so a rule keeps its
+name when others are added and an edit to one page changes only that page's rows.
 The S29 refine.ink triage (research-update audits/refine/triage.csv) adds its id and,
 for live valid critiques, turns a "keep" into "correct".
 
 Writes data/claims.csv and data/claims-summary.md.
 """
-import collections, csv, pathlib, re, sys
+import collections, csv, hashlib, pathlib, re, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import extract_claims as ex
@@ -95,9 +96,11 @@ def slug(page):
 def words(t):
     return set(re.findall(r"[a-z]{4,}", t.lower()))
 
+def rule_id(t):
+    return "R" + hashlib.sha1("\x1f".join((t[0], t[1], t[8] if len(t) > 8 else "")).encode()).hexdigest()[:6]
+
 def classify(rows, triage):
-    review = [(rx(t[0]), rx(t[1]), *t[2:8], rx(t[8]) if len(t) > 8 else None, f"R{i:03d}")
-              for i, t in enumerate(REVIEW, 1)]
+    review = [(rx(t[0]), rx(t[1]), *t[2:8], rx(t[8]) if len(t) > 8 else None, rule_id(t)) for t in REVIEW]
     keys = ["class", "claimed", "action", "source", "checked", "note", "rule"]
     # 1. reference lists and reviewed rules
     for r in rows:
