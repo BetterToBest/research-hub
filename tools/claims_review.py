@@ -30,6 +30,7 @@ REVIEW = [
     # ---- S117 (Dec 24, 2026): figures the keyword fallbacks had guessed at, each read in place, and data files added since S102
     (r"^data/cannabis-evidence/", ALL, META, "search and source-check record", "keep", "the file itself: the preregistered PubMed search and the record of what each source says", "", "a record of sources, not a claim of the Hub's; each figure used in the paper is classed there"),
     (r"^data/housing-examples\.json$", ALL, DER, "calculation", "keep", "tools/build_housing_examples.py", "recomputed by the script", "worked examples; the inputs are assumptions printed in the paper"),
+    (r"^data/drug-policy-benefits\.json$", ALL, DER, "calculation", "keep", "tools/build_drug_policy_benefits.py; inputs are sourced or labelled design parameters and swept", "recomputed by the script (--check)", "illustrative benefit model, section 7.3 of drug-policy-reform.html"),
     (r"^data/drug-policy-costs\.json$", ALL, DER, "calculation", "keep", "tools/build_drug_policy_costs.py; each input's source is named beside it", "recomputed by the script", ""),
     (r"^docs/video/", ALL, META, "video timing", "keep", "the file itself", "", ""),
     (r"^citizens-internet-portal\.html$", r"An earlier draft dated the", META, "correction note", "keep", "the page itself", "", "says what an earlier draft stated"),
