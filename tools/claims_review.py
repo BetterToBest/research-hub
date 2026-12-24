@@ -95,6 +95,9 @@ REVIEW = [
     # ---- text written in S46 (the repaired formal model); placed before the papers' page-wide rules
     (r"optimal-transfer-design", r"v5\.6\.0|5bf5bcc|19\.5%|49\.3%|44\.4%|32\.7%", SIM, "simulation result", "keep", "Compassionism Simulation v5.6.0 (commit 5bf5bcc), release panel, 500 paired seeds of 500 adults, 20 years: node harness.js testbed 500 release ref,adv,st --v54 --snab --slope", "release data (compassionism-simulation data/releases/v5.6.json)", ""),
     (r"optimal-transfer-design|community-monetary-development|economic-modeling-simulation|dual-currency-inflation", r"[Aa]n earlier (?:PDF )?version|is withdrawn|earlier PDF version|earlier statement used", META, "correction note", "keep", "the page itself (S46 correction note)", "", "states what an earlier version said and why it changed"),
+    (r"optimal-transfer-design", r"^4\.6 ", DER, "calculation", "keep", "data/transfer-design-examples.json (tools/build_transfer_design.py)", "recomputed Dec 24, 2026", ""),
+    (r"transfer-design-examples\.json", r".", DER, "calculation", "keep", "written by tools/build_transfer_design.py", "recomputed Dec 24, 2026", ""),
+    (r"optimal-transfer-design", r"^Abstract.*1\.618x|earned through recogniz.*1\.618x", PAR, "specification", "keep", "the paper's design and model", "", ""),
     (r"optimal-transfer-design", r"^4\.\d |^B\.\d |M′\(q\)|M\(q\) = min|κ ~ Uniform", PAR, "model definition", "keep", "the paper's formal model (Sections 4, B)", "", ""),
     (r"community-monetary-development", r"converges toward|long-run poverty rate at 11\.8%|converges toward 11\.8%", DER, "calculation", "keep", "Section 3.3: p* = λfall/(λescape + λfall) with the assumed rates", "recomputed: 0.118, 0.074; half-lives 3.72 and 2.20 years", "conditional on assumed transition rates"),
     (r"community-monetary-development", r"^3\.3 Convergence", DER, "derivation", "keep", "Section 3.3", "recomputed", "the transition rates are design assumptions"),
@@ -552,16 +555,16 @@ REVIEW = [
     (r"cultural-value-integration", r"^6\.\d ", ILL, "scenario", "relabel", "the paper's case examples", "", "outcomes with no model; say whether the communities are hypothetical"),
     (r"cultural-value-integration", r".", NONE, "finding", "correct", "", "", "effects attributed to studies or evaluations with no citation: cite or remove"),
 
-    # ---- optimal-transfer-design (HTML and PDF)
-    (r"optimal-transfer-design", r"Date: August|Finland experiment \(2017-2018\)|Finland: Preliminary", META, "date or period", "keep", "the page itself", "", ""),
-    (r"optimal-transfer-design", r"Congressional Budget Office \(2012\)|Kangas et al", EXT, "fact", "keep", "CBO (2012); Kangas et al. (2020), cited", "cited, not opened", ""),
-    (r"optimal-transfer-design", r"marginal tax rates approaching 100%|marginal tax rates exceeding 50% at benefit", EXT, "fact", "keep", "CBO (2012), cited in Section 2.1", "cited, not opened", "A13 on the abstract's wording"),
-    (r"optimal-transfer-design", r"^3\.\d |^4\.2 Quality|^6\.1 Housing Market|^A\.1 Parameter|B_0 = \$1,200|14\.562x|Parameters varied", PAR, "specification", "keep", "the paper's model", "", ""),
-    (r"optimal-transfer-design", r"Expected wealth after 20 years", NONE, "simulation result", "remove", "", "", "a wealth estimate with an interval from no published run (S30)"),
-    (r"optimal-transfer-design", r"^8\.2 Power Calculations", PAR, "study design", "keep", "the paper's proposed trial design", "", "the sample size is not derived on the page"),
-    (r"optimal-transfer-design", r"^A\.2 Convergence Diagnostics", PAR, "method", "keep", "standard MCMC diagnostics", "", "no chains are published"),
-    (r"optimal-transfer-design", r"Welfare Decomposition|0\.42", NONE, "simulation result", "remove", "", "", "A08: decomposition with no method"),
-    (r"optimal-transfer-design", r".", NONE, "simulation result", "remove", "", "", "Monte Carlo results and sensitivities from no published run (A05: no standard errors)"),
+    # ---- optimal-transfer-design (HTML and PDF), revised Dec 24, 2026 (S139)
+    (r"optimal-transfer-design", r"Date: August|[Rr]evised [Dd]ec|2025 version|on December 24, 2026|earlier version asked", META, "note", "keep", "the page itself", "", "dates, and figures quoted from the earlier version"),
+    (r"optimal-transfer-design", r"Rates above 50% at some points", NONE, "fact", "keep", "", "not verified", "kept and marked unverified in the text"),
+    (r"optimal-transfer-design", r"^8\.2 |^4\.6 ", DER, "calculation", "keep", "data/transfer-design-examples.json (tools/build_transfer_design.py)", "recomputed Dec 24, 2026", "planning assumptions are labelled in the text"),
+    (r"optimal-transfer-design", r"^5\.6 ", SIM, "simulation result", "keep", "release v5.9.23: compassionism-simulation data/studies/cp-means.json and dev/reports/s64-round2-q7-work.md", "", "secondary measures"),
+    (r"optimal-transfer-design", r"^5\.[2-7] |^Abstract|^10\. |^9\. ", SIM, "simulation result", "keep", "release v5.9.23: compassionism-simulation dev/reports/equal-cost-and-parts.md, data/studies/cp-*.json; deposit 10.5281/zenodo.25592678 (reserved)", "", "model result under stated assumptions, not a forecast"),
+    (r"optimal-transfer-design", r"^2\.\d ", EXT, "fact", "keep", "the study named in the text", "read in a search summary or abstract, as marked in the reference list; Temkin et al. (2010) summary opened", ""),
+    (r"optimal-transfer-design", r"^References", META, "citation", "keep", "the reference list", "", ""),
+    (r"optimal-transfer-design", r"^[3467]\.\d |^A\.|^B\.|^8\.1", PAR, "specification", "keep", "the paper's design and model", "", ""),
+    (r"optimal-transfer-design", r".", PAR, "specification", "keep", "the paper's design and model", "", ""),
 
     # ---- risk-mitigation-framework (HTML and PDF): a design specification
     (r"risk-mitigation-framework", r"Date: August|Advances in Cryptology", META, "date or reference", "keep", "the page itself", "", ""),
