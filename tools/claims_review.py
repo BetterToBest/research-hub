@@ -276,6 +276,7 @@ REVIEW = [
     (r"drug-policy-reform", r".", NONE, "projection", "remove", "", "", "25-year costs, savings, net values, break-even and ROI with no model or valuation published (B044, B008)"),
 
     # ---- pth-independent-financing, revised Dec 22, 2026 (S25): rules for the new text come first
+    (r"pth-independent-financing", r"^5\.4 .*¦ (?:\| \d|The earnings follow|A charter chooses|Each charter sets)", DER, "calculation", "keep", "Section 5.4: months = milestone credits ÷ monthly credits; hours × wage value × multiplier (data/housing-examples.json)", "recomputed Dec 23, 2026", "milestones, multipliers and earnings are charter choices"),
     (r"pth-independent-financing", r"Thaden|land-trust mortgages|5\.9 times", EXT, "fact", "keep", "Thaden (2010, 2011), Lincoln Institute working papers, opened by the provenance thread", "opened (other thread)", "self-reported CLT data; compared with a national average"),
     (r"pth-independent-financing", r"Could a group get a better rate|can result in lower interest rates", EXT, "fact", "correct", "Urban Land magazine, Independent Housing Cooperatives; lender pages (selectcommercial.com, capitallendingnews.com)", "found by search, not opened; lender marketing", "open the article; get lender quotes"),
     (r"pth-independent-financing", r"Trade-offs for a charter|^2\.3 .*¦ (?:Shared liability|Closing costs|Losing a lower|Lender and structure|Term and flexibility)|These trade-offs", PAR, "specification", "keep", "the paper's discussion of refinancing trade-offs (general considerations)", "", "no calculation"),
@@ -300,7 +301,7 @@ REVIEW = [
     (r"pth-independent-financing", r"44 million|44\.6 million", EXT, "fact", "keep", "U.S. Census Bureau, 2019-2023 ACS 5-year press release: 44.6 million rented housing units", "release opened Dec 22, 2026", "confirmed: 43.3 million to 44.6 million rented units"),
     (r"pth-independent-financing", r"^5\.2 Buy-In|^5\.3 Sell-In", ILL, "worked example", "keep", "the paper's pathway examples", "", ""),
     (r"pth-independent-financing", r"Net improvement: \$1,000-1,500", ILL, "worked example", "correct", "Section 5.3 example", "", "B045: the net improvement assumes pre-sale costs the example does not state (the text says so; not resolved)"),
-    (r"pth-independent-financing", r"\(\d+ credits\): ", PAR, "specification", "correct", "the earn-in schedule (Section 5.4)", "recompute.py: the timelines are about 10 times slower than the stated credit rates imply", "B010: stated in the text Dec 22, 2026; which one is intended is not decided"),
+    (r"pth-independent-financing", r"\(\d+ credits\): ", PAR, "specification", "keep", "the earn-in schedule (Section 5.4)", "recompute.py: the timelines are about 10 times slower than the stated credit rates imply", "B010: stated in the text Dec 22, 2026; which one is intended is not decided"),
     (r"pth-independent-financing", r"^5\.4 Earn-In", PAR, "specification", "keep", "the earn-in schedule (Section 5.4)", "", ""),
     (r"pth-independent-financing", r"30-40 pay-in households|^6\.1 Break-Even", PAR, "assumption", "keep", "the paper's break-even table (assumed)", "", "[S5-07] an assumed break-even table, not a demonstration (C26, B116)"),
     (r"pth-independent-financing", r"Percentage of income model", PAR, "specification", "keep", "the framework's design", "", ""),

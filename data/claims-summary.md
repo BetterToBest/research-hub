@@ -11,33 +11,33 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 24170 of 25676; keyword fallbacks: 1506.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 24211 of 25748; keyword fallbacks: 1537.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **25676** on 77 pages and PDFs. 997 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **25748** on 77 pages and PDFs. 993 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
 | simulation | 10052 | 10052 | 0 | 0 | 0 |
-| derived | 2122 | 1919 | 149 | 54 | 0 |
+| derived | 2177 | 1985 | 138 | 54 | 0 |
 | external source | 6806 | 6718 | 88 | 0 | 0 |
-| design parameter | 1795 | 1658 | 72 | 65 | 0 |
-| illustrative projection | 508 | 383 | 70 | 55 | 0 |
-| corpus metadata | 1516 | 1499 | 2 | 0 | 15 |
-| no basis found | 2877 | 0 | 436 | 572 | 1869 |
-| **all** | 25676 | 22229 | 817 | 746 | 1884 |
+| design parameter | 1796 | 1671 | 60 | 65 | 0 |
+| illustrative projection | 509 | 433 | 21 | 55 | 0 |
+| corpus metadata | 1523 | 1506 | 2 | 0 | 15 |
+| no basis found | 2885 | 0 | 436 | 572 | 1877 |
+| **all** | 25748 | 22365 | 745 | 746 | 1892 |
 
-On the front page, research summary, paper index, wiki and parameters file (17940 figures): simulation 9864, derived 927, external source 6210, design parameter 320, illustrative projection 52, corpus metadata 310, no basis found 257.
+On the front page, research summary, paper index, wiki and parameters file (17971 figures): simulation 9864, derived 957, external source 6210, design parameter 320, illustrative projection 52, corpus metadata 310, no basis found 258.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 25676. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 25748. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
 - the policy eras (`us-policy-eras.html`, `data/s75-us-eras.json`): 1923 figures: the model's results are simulation results, the historical series external sources;
-- the corrections log (`corrections.html`): 405 figures, classed corpus metadata because the log quotes the earlier and the current wording of each entry; each figure is traced on the page it concerns;
+- the corrections log (`corrections.html`): 417 figures, classed corpus metadata because the log quotes the earlier and the current wording of each entry; each figure is traced on the page it concerns;
 - dated notes added to the papers since October (withdrawn figures, the WIR Bank note, the Pencavel note, the programme-inflation figures): reviewed one by one in `tools/claims_review.py` (rules marked S102).
 
 Some figures from papers whose PDF has not been rebuilt since the page was edited carry new ids (the ids change with the surrounding text) and keep the class they had; the PDFs are rebuilt when their pages change. The WIR Bank sentence (first paragraph of the literature section of the integrated framework paper) is marked relabel and carries a dated note in the paper (Nov 28, 2026).
@@ -53,7 +53,7 @@ External sources: opened 6371, cited, not opened 300, named in the text, not ope
 - data/s87/SOURCES.md: each series, statute and page opened, with SHA-256; calculations in tools/build_s87_money.py and build_s87_part2.py: opened
 - uncited; ONDCP critique (ojp.gov/pdffiles1/ondcp/Portugal.pdf) for the deaths series: opened: ONDCP critique
 
-Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07, S5-08, S5-09, S5-10, S5-11, S5-12, S5-13) are carried in `prior_id` (the original claims-ledger draft was not brought over). S29 refine.ink ids are in `s29_id`: 45 ids are linked to figure rows. Valid headline or derivation items with no figure row to attach to (they concern formulas or wording; see the S29 triage): A01, A02, A03, A04, A05, A06, A08, B001, B003, B006, B009, B011, B013, B014, B016, B017, B018, B019, B022, B023, B025, B027, B028, B031, B032, B033, B034, B037, B050, B055, B058, B061, B066, B067, B070, B074, B076, B084, B088, B092, B094, B098, B101, B103, B108, B127.
+Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07, S5-08, S5-09, S5-10, S5-11, S5-12, S5-13) are carried in `prior_id` (the original claims-ledger draft was not brought over). S29 refine.ink ids are in `s29_id`: 40 ids are linked to figure rows. Valid headline or derivation items with no figure row to attach to (they concern formulas or wording; see the S29 triage): A01, A02, A03, A04, A05, A06, A08, B001, B003, B006, B009, B011, B013, B014, B016, B017, B018, B019, B022, B023, B025, B027, B028, B031, B032, B033, B034, B037, B050, B055, B058, B061, B066, B067, B070, B074, B076, B084, B088, B092, B094, B098, B101, B103, B108, B127.
 
 ## By page
 
@@ -68,16 +68,16 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | comedy.md | 0 | 0 | 0 | 0 | 0 | 34 | 0 |
 | community-monetary-development.html | 0 | 38 | 2 | 6 | 19 | 24 | 17 |
 | corporate-transformation.html | 0 | 15 | 15 | 19 | 10 | 17 | 42 |
-| corrections.html | 0 | 14 | 0 | 10 | 0 | 370 | 11 |
+| corrections.html | 0 | 14 | 0 | 10 | 0 | 382 | 11 |
 | cultural-value-integration.html | 0 | 0 | 5 | 9 | 16 | 9 | 5 |
 | data/cannabis-evidence/protocol.md | 0 | 0 | 1 | 1 | 0 | 0 | 1 |
 | data/cannabis-evidence/search-results-amendment2.json | 0 | 114 | 41 | 5 | 0 | 18 | 57 |
 | data/cannabis-evidence/search-results-v1.json | 0 | 306 | 50 | 10 | 0 | 42 | 64 |
 | data/cannabis-evidence/search-results.json | 0 | 281 | 35 | 12 | 0 | 37 | 64 |
 | data/cannabis-evidence/study-source-check.md | 0 | 7 | 11 | 4 | 0 | 0 | 6 |
-| data/claims-by-page.md | 0 | 0 | 0 | 1 | 0 | 113 | 9 |
+| data/claims-by-page.md | 0 | 0 | 0 | 1 | 0 | 113 | 10 |
 | data/drug-policy-costs.json | 0 | 39 | 0 | 0 | 0 | 2 | 1 |
-| data/housing-examples.json | 0 | 105 | 0 | 0 | 0 | 0 | 0 |
+| data/housing-examples.json | 0 | 135 | 0 | 0 | 0 | 0 | 0 |
 | data/optimal-parameters.json | 0 | 0 | 0 | 33 | 0 | 9 | 20 |
 | data/releases/v5.8.0-release2.json | 2721 | 0 | 0 | 0 | 0 | 0 | 0 |
 | data/releases/v5.9.1-release2.json | 2721 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -91,7 +91,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | docs/video/script.md | 0 | 0 | 0 | 0 | 0 | 1 | 1 |
 | docs/video/src/timing.json | 0 | 44 | 0 | 0 | 0 | 0 | 0 |
 | drug-policy-reform.html | 0 | 0 | 47 | 9 | 0 | 79 | 540 |
-| dual-currency-inflation.html | 5 | 8 | 2 | 22 | 0 | 42 | 9 |
+| dual-currency-inflation.html | 5 | 10 | 2 | 23 | 0 | 42 | 9 |
 | economic-modeling-simulation.html | 5 | 8 | 16 | 48 | 4 | 41 | 276 |
 | index.html | 0 | 36 | 6 | 53 | 13 | 20 | 8 |
 | integrated-digital-governance.html | 0 | 0 | 1 | 20 | 0 | 28 | 42 |
@@ -109,18 +109,18 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | papers/pdfs/cultural-value-integration.pdf | 0 | 0 | 5 | 7 | 16 | 8 | 6 |
 | papers/pdfs/democratic-governance-pth.pdf | 0 | 0 | 3 | 10 | 0 | 12 | 44 |
 | papers/pdfs/drug-policy-reform.pdf | 0 | 0 | 45 | 10 | 0 | 68 | 541 |
-| papers/pdfs/dual-currency-inflation.pdf | 5 | 8 | 2 | 24 | 0 | 41 | 12 |
+| papers/pdfs/dual-currency-inflation.pdf | 5 | 10 | 2 | 25 | 0 | 34 | 19 |
 | papers/pdfs/economic-modeling-simulation.pdf | 5 | 8 | 10 | 50 | 5 | 33 | 247 |
 | papers/pdfs/integrated-digital-governance.pdf | 0 | 0 | 1 | 20 | 0 | 19 | 50 |
 | papers/pdfs/optimal-transfer-design.pdf | 15 | 1 | 4 | 25 | 0 | 30 | 2 |
 | papers/pdfs/pth-government-integration.pdf | 0 | 27 | 0 | 81 | 0 | 3 | 60 |
-| papers/pdfs/pth-independent-financing.pdf | 0 | 151 | 17 | 72 | 94 | 20 | 0 |
+| papers/pdfs/pth-independent-financing.pdf | 0 | 148 | 17 | 72 | 95 | 21 | 0 |
 | papers/pdfs/public-trust-financial.pdf | 0 | 9 | 0 | 43 | 13 | 3 | 54 |
 | papers/pdfs/risk-mitigation-framework.pdf | 0 | 0 | 0 | 33 | 0 | 14 | 0 |
 | papers/pdfs/universal-implementation-framework.pdf | 0 | 0 | 0 | 49 | 1 | 7 | 17 |
 | papers/pdfs/us-real-estate-transformation.pdf | 0 | 6 | 0 | 29 | 4 | 2 | 43 |
 | pth-government-integration.html | 0 | 21 | 0 | 92 | 0 | 2 | 59 |
-| pth-independent-financing.html | 0 | 160 | 13 | 68 | 121 | 19 | 0 |
+| pth-independent-financing.html | 0 | 184 | 13 | 67 | 121 | 20 | 0 |
 | public-trust-financial.html | 0 | 8 | 0 | 47 | 14 | 4 | 54 |
 | publications.html | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | referendum.html | 0 | 0 | 0 | 21 | 0 | 6 | 1 |
@@ -575,17 +575,18 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 - `1e1b12b88b` **1 to 5.5**: projection, relabel. …fficer of Canopy Growth Corporation. / GRADE ratings given; follow-up 1 to 5.5 months / Mixed: small pain benefit, harms (dizziness etc.) / Abstract…
 - `1b3e5b2b6d` **2.00**: fact, remove. …w or very low certainty / Unfavorable (crash death OR 1.55; injury OR 2.00) / Abstract / / Suetani et al. 2026 (Australas Psychiatry) / Systemat…
 
-### data/claims-by-page.md (9)
+### data/claims-by-page.md (10)
 
-- `31eea70a03` **48**: fact, remove. …l / 18 / 17 / 1 / 0 / 0 / 1 / / risk-mitigation-framework.html / 49 / 48 / 1 / 0 / 0 / 0 / / wiki/faq.html / 36 / 35 / 1 / 0 / 0 / 1 / / wiki/…
-- `feb1338cbf` **36**: simulation result, remove. …tigation-framework.html / 49 / 48 / 1 / 0 / 0 / 0 / / wiki/faq.html / 36 / 35 / 1 / 0 / 0 / 1 / / wiki/index.html / 21 / 20 / 0 / 1 / 0 / 0 /…
-- `38004e601a` **21**: simulation result, remove. …/ 0 / / wiki/faq.html / 36 / 35 / 1 / 0 / 0 / 1 / / wiki/index.html / 21 / 20 / 0 / 1 / 0 / 0 / / cco-ptf-simulation/README.md / 4 / 4 / 0 / 0…
-- `138fc0e5ed` **5356**: fact, remove. ….json / 1701 / 1701 / 0 / 0 / 0 / 0 / / data/s87-money-history.json / 5356 / 5356 / 0 / 0 / 0 / 0 / / data/s87-part2.json / 536 / 536 / 0 / 0 /…
-- `674dc8f9ca` **536**: fact, remove. …-history.json / 5356 / 5356 / 0 / 0 / 0 / 0 / / data/s87-part2.json / 536 / 536 / 0 / 0 / 0 / 0 / / data/s87/SOURCES.md / 165 / 165 / 0 / 0 / 0…
-- `8a21a5ef0c` **165**: fact, remove. …/s87-part2.json / 536 / 536 / 0 / 0 / 0 / 0 / / data/s87/SOURCES.md / 165 / 165 / 0 / 0 / 0 / 0 / / docs/video/README.md / 1 / 1 / 0 / 0 / 0 /…
-- `d942b6a986` **79**: fact, remove. …nd-lens.md / 5 / 5 / 0 / 0 / 0 / 0 / / optimal-transfer-design.html / 79 / 79 / 0 / 0 / 0 / 0 / / research-summary.md / 5 / 5 / 0 / 0 / 0 / 0…
-- `57e8731155` **209**: fact, remove. …search-summary.md / 5 / 5 / 0 / 0 / 0 / 0 / / us-money-history.html / 209 / 209 / 0 / 0 / 0 / 0 / / us-policy-eras.html / 222 / 222 / 0 / 0 / 0…
-- `329c96bb58` **222**: fact, remove. …ey-history.html / 209 / 209 / 0 / 0 / 0 / 0 / / us-policy-eras.html / 222 / 222 / 0 / 0 / 0 / 0 / / wiki/international-adaptation-guide.html /…
+- `3879c94d75` **47**: fact, remove. …/ publications.html / 2 / 0 / 0 / 2 / 0 / 2 / / wiki/glossary.html / 47 / 45 / 1 / 1 / 0 / 1 / / 404.html / 3 / 2 / 1 / 0 / 0 / 0 / / data/ca…
+- `3f5eb2bc91` **48**: fact, remove. …l / 28 / 27 / 1 / 0 / 0 / 1 / / risk-mitigation-framework.html / 49 / 48 / 1 / 0 / 0 / 0 / / wiki/faq.html / 40 / 39 / 1 / 0 / 0 / 1 / / wiki/…
+- `b9f6019d90` **40**: simulation result, remove. …tigation-framework.html / 49 / 48 / 1 / 0 / 0 / 0 / / wiki/faq.html / 40 / 39 / 1 / 0 / 0 / 1 / / wiki/index.html / 21 / 20 / 0 / 1 / 0 / 0 /…
+- `62f624227c` **21**: simulation result, remove. …/ 0 / / wiki/faq.html / 40 / 39 / 1 / 0 / 0 / 1 / / wiki/index.html / 21 / 20 / 0 / 1 / 0 / 0 / / cco-ptf-simulation/README.md / 4 / 4 / 0 / 0…
+- `0e454d7340` **5356**: fact, remove. ….json / 1701 / 1701 / 0 / 0 / 0 / 0 / / data/s87-money-history.json / 5356 / 5356 / 0 / 0 / 0 / 0 / / data/s87-part2.json / 536 / 536 / 0 / 0 /…
+- `ba670f75cd` **536**: fact, remove. …-history.json / 5356 / 5356 / 0 / 0 / 0 / 0 / / data/s87-part2.json / 536 / 536 / 0 / 0 / 0 / 0 / / data/s87/SOURCES.md / 165 / 165 / 0 / 0 / 0…
+- `349b70d6f7` **165**: fact, remove. …/s87-part2.json / 536 / 536 / 0 / 0 / 0 / 0 / / data/s87/SOURCES.md / 165 / 165 / 0 / 0 / 0 / 0 / / docs/video/README.md / 1 / 1 / 0 / 0 / 0 /…
+- `6ad2418c33` **79**: fact, remove. …nd-lens.md / 5 / 5 / 0 / 0 / 0 / 0 / / optimal-transfer-design.html / 79 / 79 / 0 / 0 / 0 / 0 / / research-summary.md / 5 / 5 / 0 / 0 / 0 / 0…
+- `756e3a9696` **209**: fact, remove. …search-summary.md / 5 / 5 / 0 / 0 / 0 / 0 / / us-money-history.html / 209 / 209 / 0 / 0 / 0 / 0 / / us-policy-eras.html / 222 / 222 / 0 / 0 / 0…
+- `5779cfe36f` **222**: fact, remove. …ey-history.html / 209 / 209 / 0 / 0 / 0 / 0 / / us-policy-eras.html / 222 / 222 / 0 / 0 / 0 / 0 / / wiki/international-adaptation-guide.html /…
 
 ### data/drug-policy-costs.json (1)
 
@@ -2433,7 +2434,7 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 - `7139ea9d54` **4 to 7**: projection, remove. …A NIDA statement of 4 to 7 remains an unopened…
 - `756cd6965c` **31**: projection, remove. …eported) compared Oregon's decriminalisation, from Feb 1, 2021 to Mar 31, 2022, with other US states and found no association with fatal overd…
 
-### papers/pdfs/dual-currency-inflation.pdf (12)
+### papers/pdfs/dual-currency-inflation.pdf (19)
 
 - `e9c1d10d7a` **$27.36 trillion**: simulation result, remove. …Analysis third estimate (March 2024) puts 2023 current-dollar GDP at $27.36 trillion and gross domestic income at $26.87 trillion, so $26.9 trillion match…
 - `baaa3f3e0a` **$26.87 trillion**: simulation result, remove. …23 current-dollar GDP at $27.36 trillion and gross domestic income at $26.87 trillion, so $26.9 trillion matches gross domestic income, not GDP (U.S.…
@@ -2442,11 +2443,18 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 - `6010930100` **258 million**: fact, correct. …r share: 45% (housing, food, healthcare, utilities) Adult population: 258 million Basic unit distribution: $1,200 monthly per adult Price elasticities:…
 - `33bda2e31b` **$1,200**: fact, correct. …re, utilities) Adult population: 258 million Basic unit distribution: $1,200 monthly per adult Price elasticities: αE = 0.18, αN = 0.12 Supply ela…
 - `01c117e031` **6.2**: simulation result, remove. …The mechanisms in 6.2 are design arguments; whether they lower inflation is a question for…
-- `10482c8f2e` **$26.9 trillion**: fact, correct. …se the following baseline parameters unless otherwise specified: GDP: $26.9 trillion (2023 U.S.…
+- `0bfb560033` **42**: simulation result, remove. …Journal of Money, Credit and Banking, 42(s1), 199-215.…
+- `297d11f1ed` **199-215**: simulation result, remove. …Journal of Money, Credit and Banking, 42(s1), 199-215.…
+- `b357ff0b06` **1867-1960**: simulation result, remove. …A Monetary History of the United States, 1867-1960.…
+- `9e1d386d24` **2017–2018**: simulation result, remove. …The basic income experiment 2017–2018 in Finland.…
+- `5375941bc2` **82**: simulation result, remove. …Economic Modelling, 82, 375-389.…
+- `1d5f8422d8` **375-389**: simulation result, remove. …Economic Modelling, 82, 375-389.…
+- `ceb4504ab4` **28**: simulation result, remove. …(2024, March 28).…
+- `d5ed7931a9` **$26.9 trillion**: fact, correct. …se the following baseline parameters unless otherwise specified: GDP: $26.9 trillion (2023 U.S.)…
 - `1172d83c4a` **258 million**: fact, correct. …Adult population: 258 million Essential sector share: 45% Basic unit amount: $1,200 monthly Price e…
 - `fab79c15eb` **45%**: fact, correct. …Adult population: 258 million Essential sector share: 45% Basic unit amount: $1,200 monthly Price elasticities: αE = 0.18, αN =…
 - `b25465505f` **$1,200**: fact, correct. …opulation: 258 million Essential sector share: 45% Basic unit amount: $1,200 monthly Price elasticities: αE = 0.18, αN = 0.12 Supply elasticities:…
-- `191c14d2c2` **10,000**: simulation result, remove. …This appendix earlier described 10,000 Monte Carlo runs and listed sensitivity results for participation, oc…
+- `0c4442b7b0` **10,000**: simulation result, remove. …rlo and sensitivity results withdrawn This appendix earlier described 10,000 Monte Carlo runs and listed sensitivity results for participation, oc…
 
 ### papers/pdfs/economic-modeling-simulation.pdf (247)
 

@@ -578,48 +578,60 @@
         <h3>5.4 Earn-In Model: Contribution-Based Entry</h3>
         <p><strong>Target Participants:</strong> Service providers, skilled workers, community contributors</p>
 
-        <p><strong>Participation Pathways:</strong></p>
+        <p><strong>Each charter sets its own rates and timelines.</strong> Credits earned depend on the contribution, the multiplier the charter assigns to it and the hours given. The multipliers and earnings below are examples, not recommendations, and the paper does not claim they are the best settings. Which settings work best is a question for testing (see the testing plan referred to in the corrections log).</p>
+
+        <p><strong>Example participation pathways (illustrative):</strong></p>
         <table>
             <tr>
                 <th>Contribution Type</th>
-                <th>Acre Equity Rate</th>
-                <th>Typical Monthly Earning</th>
+                <th>Example multiplier on wage value</th>
+                <th>Example monthly earning</th>
             </tr>
             <tr>
                 <td>Maintenance work</td>
-                <td>1.5x wage value</td>
+                <td>1.5x</td>
                 <td>300-500 credits</td>
             </tr>
             <tr>
                 <td>Administrative service</td>
-                <td>2x wage value</td>
+                <td>2x</td>
                 <td>400-600 credits</td>
             </tr>
             <tr>
                 <td>Healthcare provision</td>
-                <td>2.5x wage value</td>
+                <td>2.5x</td>
                 <td>500-800 credits</td>
             </tr>
             <tr>
                 <td>Teaching/training</td>
-                <td>2x wage value</td>
+                <td>2x</td>
                 <td>400-700 credits</td>
             </tr>
             <tr>
                 <td>Creative contribution</td>
-                <td>Variable (1-9x)</td>
+                <td>Charter's choice</td>
                 <td>200-1,000 credits</td>
             </tr>
         </table>
+        <p>The earnings follow from the multiplier and the hours: credits = hours &times; hourly wage value &times; multiplier. Assuming $20 an hour of wage value (an assumption), the table's monthly earnings correspond to about 10 to 17 hours of contribution a month ($200-350 of wage value).</p>
 
-        <p><strong>Accumulation Timeline:</strong></p>
-        <ul>
-            <li>Entry level (100 credits): 2-4 months</li>
-            <li>Basic security (500 credits): 12-18 months</li>
-            <li>Established status (1,000 credits): 2-3 years</li>
-            <li>Full participation (2,000 credits): 4-5 years</li>
-        </ul>
-        <p><em>Revised Dec 22, 2026: these timelines are inconsistent with the table above. They imply about 25-50 credits earned a month; the table gives 200-1,000, which would make each period about a tenth as long (100 credits in under a month, 2,000 credits in 2-10 months). The paper does not say which is intended, and the credit rates (1.5x to 9x wage value) have no stated basis. Both are proposals awaiting a decision.</em></p>
+        <p><strong>Months to reach each milestone at a steady monthly earning (calculated):</strong></p>
+        <table>
+            <tr>
+                <th>Credits earned a month</th>
+                <th>Entry level (100 credits)</th>
+                <th>Basic security (500)</th>
+                <th>Established status (1,000)</th>
+                <th>Full participation (2,000)</th>
+            </tr>
+            <tr><td>25</td><td>4.0</td><td>20.0</td><td>40.0</td><td>80.0</td></tr>
+            <tr><td>50</td><td>2.0</td><td>10.0</td><td>20.0</td><td>40.0</td></tr>
+            <tr><td>100</td><td>1.0</td><td>5.0</td><td>10.0</td><td>20.0</td></tr>
+            <tr><td>300</td><td>0.3</td><td>1.7</td><td>3.3</td><td>6.7</td></tr>
+            <tr><td>500</td><td>0.2</td><td>1.0</td><td>2.0</td><td>4.0</td></tr>
+            <tr><td>1,000</td><td>0.1</td><td>0.5</td><td>1.0</td><td>2.0</td></tr>
+        </table>
+        <p>A charter chooses the milestone sizes, the multipliers and the hours it asks for, and so the timelines. For example, a charter that wants entry level within about 2 to 4 months would set earnings near 25 to 50 credits a month (the pace the paper's earlier timelines implied); one using the example earnings above would reach entry level within a month. <em>Basis: derived calculation (<code>data/housing-examples.json</code>, milestones &divide; monthly credits). The multipliers, earnings and milestone sizes are charter choices, not findings. Revised Dec 23, 2026, on Duke Johnson's decision that rates and timelines depend on each charter.</em></p>
     </section>
 
     <section>
@@ -917,9 +929,9 @@
 
     <section>
         <h2>Acknowledgments</h2>
-        <p>The authors acknowledge NotebookLM for suggesting the "Acre Equity" terminology. The conceptual framework is Duke Johnson's.</p>
+        <p>The authors credit the "Acre Equity" concept as follows: NotebookLM for the term, Duke Johnson for the first version, and Claude (Anthropic) for the developed formalization.</p>
         
-        <p><strong>Author Contributions:</strong> Duke Johnson conceived the PTH framework. Claude (Anthropic) contributed to system analysis and comparative assessment.</p>
+        <p><strong>Author Contributions:</strong> Duke Johnson conceived the PTH framework and wrote the first version of the Acre Equity concept. Claude (Anthropic) developed its formalization and contributed to system analysis and comparative assessment.</p>
         
         <p><strong>Conflicts of Interest:</strong> The authors declare no financial conflicts of interest.</p>
     </section>
