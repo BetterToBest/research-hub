@@ -27,6 +27,27 @@ BLEI = "BLEI paper (basic-living-economic-index.html)"
 SUM = r"^(index|research-summary)\.html$|^wiki/"
 
 REVIEW = [
+    # ---- integrated-digital-governance (HTML and PDF), rewritten Dec 24, 2026: each rule written after reading the passage
+    (r"^data/integrated-governance\.json$", ALL, DER, "calculation", "keep", "tools/build_integrated_governance.py", "recomputed by the script", "inputs are the paper's plan, the simulation's published costs and assumed settings"),
+    (r"^corrections\.html$", r"Integrated digital governance: projections", META, "correction record", "keep", "the corrections log: quotes the earlier and the current wording", "", ""),
+    (r"integrated-digital-governance", r"Date: August|revised Dec|Note \(Dec 24|added Dec 24|published in August|On Dec 24, 2026", META, 'date', "keep", 'the page itself', '', ''),
+    (r"integrated-digital-governance", r"2,876 publications", NONE, 'fact', "relabel", '', '', 'the page says it is unverified (relabelled)'),
+    (r"integrated-digital-governance", r"^2\.[1-5] |^3\.2 |half of all votes were cast|^7\.3 .*(?:1,471|Universal Credit|one in six)|smartphone but no home broadband|household incomes under \$30,000|at least 80% of occupied|U\.S\. turnout was about|before taxes: 0\.490|0\.448|For scale, basic income raised", EXT, 'fact', "keep", 'the source named beside the figure; the reference list says how it was read', 'read as the reference list states (opened, abstract or summary)', ''),
+    (r"integrated-digital-governance", r"An overrun of 200%", DER, 'calculation', "keep", '2 x $3.9 billion', 'recomputed: 7.8', ''),
+    (r"integrated-digital-governance", r"^4\.1 |^4\.2 |^4\.3 |^4\.4 ", DER, 'calculation or model setting', "keep", 'tools/build_integrated_governance.py (data/integrated-governance.json)', 'recomputed by the script', "illustration; the settings are assumed, and the first edition's figures are quoted as such"),
+    (r"integrated-digital-governance", r"^5\.1 |^5\.2 |^5\.4 ", SIM, 'simulation result', "keep", 'release v5.9.23, engine 50bc51d, seeds 1-500 (compassionism-simulation dev/reports/equal-cost-and-parts.md; data/studies/cp-*.json; commands there)', 'read against the published report', ''),
+    (r"integrated-digital-governance", r"180% more wealth", META, 'correction note', "keep", 'the page itself', '', 'quotes a withdrawn figure'),
+    (r"integrated-digital-governance", r"^5\.3 ", SIM, 'simulation result', "keep", 'release v5.9.23, engine 50bc51d, seeds 1-500 (compassionism-simulation dev/reports/equal-cost-and-parts.md; data/studies/cp-*.json; commands there)', 'read against the published report', ''),
+    (r"integrated-digital-governance", r"An earlier run of the same model line|income of the top 10% falls|income ratio barely moves", SIM, 'simulation result', "keep", 'engine 104691f, seeds 1-500 (compassionism-simulation dev/reports/s64-round2-q6-distribution.md)', 'read against the published report', 'round-two distribution study'),
+    (r"integrated-digital-governance", r"The simulation uses 30%", PAR, 'model setting', "keep", "the Compassionism Simulation's settings", 'read in the engine (b_PTF)', ''),
+    (r"integrated-digital-governance", r"0\.49 to 0\.28 came from no run|Gini coefficient 0\.49|Participation 55%|Deliberation quality up|Social cohesion index|Residential segregation down|Infrastructure cost down|Collective overhead down|conversion bonus of 50%|break-even in Year 6", META, 'quoted first-edition figure', "keep", 'the page itself', '', 'the table says where each stands: target, withdrawn or unverified'),
+    (r"integrated-digital-governance", r"low inflation \(about 0\.2|At half backing", SIM, 'simulation result', "keep", 'release v5.9.23, engine 50bc51d, seeds 1-500 (compassionism-simulation dev/reports/equal-cost-and-parts.md; data/studies/cp-*.json; commands there)', 'read against the published report', ''),
+    (r"integrated-digital-governance", r"^\d\. .*Sections 6\.5", META, 'section number', "keep", 'the page itself', '', ''),
+    (r"integrated-digital-governance", r"Technology \| \$2|PTF property \| \$8|CCO distribution \| \$4|Personnel and operations \||Legal and regulatory \||Total \| \$17|Years 1-2", PAR, 'planning estimate', "keep", "the first edition's planning budget", 'sums recomputed by tools/build_integrated_governance.py (data/integrated-governance.json)', 'the page says no derivation was recorded'),
+    (r"integrated-digital-governance", r"^7\.2 ", DER, 'calculation', "keep", 'tools/build_integrated_governance.py (data/integrated-governance.json)', 'recomputed by the script', 'unit costs from the simulation, home prices assumed'),
+    (r"integrated-digital-governance", r"^7\.1 |^10\.1 |^10\.3 |^6\.\d ", PAR, 'plan or target', "keep", "the paper's plan", '', 'labelled as planning targets'),
+    (r"integrated-digital-governance", r"SDG \d|ISO 27001|OAuth 2\.0|TLS 1\.3|AES-256|^A\.\d|^B\.\d", META, 'standard, goal or code number', "keep", 'named standard or the sample code', '', ''),
+    (r"integrated-digital-governance", r".", PAR, 'specification', "keep", "the paper's design and plan", '', ''),
     # ---- S44 (Dec 24, 2026): pages reworded to match the corrected papers
     (r"^corrections\.html$", r"FAQ, glossary and planning guides|Pages that still repeated figures", META, "correction record", "keep", "the corrections log: quotes the earlier and the current wording of each entry", "", "each figure is traced on the page it concerns"),
     (r"^wiki/faq\.html$", r"participation falls 1 to 5 points", SIM, "simulation result", "keep", "release v5.9.23, 500 paired seeds (compassionism-simulation README and dev/reports/s64-findings-page-text.md; commands in REPRODUCE.md)", "", "adults who leave work for the program", r"1 to 5"),
@@ -80,7 +101,6 @@ REVIEW = [
     (r"cco-ptf-integrated-framework|dual-currency-inflation|economic-modeling-simulation", r"programme inflation is 0\.00 to 0\.19|backs 0\.2 to 19\.5%|15\.5 to 50\.3|stays under 5% a year only when backing", SIM, "simulation result", "keep", "release v5.9.23, programme inflation table (data/releases/v5.9.23-release2.json)", "", "stated as a result of the release, with the full-backing case labelled a design statement"),
     (r"economic-modeling-simulation", r"provenance audit could not trace|Nov 21, 2026: no 10,000|are withdrawn|withdrawn\.", META, "correction note", "keep", "the page's dated note", "", "quotes the withdrawn figures"),
     (r"economic-modeling-simulation", r"poverty-reduction pair, 85% and 98%", DER, "arithmetic", "keep", "98 - 85 = 13 points; 13 / 85 = 15% (printed beside it)", "recomputed", "the pair itself is withdrawn in the same section"),
-    (r"integrated-digital-governance", r"earlier version of this section said", META, "correction note", "keep", "the page's dated note", "", "quotes the withdrawn figures"),
     (r"optimal-transfer-design", r"^5\.1 When No One Is Worse Off", SIM, "simulation result", "keep", "release v5.9.23, generated block (tools/build_figures.py from data/releases/v5.9.23-release2.json)", "", "opt-in design at full backing, Reference environment"),
     (r"^wiki/index", r"1792-2025|1933-1974|1973-1983", META, "date range", "keep", "the page itself", "", ""),
     (r"^assets/downloads/README", r"10,000|Monte Carlo", META, "correction note", "keep", "the file's dated note of Nov 21, 2026", "", "says the archives and results listed never existed"),
@@ -499,18 +519,6 @@ REVIEW = [
     (r"citizens-internet-portal\.pdf$", r"P\(Detection\)", DER, "calculation", "relabel", "PDF Section 8.2", "recomputed", "assumed probabilities: label as illustrative"),
     (r"citizens-internet-portal\.pdf$", r"Estimated (?:minimum )?[Cc]ost|Corruption Benefit|Expected Benefit", NONE, "estimate", "relabel", "", "", "no derivation"),
     (r"citizens-internet-portal\.pdf$", r".", PAR, "specification", "keep", "the PDF's proposed structure, safeguards and plan", "", "rules, sizes, thresholds and phase targets the proposal sets"),
-
-    # ---- integrated-digital-governance (HTML and PDF)
-    (r"integrated-digital-governance", r"Date: August", META, "date", "keep", "the page itself", "", ""),
-    (r"integrated-digital-governance", r"SDG \d|ISO 27001|OAuth 2\.0", META, "standard or goal number", "keep", "named standard", "", ""),
-    (r"integrated-digital-governance", r"Lin and Yaakop", EXT, "fact", "keep", "Lin & Yaakop (2024), cited", "cited, not opened", ""),
-    (r"integrated-digital-governance", r"180% higher|wealth effects 180%", NONE, "simulation result", "remove", "", "", "B075: 180% here vs 122% in Section 5.1 of the modelling paper; no run produced either"),
-    (r"integrated-digital-governance", r"^4\.\d |θ ∈ \[0\.15|k1 = |k2 = |^A\.\d", PAR, "model coefficient", "keep", "the paper's model", "", ""),
-    (r"integrated-digital-governance", r"Reduced Overhead: PTF venues|Conversion Premium: PTF workers", PAR, "specification", "keep", "the framework's design", "", "", r"40-60%|50%"),
-    (r"integrated-digital-governance", r"^6\.1 Staged Deployment", PAR, "plan", "keep", "the paper's deployment plan", "", ""),
-    (r"integrated-digital-governance", r"^6\.3 Budget|\$54\.1 billion", NONE, "cost estimate", "relabel", "", "", "budget lines with no derivation: label as planning estimates"),
-    (r"integrated-digital-governance", r"^9\.1 Key Performance", PAR, "target", "keep", "a target set by the paper", "", "the $70,000 target conflicts with other wealth figures (B066)"),
-    (r"integrated-digital-governance", r".", NONE, "simulation result", "remove", "", "", "'modeling demonstrates' with no model run published"),
 
     # ---- us-real-estate-transformation (HTML and PDF)
     (r"us-real-estate-transformation", r"Date: August", META, "date", "keep", "the page itself", "", ""),

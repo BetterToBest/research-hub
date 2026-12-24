@@ -1,0 +1,104 @@
+{
+ "note": "Computed by tools/build_integrated_governance.py. Budget, phases, home prices and zone settings are planning inputs or assumptions, not findings.",
+ "budget_busd": {
+  "years_1_2": 17.7,
+  "years_3_5": 36.4,
+  "total": 54.1,
+  "by_line": {
+   "technology": 3.9,
+   "ptf_property": 21.0,
+   "cco_distribution": 22.8,
+   "personnel": 5.0,
+   "legal": 1.4
+  }
+ },
+ "participant_years": 335750,
+ "cco_line_per_participant_year": 67908,
+ "cco_line_if_priced_at_model_cost_busd": {
+  "full_coverage": 27.1,
+  "full_coverage_basic_units_only": 5.6,
+  "opt_in": 12.8,
+  "opt_in_basic_units_only": 4.1
+ },
+ "homes_the_property_line_buys": {
+  "300000": 70000,
+  "400000": 52500
+ },
+ "surplus": {
+  "per_participant_at_plan_scale": 890000,
+  "participants_needed_at_1000_each": 89000000
+ },
+ "engagement_odds_multiple_55_to_85": 4.6,
+ "network_value_10x_people": {
+  "square_law": 100,
+  "n_log_n_from_100k": 12.0
+ },
+ "zones_dissimilarity": {
+  "from_nearly_mixed": {
+   "0": [
+    0.1,
+    0.011
+   ],
+   "2": [
+    0.1,
+    0.099
+   ],
+   "4": [
+    0.1,
+    0.56
+   ],
+   "6": [
+    0.1,
+    0.813
+   ],
+   "8": [
+    0.1,
+    0.868
+   ]
+  },
+  "from_half_separated": {
+   "0": [
+    0.5,
+    0.054
+   ],
+   "2": [
+    0.5,
+    0.432
+   ],
+   "4": [
+    0.5,
+    0.866
+   ],
+   "6": [
+    0.5,
+    0.933
+   ],
+   "8": [
+    0.5,
+    0.944
+   ]
+  },
+  "from_nearly_mixed_half_of_moves_open": {
+   "0": [
+    0.1,
+    0.011
+   ],
+   "2": [
+    0.1,
+    0.033
+   ],
+   "4": [
+    0.1,
+    0.097
+   ],
+   "6": [
+    0.1,
+    0.236
+   ],
+   "8": [
+    0.1,
+    0.359
+   ]
+  }
+ }
+}
