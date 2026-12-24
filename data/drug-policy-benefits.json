@@ -1,0 +1,432 @@
+{
+ "note": "Illustrative benefit model for section 7 (derived calculation, labelled design parameters swept). Treatment expansion only; the primary outcome is overdose deaths (the all-cause outcome is shown for the central case). Enforcement effects, who would enter treatment and stay, and costs of delivery beyond the multiplier are not modelled. Not a forecast.",
+ "sourced_inputs": {
+  "treatment_cost_per_patient_month_usd": {
+   "source": "Jones, Moore, Sindelar, O'Connor, Schottenfeld & Fiellin (2009), Drug and Alcohol Dependence 99:132-140 (full text opened via PubMed Central). Stable patients; cost of providing one month of treatment. Study prices are from the mid-2000s and are not inflation-adjusted here.",
+   "clinic_methadone": 147,
+   "office_methadone": 220,
+   "office_buprenorphine": 336
+  },
+  "mortality_per_1000_person_years": {
+   "source": "Sordo et al. (2017), BMJ 357:j1550 (abstract opened via PubMed). Pooled mortality out of and in treatment, from cohorts of people with opioid dependence. Observational, so not a causal effect.",
+   "methadone": {
+    "all_cause_out": 36.1,
+    "all_cause_in": 11.3,
+    "overdose_out": 12.7,
+    "overdose_in": 2.6
+   },
+   "buprenorphine": {
+    "all_cause_out": 9.5,
+    "all_cause_in": 4.3,
+    "overdose_out": 4.6,
+    "overdose_in": 1.4
+   }
+  },
+  "oud_population_2022": {
+   "source": "CDC MMWR 73(25), Treatment for Opioid Use Disorder: Population Estimates, United States, 2022 (opened; NSDUH 2022, adults 18 and over).",
+   "needed_treatment": 9367000,
+   "received_medication": 2353000,
+   "opioid_involved_overdose_deaths_2022": 81806
+  },
+  "value_per_statistical_life_usd": {
+   "source": "HHS ASPE, Standard Values for Regulatory Analysis 2026 (Mar 10, 2026; opened). Constant 2025 dollars, for impacts occurring in 2026.",
+   "low": 6600000.0,
+   "central": 14100000.0,
+   "high": 21500000.0
+  },
+  "context_only": {
+   "source": "Florence, Luo & Rice (2021), Drug and Alcohol Dependence 218:108350 (abstract opened). Not used in the model.",
+   "opioid_use_disorder_and_fatal_overdose_cost_2017_trillion_usd": 1.02
+  }
+ },
+ "design_parameters": {
+  "share_redirected": {
+   "values": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "note": "Share of FY2023 federal supply-reduction spending redirected (section 7.1)."
+  },
+  "treatment_type": {
+   "values": [
+    "methadone",
+    "buprenorphine"
+   ],
+   "note": "Which mortality gap and which monthly cost is used (clinic methadone and office buprenorphine)."
+  },
+  "cost_multiplier": {
+   "values": [
+    1.0,
+    2.0,
+    3.0
+   ],
+   "note": "Applied to the Jones monthly cost: price level since the mid-2000s plus counselling, outreach and start-up not in clinic dosing costs."
+  },
+  "causal_share": {
+   "values": [
+    0.25,
+    0.5,
+    1.0
+   ],
+   "note": "Share of the in-treatment versus out-of-treatment mortality gap that is caused by treatment, not by who enters or stays in it."
+  },
+  "vsl_case": {
+   "values": [
+    "low",
+    "central",
+    "high"
+   ],
+   "note": "HHS value per statistical life."
+  }
+ },
+ "central_case": {
+  "cm": 2.0,
+  "cs": 0.5,
+  "vsl": "central"
+ },
+ "results_by_scenario": {
+  "25% methadone": {
+   "central": {
+    "annual_redirected_busd": 4.84,
+    "annual_spent_on_treatment_busd": 4.84,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 1373292,
+    "deaths_averted_per_year": 6935,
+    "value_busd_per_year": 97.8,
+    "cost_per_death_averted_usd": 698614,
+    "benefit_cost_ratio": 20.2
+   },
+   "central_all_cause_outcome": {
+    "annual_redirected_busd": 4.84,
+    "annual_spent_on_treatment_busd": 4.84,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 1373292,
+    "deaths_averted_per_year": 17029,
+    "value_busd_per_year": 240.1,
+    "cost_per_death_averted_usd": 284516,
+    "benefit_cost_ratio": 49.6
+   },
+   "low_end_of_grid": {
+    "annual_redirected_busd": 4.84,
+    "annual_spent_on_treatment_busd": 4.84,
+    "added_treatment_person_years_per_year": 915528,
+    "deaths_averted_per_year": 2312,
+    "value_busd_per_year": 15.3,
+    "cost_per_death_averted_usd": 174653,
+    "benefit_cost_ratio": 3.1
+   },
+   "high_end_of_grid": {
+    "annual_redirected_busd": 4.84,
+    "annual_spent_on_treatment_busd": 4.84,
+    "added_treatment_person_years_per_year": 2746584,
+    "deaths_averted_per_year": 27741,
+    "value_busd_per_year": 596.4,
+    "cost_per_death_averted_usd": 2095842,
+    "benefit_cost_ratio": 123.1
+   }
+  },
+  "25% buprenorphine": {
+   "central": {
+    "annual_redirected_busd": 4.84,
+    "annual_spent_on_treatment_busd": 4.84,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 600815,
+    "deaths_averted_per_year": 961,
+    "value_busd_per_year": 13.6,
+    "cost_per_death_averted_usd": 5040000,
+    "benefit_cost_ratio": 2.8
+   },
+   "central_all_cause_outcome": {
+    "annual_redirected_busd": 4.84,
+    "annual_spent_on_treatment_busd": 4.84,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 600815,
+    "deaths_averted_per_year": 1562,
+    "value_busd_per_year": 22.0,
+    "cost_per_death_averted_usd": 3101538,
+    "benefit_cost_ratio": 4.5
+   },
+   "low_end_of_grid": {
+    "annual_redirected_busd": 4.84,
+    "annual_spent_on_treatment_busd": 4.84,
+    "added_treatment_person_years_per_year": 400544,
+    "deaths_averted_per_year": 320,
+    "value_busd_per_year": 2.1,
+    "cost_per_death_averted_usd": 1260000,
+    "benefit_cost_ratio": 0.4
+   },
+   "high_end_of_grid": {
+    "annual_redirected_busd": 4.84,
+    "annual_spent_on_treatment_busd": 4.84,
+    "added_treatment_person_years_per_year": 1201631,
+    "deaths_averted_per_year": 3845,
+    "value_busd_per_year": 82.7,
+    "cost_per_death_averted_usd": 15120000,
+    "benefit_cost_ratio": 17.1
+   }
+  },
+  "50% methadone": {
+   "central": {
+    "annual_redirected_busd": 9.69,
+    "annual_spent_on_treatment_busd": 9.69,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 2746584,
+    "deaths_averted_per_year": 13870,
+    "value_busd_per_year": 195.6,
+    "cost_per_death_averted_usd": 698614,
+    "benefit_cost_ratio": 20.2
+   },
+   "central_all_cause_outcome": {
+    "annual_redirected_busd": 9.69,
+    "annual_spent_on_treatment_busd": 9.69,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 2746584,
+    "deaths_averted_per_year": 34058,
+    "value_busd_per_year": 480.2,
+    "cost_per_death_averted_usd": 284516,
+    "benefit_cost_ratio": 49.6
+   },
+   "low_end_of_grid": {
+    "annual_redirected_busd": 9.69,
+    "annual_spent_on_treatment_busd": 9.69,
+    "added_treatment_person_years_per_year": 1831056,
+    "deaths_averted_per_year": 4623,
+    "value_busd_per_year": 30.5,
+    "cost_per_death_averted_usd": 174653,
+    "benefit_cost_ratio": 3.1
+   },
+   "high_end_of_grid": {
+    "annual_redirected_busd": 9.69,
+    "annual_spent_on_treatment_busd": 9.69,
+    "added_treatment_person_years_per_year": 5493169,
+    "deaths_averted_per_year": 55481,
+    "value_busd_per_year": 1192.8,
+    "cost_per_death_averted_usd": 2095842,
+    "benefit_cost_ratio": 123.1
+   }
+  },
+  "50% buprenorphine": {
+   "central": {
+    "annual_redirected_busd": 9.69,
+    "annual_spent_on_treatment_busd": 9.69,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 1201631,
+    "deaths_averted_per_year": 1923,
+    "value_busd_per_year": 27.1,
+    "cost_per_death_averted_usd": 5040000,
+    "benefit_cost_ratio": 2.8
+   },
+   "central_all_cause_outcome": {
+    "annual_redirected_busd": 9.69,
+    "annual_spent_on_treatment_busd": 9.69,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 1201631,
+    "deaths_averted_per_year": 3124,
+    "value_busd_per_year": 44.1,
+    "cost_per_death_averted_usd": 3101538,
+    "benefit_cost_ratio": 4.5
+   },
+   "low_end_of_grid": {
+    "annual_redirected_busd": 9.69,
+    "annual_spent_on_treatment_busd": 9.69,
+    "added_treatment_person_years_per_year": 801087,
+    "deaths_averted_per_year": 641,
+    "value_busd_per_year": 4.2,
+    "cost_per_death_averted_usd": 1260000,
+    "benefit_cost_ratio": 0.4
+   },
+   "high_end_of_grid": {
+    "annual_redirected_busd": 9.69,
+    "annual_spent_on_treatment_busd": 9.69,
+    "added_treatment_person_years_per_year": 2403261,
+    "deaths_averted_per_year": 7690,
+    "value_busd_per_year": 165.3,
+    "cost_per_death_averted_usd": 15120000,
+    "benefit_cost_ratio": 17.1
+   }
+  },
+  "75% methadone": {
+   "central": {
+    "annual_redirected_busd": 14.53,
+    "annual_spent_on_treatment_busd": 14.53,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 4119877,
+    "deaths_averted_per_year": 20805,
+    "value_busd_per_year": 293.4,
+    "cost_per_death_averted_usd": 698614,
+    "benefit_cost_ratio": 20.2
+   },
+   "central_all_cause_outcome": {
+    "annual_redirected_busd": 14.53,
+    "annual_spent_on_treatment_busd": 14.53,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 4119877,
+    "deaths_averted_per_year": 51086,
+    "value_busd_per_year": 720.3,
+    "cost_per_death_averted_usd": 284516,
+    "benefit_cost_ratio": 49.6
+   },
+   "low_end_of_grid": {
+    "annual_redirected_busd": 14.53,
+    "annual_spent_on_treatment_busd": 12.37,
+    "added_treatment_person_years_per_year": 2746584,
+    "deaths_averted_per_year": 6935,
+    "value_busd_per_year": 45.8,
+    "cost_per_death_averted_usd": 174653,
+    "benefit_cost_ratio": 3.1
+   },
+   "high_end_of_grid": {
+    "annual_redirected_busd": 14.53,
+    "annual_spent_on_treatment_busd": 14.53,
+    "added_treatment_person_years_per_year": 7014000,
+    "deaths_averted_per_year": 70841,
+    "value_busd_per_year": 1523.1,
+    "cost_per_death_averted_usd": 2095842,
+    "benefit_cost_ratio": 123.1
+   }
+  },
+  "75% buprenorphine": {
+   "central": {
+    "annual_redirected_busd": 14.53,
+    "annual_spent_on_treatment_busd": 14.53,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 1802446,
+    "deaths_averted_per_year": 2884,
+    "value_busd_per_year": 40.7,
+    "cost_per_death_averted_usd": 5040000,
+    "benefit_cost_ratio": 2.8
+   },
+   "central_all_cause_outcome": {
+    "annual_redirected_busd": 14.53,
+    "annual_spent_on_treatment_busd": 14.53,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 1802446,
+    "deaths_averted_per_year": 4686,
+    "value_busd_per_year": 66.1,
+    "cost_per_death_averted_usd": 3101538,
+    "benefit_cost_ratio": 4.5
+   },
+   "low_end_of_grid": {
+    "annual_redirected_busd": 14.53,
+    "annual_spent_on_treatment_busd": 14.53,
+    "added_treatment_person_years_per_year": 1201631,
+    "deaths_averted_per_year": 961,
+    "value_busd_per_year": 6.3,
+    "cost_per_death_averted_usd": 1260000,
+    "benefit_cost_ratio": 0.4
+   },
+   "high_end_of_grid": {
+    "annual_redirected_busd": 14.53,
+    "annual_spent_on_treatment_busd": 14.53,
+    "added_treatment_person_years_per_year": 3604892,
+    "deaths_averted_per_year": 11536,
+    "value_busd_per_year": 248.0,
+    "cost_per_death_averted_usd": 15120000,
+    "benefit_cost_ratio": 17.1
+   }
+  },
+  "100% methadone": {
+   "central": {
+    "annual_redirected_busd": 19.38,
+    "annual_spent_on_treatment_busd": 19.38,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 5493169,
+    "deaths_averted_per_year": 27741,
+    "value_busd_per_year": 391.1,
+    "cost_per_death_averted_usd": 698614,
+    "benefit_cost_ratio": 20.2
+   },
+   "central_all_cause_outcome": {
+    "annual_redirected_busd": 19.38,
+    "annual_spent_on_treatment_busd": 19.38,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 5493169,
+    "deaths_averted_per_year": 68115,
+    "value_busd_per_year": 960.4,
+    "cost_per_death_averted_usd": 284516,
+    "benefit_cost_ratio": 49.6
+   },
+   "low_end_of_grid": {
+    "annual_redirected_busd": 19.38,
+    "annual_spent_on_treatment_busd": 12.37,
+    "added_treatment_person_years_per_year": 3662113,
+    "deaths_averted_per_year": 9247,
+    "value_busd_per_year": 61.0,
+    "cost_per_death_averted_usd": 174653,
+    "benefit_cost_ratio": 3.1
+   },
+   "high_end_of_grid": {
+    "annual_redirected_busd": 19.38,
+    "annual_spent_on_treatment_busd": 19.38,
+    "added_treatment_person_years_per_year": 7014000,
+    "deaths_averted_per_year": 70841,
+    "value_busd_per_year": 1523.1,
+    "cost_per_death_averted_usd": 2095842,
+    "benefit_cost_ratio": 123.1
+   }
+  },
+  "100% buprenorphine": {
+   "central": {
+    "annual_redirected_busd": 19.38,
+    "annual_spent_on_treatment_busd": 19.38,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 2403261,
+    "deaths_averted_per_year": 3845,
+    "value_busd_per_year": 54.2,
+    "cost_per_death_averted_usd": 5040000,
+    "benefit_cost_ratio": 2.8
+   },
+   "central_all_cause_outcome": {
+    "annual_redirected_busd": 19.38,
+    "annual_spent_on_treatment_busd": 19.38,
+    "cap_binds": false,
+    "added_treatment_person_years_per_year": 2403261,
+    "deaths_averted_per_year": 6248,
+    "value_busd_per_year": 88.1,
+    "cost_per_death_averted_usd": 3101538,
+    "benefit_cost_ratio": 4.5
+   },
+   "low_end_of_grid": {
+    "annual_redirected_busd": 19.38,
+    "annual_spent_on_treatment_busd": 19.38,
+    "added_treatment_person_years_per_year": 1602174,
+    "deaths_averted_per_year": 1282,
+    "value_busd_per_year": 8.5,
+    "cost_per_death_averted_usd": 1260000,
+    "benefit_cost_ratio": 0.4
+   },
+   "high_end_of_grid": {
+    "annual_redirected_busd": 19.38,
+    "annual_spent_on_treatment_busd": 19.38,
+    "added_treatment_person_years_per_year": 4806523,
+    "deaths_averted_per_year": 15381,
+    "value_busd_per_year": 330.7,
+    "cost_per_death_averted_usd": 15120000,
+    "benefit_cost_ratio": 17.1
+   }
+  }
+ },
+ "one_at_a_time_value_busd_per_year_25pct_methadone": {
+  "cost_multiplier": {
+   "1.0": 195.6,
+   "2.0": 97.8,
+   "3.0": 65.2
+  },
+  "causal_share": {
+   "0.25": 48.9,
+   "0.5": 97.8,
+   "1.0": 195.6
+  },
+  "vsl_case": {
+   "low": 45.8,
+   "central": 97.8,
+   "high": 149.1
+  },
+  "treatment_type": {
+   "methadone": 97.8,
+   "buprenorphine": 13.6
+  }
+ }
+}
