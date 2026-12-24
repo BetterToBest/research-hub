@@ -11,28 +11,28 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 26121 of 26121; keyword fallbacks: 0.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 26125 of 26125; keyword fallbacks: 0.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **26121** on 76 pages and PDFs. 980 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **26125** on 76 pages and PDFs. 980 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
-| simulation | 10250 | 10250 | 0 | 0 | 0 |
+| simulation | 10254 | 10254 | 0 | 0 | 0 |
 | derived | 1537 | 1341 | 142 | 54 | 0 |
 | external source | 6727 | 6639 | 88 | 0 | 0 |
 | design parameter | 1795 | 1679 | 69 | 47 | 0 |
 | illustrative projection | 518 | 443 | 20 | 55 | 0 |
 | corpus metadata | 2773 | 2769 | 0 | 0 | 4 |
 | no basis found | 2521 | 0 | 433 | 425 | 1663 |
-| **all** | 26121 | 23121 | 752 | 581 | 1667 |
+| **all** | 26125 | 23125 | 752 | 581 | 1667 |
 
 On the front page, research summary, paper index, wiki and parameters file (17873 figures): simulation 9866, derived 276, external source 6073, design parameter 297, illustrative projection 62, corpus metadata 1253, no basis found 46.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 26121. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 26125. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
@@ -95,7 +95,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | dual-currency-inflation.html | 5 | 9 | 5 | 23 | 0 | 43 | 6 |
 | economic-modeling-simulation.html | 5 | 8 | 16 | 48 | 4 | 41 | 276 |
 | index.html | 0 | 35 | 6 | 59 | 16 | 17 | 3 |
-| integrated-digital-governance.html | 98 | 60 | 28 | 40 | 0 | 123 | 1 |
+| integrated-digital-governance.html | 100 | 60 | 28 | 40 | 0 | 123 | 1 |
 | integrated-implementation-roadmap.html | 0 | 0 | 0 | 100 | 1 | 4 | 34 |
 | new-frame-and-lens.html | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | new-frame-and-lens.md | 0 | 0 | 0 | 0 | 0 | 5 | 0 |
@@ -111,7 +111,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | papers/pdfs/drug-policy-reform.pdf | 0 | 0 | 45 | 10 | 0 | 80 | 529 |
 | papers/pdfs/dual-currency-inflation.pdf | 5 | 9 | 5 | 25 | 0 | 42 | 9 |
 | papers/pdfs/economic-modeling-simulation.pdf | 5 | 8 | 10 | 50 | 5 | 37 | 243 |
-| papers/pdfs/integrated-digital-governance.pdf | 98 | 45 | 26 | 39 | 0 | 124 | 1 |
+| papers/pdfs/integrated-digital-governance.pdf | 100 | 45 | 26 | 39 | 0 | 124 | 1 |
 | papers/pdfs/optimal-transfer-design.pdf | 15 | 1 | 4 | 25 | 0 | 31 | 1 |
 | papers/pdfs/pth-government-integration.pdf | 0 | 27 | 0 | 81 | 0 | 3 | 60 |
 | papers/pdfs/pth-independent-financing.pdf | 0 | 151 | 15 | 72 | 94 | 22 | 0 |
