@@ -11,28 +11,28 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 25583 of 25583; keyword fallbacks: 0.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 25549 of 25549; keyword fallbacks: 0.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **25583** on 76 pages and PDFs. 942 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **25549** on 75 pages and PDFs. 942 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
 | simulation | 10054 | 10054 | 0 | 0 | 0 |
 | derived | 1381 | 1189 | 138 | 54 | 0 |
-| external source | 6679 | 6591 | 88 | 0 | 0 |
+| external source | 6675 | 6587 | 88 | 0 | 0 |
 | design parameter | 1756 | 1638 | 71 | 47 | 0 |
 | illustrative projection | 518 | 443 | 20 | 55 | 0 |
-| corpus metadata | 2575 | 2559 | 1 | 0 | 15 |
-| no basis found | 2620 | 0 | 433 | 485 | 1702 |
-| **all** | 25583 | 22474 | 751 | 641 | 1717 |
+| corpus metadata | 2561 | 2557 | 0 | 0 | 4 |
+| no basis found | 2604 | 0 | 433 | 469 | 1702 |
+| **all** | 25549 | 22468 | 750 | 625 | 1706 |
 
 On the front page, research summary, paper index, wiki and parameters file (17822 figures): simulation 9866, derived 225, external source 6073, design parameter 297, illustrative projection 62, corpus metadata 1253, no basis found 46.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 25583. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 25549. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
@@ -44,7 +44,7 @@ Some figures from papers whose PDF has not been rebuilt since the page was edite
 
 Simulation: the Hub's simulation figures are generated blocks from release v5.9.23 (`tools/build_figures.py`, `data/releases/`); the BLEI paper still cites v4.4 (Full Integration, N = 5,000) with no command, seeds or results file, so those rows are marked to be rerun on a release with a recorded command.
 
-External sources: opened 6376, cited, not opened 170, named in the text, not opened 123, a standard fact or definition, not cited 10. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
+External sources: opened 6376, cited, not opened 166, named in the text, not opened 123, a standard fact or definition, not cited 10. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
 
 - Pencavel (2015), The Economic Journal, opened for the Nov 20, 2026 note: opened
 - Thaden (2010, 2011), Lincoln Institute working papers, opened by the provenance thread: opened (other thread)
@@ -99,7 +99,6 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | new-frame-and-lens.html | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | new-frame-and-lens.md | 0 | 0 | 0 | 0 | 0 | 5 | 0 |
 | optimal-transfer-design.html | 15 | 0 | 4 | 28 | 0 | 32 | 0 |
-| papers/corporate-transformation.html | 0 | 0 | 4 | 0 | 0 | 14 | 16 |
 | papers/index.html | 0 | 4 | 0 | 16 | 2 | 4 | 4 |
 | papers/pdfs/basic-living-economic-index.pdf | 0 | 295 | 22 | 127 | 42 | 30 | 55 |
 | papers/pdfs/cco-ptf-integrated-framework.pdf | 5 | 0 | 16 | 21 | 7 | 14 | 52 |
@@ -1353,25 +1352,6 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 - `b4f81616c7` **60%**: projection, relabel. …/ Energy / 500 GWh/year / 200 GWh/year / 60%…
 - `2fd1ee0f01` **600M**: projection, relabel. …/ Water / 2B gallons/year / 600M gallons/year / 70%…
 - `8d7ab840f9` **70%**: projection, relabel. …/ Water / 2B gallons/year / 600M gallons/year / 70%…
-
-### papers/corporate-transformation.html (16)
-
-- `270e36f01b` **40+**: finding, relabel. …We analyze the shift from 40+ hour weeks to 20-25 hour schedules, from shareholder to stakeholder m…
-- `cc7eccaa16` **20-25**: finding, relabel. …We analyze the shift from 40+ hour weeks to 20-25 hour schedules, from shareholder to stakeholder models, and from a fa…
-- `f585cf6215` **25**: finding, relabel. …Key findings: 25-hour workweeks with CCO supplementation maintain productivity while r…
-- `94af021764` **35-50%**: finding, relabel. …ith CCO supplementation maintain productivity while reducing overhead 35-50%.…
-- `758396aec1` **25**: finding, relabel. …The 25-Hour Workweek…
-- `fb899a431e` **65**: finding, relabel. …/ Marketing/Advertising / 65 / 8 / -88%…
-- `e52eda4a8f` **-88%**: finding, relabel. …/ Marketing/Advertising / 65 / 8 / -88%…
-- `23cfc78a4e` **50**: finding, relabel. …/ Finance/Accounting / 50 / 15 / -70%…
-- `c5a94041ea` **15**: finding, relabel. …/ Finance/Accounting / 50 / 15 / -70%…
-- `4979a8f596` **-70%**: finding, relabel. …/ Finance/Accounting / 50 / 15 / -70%…
-- `e58ffc7530` **25**: finding, relabel. …/ Human Resources / 25 / 15 / -40%…
-- `bdf38fb1db` **15**: finding, relabel. …/ Human Resources / 25 / 15 / -40%…
-- `d85919652e` **-40%**: finding, relabel. …/ Human Resources / 25 / 15 / -40%…
-- `eac5820a81` **50**: finding, relabel. …/ Product Development / 50 / 75 / +50%…
-- `a5478ad563` **75**: finding, relabel. …/ Product Development / 50 / 75 / +50%…
-- `69735f6a1c` **+50%**: finding, relabel. …/ Product Development / 50 / 75 / +50%…
 
 ### papers/index.html (4)
 
