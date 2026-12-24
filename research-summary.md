@@ -47,7 +47,7 @@ A framework for regional organization that allows communities to self-sort based
 The hub includes specialized analysis on:
 1. **Optimal Transfer Design:** Mathematics of the 1x-9x multiplier system.
 2. **Dual-Currency Inflation:** Stability analysis of expiring vs. non-expiring currency.
-3. **Simulation Analysis:** Monte Carlo and agent-based modeling of the CCO-PTF framework.
+3. **Simulation Analysis:** agent-based modeling of the CCO-PTF framework.
 4. **Real Estate Transformation:** Strategies for transitioning to Public Trust Housing.
 
 ---
