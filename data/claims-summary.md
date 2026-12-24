@@ -11,40 +11,40 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 25549 of 25549; keyword fallbacks: 0.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 26040 of 26040; keyword fallbacks: 0.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **25549** on 75 pages and PDFs. 942 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **26040** on 76 pages and PDFs. 984 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
-| simulation | 10054 | 10054 | 0 | 0 | 0 |
-| derived | 1381 | 1189 | 138 | 54 | 0 |
-| external source | 6675 | 6587 | 88 | 0 | 0 |
-| design parameter | 1756 | 1638 | 71 | 47 | 0 |
-| illustrative projection | 518 | 443 | 20 | 55 | 0 |
-| corpus metadata | 2561 | 2557 | 0 | 0 | 4 |
-| no basis found | 2604 | 0 | 433 | 469 | 1702 |
-| **all** | 25549 | 22468 | 750 | 625 | 1706 |
+| simulation | 10282 | 10282 | 0 | 0 | 0 |
+| derived | 1543 | 1359 | 130 | 54 | 0 |
+| external source | 6719 | 6631 | 88 | 0 | 0 |
+| design parameter | 1787 | 1689 | 71 | 27 | 0 |
+| illustrative projection | 524 | 449 | 20 | 55 | 0 |
+| corpus metadata | 2596 | 2592 | 0 | 0 | 4 |
+| no basis found | 2589 | 0 | 422 | 469 | 1698 |
+| **all** | 26040 | 23002 | 731 | 605 | 1702 |
 
-On the front page, research summary, paper index, wiki and parameters file (17822 figures): simulation 9866, derived 225, external source 6073, design parameter 297, illustrative projection 62, corpus metadata 1253, no basis found 46.
+On the front page, research summary, paper index, wiki and parameters file (17978 figures): simulation 9944, derived 283, external source 6079, design parameter 305, illustrative projection 68, corpus metadata 1253, no basis found 46.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 25549. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 26040. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
 - the policy eras (`us-policy-eras.html`, `data/s75-us-eras.json`): 1923 figures: the model's results are simulation results, the historical series external sources;
-- the corrections log (`corrections.html`): 424 figures, classed corpus metadata because the log quotes the earlier and the current wording of each entry; each figure is traced on the page it concerns;
+- the corrections log (`corrections.html`): 429 figures, classed corpus metadata because the log quotes the earlier and the current wording of each entry; each figure is traced on the page it concerns;
 - dated notes added to the papers since October (withdrawn figures, the WIR Bank note, the Pencavel note, the programme-inflation figures): reviewed one by one in `tools/claims_review.py` (rules marked S102).
 
 Some figures from papers whose PDF has not been rebuilt since the page was edited carry new ids (the ids change with the surrounding text) and keep the class they had; the PDFs are rebuilt when their pages change. The WIR Bank sentence (first paragraph of the literature section of the integrated framework paper) is marked relabel and carries a dated note in the paper (Nov 28, 2026).
 
 Simulation: the Hub's simulation figures are generated blocks from release v5.9.23 (`tools/build_figures.py`, `data/releases/`); the BLEI paper still cites v4.4 (Full Integration, N = 5,000) with no command, seeds or results file, so those rows are marked to be rerun on a release with a recorded command.
 
-External sources: opened 6376, cited, not opened 166, named in the text, not opened 123, a standard fact or definition, not cited 10. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
+External sources: opened 6376, named in the text, not opened 176, cited, not opened 157, a standard fact or definition, not cited 10. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
 
 - Pencavel (2015), The Economic Journal, opened for the Nov 20, 2026 note: opened
 - Thaden (2010, 2011), Lincoln Institute working papers, opened by the provenance thread: opened (other thread)
@@ -54,7 +54,7 @@ External sources: opened 6376, cited, not opened 166, named in the text, not ope
 - data/s87/SOURCES.md: each series, statute and page opened, with SHA-256; calculations in tools/build_s87_money.py and build_s87_part2.py: opened
 - uncited; ONDCP critique (ojp.gov/pdffiles1/ondcp/Portugal.pdf) for the deaths series: opened: ONDCP critique
 
-Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07, S5-08, S5-09, S5-10, S5-11, S5-12, S5-13) are carried in `prior_id` (the original claims-ledger draft was not brought over). S29 refine.ink ids are in `s29_id`: 41 ids are linked to figure rows. Valid headline or derivation items with no figure row to attach to (they concern formulas or wording; see the S29 triage): A01, A02, A03, A04, A05, A06, A08, B001, B003, B006, B009, B011, B013, B014, B016, B017, B018, B019, B022, B023, B025, B027, B028, B031, B032, B033, B034, B037, B050, B055, B058, B061, B066, B067, B070, B074, B076, B084, B088, B092, B094, B098, B101, B103, B108, B127.
+Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07, S5-08, S5-09, S5-10, S5-11, S5-12, S5-13) are carried in `prior_id` (the original claims-ledger draft was not brought over). S29 refine.ink ids are in `s29_id`: 40 ids are linked to figure rows. Valid headline or derivation items with no figure row to attach to (they concern formulas or wording; see the S29 triage): A01, A02, A03, A04, A05, A06, A08, B001, B003, B006, B009, B011, B013, B014, B016, B017, B018, B019, B022, B023, B025, B027, B028, B031, B032, B033, B034, B037, B050, B055, B058, B061, B066, B067, B070, B074, B076, B084, B088, B092, B094, B098, B101, B103, B108, B127.
 
 ## By page
 
@@ -69,7 +69,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | comedy.md | 0 | 0 | 0 | 0 | 0 | 34 | 0 |
 | community-monetary-development.html | 0 | 38 | 2 | 6 | 19 | 24 | 17 |
 | corporate-transformation.html | 0 | 15 | 15 | 19 | 10 | 17 | 42 |
-| corrections.html | 0 | 14 | 0 | 10 | 0 | 389 | 11 |
+| corrections.html | 0 | 14 | 0 | 10 | 0 | 394 | 11 |
 | cultural-value-integration.html | 0 | 0 | 5 | 9 | 16 | 9 | 5 |
 | data/cannabis-evidence/protocol.md | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
 | data/cannabis-evidence/search-results-amendment2.json | 0 | 0 | 0 | 0 | 0 | 235 | 0 |
@@ -77,6 +77,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | data/cannabis-evidence/search-results.json | 0 | 0 | 0 | 0 | 0 | 429 | 0 |
 | data/cannabis-evidence/study-source-check.md | 0 | 0 | 0 | 0 | 0 | 28 | 0 |
 | data/drug-policy-costs.json | 0 | 42 | 0 | 0 | 0 | 0 | 0 |
+| data/dual-currency-inflation.json | 78 | 58 | 6 | 8 | 6 | 0 | 0 |
 | data/housing-examples.json | 0 | 105 | 0 | 0 | 0 | 0 | 0 |
 | data/optimal-parameters.json | 0 | 0 | 0 | 33 | 0 | 9 | 20 |
 | data/releases/v5.8.0-release2.json | 2721 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -91,7 +92,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | docs/video/script.md | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | docs/video/src/timing.json | 0 | 0 | 0 | 0 | 0 | 44 | 0 |
 | drug-policy-reform.html | 0 | 0 | 47 | 9 | 0 | 79 | 540 |
-| dual-currency-inflation.html | 5 | 9 | 5 | 23 | 0 | 43 | 6 |
+| dual-currency-inflation.html | 102 | 67 | 24 | 34 | 0 | 57 | 0 |
 | economic-modeling-simulation.html | 5 | 8 | 16 | 48 | 4 | 41 | 276 |
 | index.html | 0 | 35 | 6 | 59 | 16 | 17 | 3 |
 | integrated-digital-governance.html | 0 | 0 | 1 | 20 | 0 | 28 | 42 |
@@ -108,7 +109,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | papers/pdfs/cultural-value-integration.pdf | 0 | 0 | 5 | 7 | 16 | 8 | 6 |
 | papers/pdfs/democratic-governance-pth.pdf | 0 | 0 | 3 | 10 | 0 | 14 | 42 |
 | papers/pdfs/drug-policy-reform.pdf | 0 | 0 | 45 | 10 | 0 | 80 | 529 |
-| papers/pdfs/dual-currency-inflation.pdf | 5 | 9 | 5 | 25 | 0 | 42 | 9 |
+| papers/pdfs/dual-currency-inflation.pdf | 58 | 55 | 24 | 37 | 0 | 58 | 0 |
 | papers/pdfs/economic-modeling-simulation.pdf | 5 | 8 | 10 | 50 | 5 | 37 | 243 |
 | papers/pdfs/integrated-digital-governance.pdf | 0 | 0 | 1 | 20 | 0 | 26 | 43 |
 | papers/pdfs/optimal-transfer-design.pdf | 15 | 1 | 4 | 25 | 0 | 31 | 1 |
@@ -976,15 +977,6 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 - `9b8c6b5606` **3.5 to 3.9**: projection, remove. …million, counting only avoided HIV treatment costs, in its main case (3.5 to 3.9 in its worst case).…
 - `1c0ab1db78` **4 to 7**: projection, remove. …A NIDA statement of 4 to 7 remains an unopened possible source.…
 - `3787d3bd98` **31**: projection, remove. …eported) compared Oregon's decriminalisation, from Feb 1, 2021 to Mar 31, 2022, with other US states and found no association with fatal overd…
-
-### dual-currency-inflation.html (6)
-
-- `340150d4b0` **45%**: fact, correct. …Essential sector share: 45% (housing, food, healthcare, utilities)…
-- `c9868b96b9` **258 million**: fact, correct. …Adult population: 258 million…
-- `c499fa4219` **6.2**: simulation result, remove. …The mechanisms in 6.2 are design arguments; whether they lower inflation is a question for…
-- `ac807ffad1` **$26.9 trillion**: fact, correct. …GDP: $26.9 trillion (2023 U.S.)…
-- `ab1a515f62` **45%**: fact, correct. …Essential sector share: 45%…
-- `da41b40672` **10,000**: simulation result, remove. …This appendix earlier described 10,000 Monte Carlo runs and listed sensitivity results for participation, oc…
 
 ### economic-modeling-simulation.html (276)
 
@@ -2154,18 +2146,6 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 - `1beb5a5fe7` **3.5 to 3.9**: projection, remove. …million, counting only avoided HIV treatment costs, in its main case (3.5 to 3.9 in its worst case).…
 - `7139ea9d54` **4 to 7**: projection, remove. …A NIDA statement of 4 to 7 remains an unopened…
 - `756cd6965c` **31**: projection, remove. …eported) compared Oregon's decriminalisation, from Feb 1, 2021 to Mar 31, 2022, with other US states and found no association with fatal overd…
-
-### papers/pdfs/dual-currency-inflation.pdf (9)
-
-- `5bd80a1635` **45%**: fact, correct. …Essential sector share: 45% (housing, food, healthcare, utilities) Adult population: 258 million…
-- `6010930100` **258 million**: fact, correct. …r share: 45% (housing, food, healthcare, utilities) Adult population: 258 million Basic unit distribution: $1,200 monthly per adult Price elasticities:…
-- `33bda2e31b` **$1,200**: fact, correct. …re, utilities) Adult population: 258 million Basic unit distribution: $1,200 monthly per adult Price elasticities: αE = 0.18, αN = 0.12 Supply ela…
-- `01c117e031` **6.2**: simulation result, remove. …The mechanisms in 6.2 are design arguments; whether they lower inflation is a question for…
-- `d5ed7931a9` **$26.9 trillion**: fact, correct. …se the following baseline parameters unless otherwise specified: GDP: $26.9 trillion (2023 U.S.)…
-- `1172d83c4a` **258 million**: fact, correct. …Adult population: 258 million Essential sector share: 45% Basic unit amount: $1,200 monthly Price e…
-- `fab79c15eb` **45%**: fact, correct. …Adult population: 258 million Essential sector share: 45% Basic unit amount: $1,200 monthly Price elasticities: αE = 0.18, αN =…
-- `b25465505f` **$1,200**: fact, correct. …opulation: 258 million Essential sector share: 45% Basic unit amount: $1,200 monthly Price elasticities: αE = 0.18, αN = 0.12 Supply elasticities:…
-- `0c4442b7b0` **10,000**: simulation result, remove. …rlo and sensitivity results withdrawn This appendix earlier described 10,000 Monte Carlo runs and listed sensitivity results for participation, oc…
 
 ### papers/pdfs/economic-modeling-simulation.pdf (243)
 
