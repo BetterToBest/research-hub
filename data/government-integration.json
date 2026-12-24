@@ -336,6 +336,299 @@
    }
   }
  },
+ "repeated_every_year": {
+  "0.25x": {
+   "cost_10y_billion": 125.0,
+   "households_5y": [
+    750000.0,
+    1250000.0
+   ],
+   "households_10y": [
+    1500000.0,
+    2500000.0
+   ],
+   "share_of_us_10y_pct": [
+    1.1,
+    1.9
+   ],
+   "years_to_equal_cost_burdened_renters": [
+    89.6,
+    149.3
+   ],
+   "years_to_equal_all_us_households": [
+    528.8,
+    881.3
+   ],
+   "wealth_by_year_billion": {
+    "1": [
+     4.95,
+     8.25
+    ],
+    "2": [
+     9.9,
+     16.5
+    ],
+    "3": [
+     14.85,
+     24.75
+    ],
+    "10": [
+     49.5,
+     82.5
+    ]
+   },
+   "wealth_10y_total_billion": [
+    272,
+    454
+   ]
+  },
+  "1x": {
+   "cost_10y_billion": 500,
+   "households_5y": [
+    2500000.0,
+    4000000.0
+   ],
+   "households_10y": [
+    5000000.0,
+    8000000.0
+   ],
+   "share_of_us_10y_pct": [
+    3.8,
+    6.1
+   ],
+   "years_to_equal_cost_burdened_renters": [
+    28.0,
+    44.8
+   ],
+   "years_to_equal_all_us_households": [
+    165.2,
+    264.4
+   ],
+   "wealth_by_year_billion": {
+    "1": [
+     16.5,
+     26.4
+    ],
+    "2": [
+     33.0,
+     52.8
+    ],
+    "3": [
+     49.5,
+     79.2
+    ],
+    "10": [
+     165.0,
+     264.0
+    ]
+   },
+   "wealth_10y_total_billion": [
+    908,
+    1452
+   ]
+  },
+  "5x": {
+   "cost_10y_billion": 2500,
+   "households_5y": [
+    12500000.0,
+    20000000.0
+   ],
+   "households_10y": [
+    25000000.0,
+    40000000.0
+   ],
+   "share_of_us_10y_pct": [
+    18.9,
+    30.3
+   ],
+   "years_to_equal_cost_burdened_renters": [
+    5.6,
+    9.0
+   ],
+   "years_to_equal_all_us_households": [
+    33.0,
+    52.9
+   ],
+   "wealth_by_year_billion": {
+    "1": [
+     82.5,
+     132.0
+    ],
+    "2": [
+     165.0,
+     264.0
+    ],
+    "3": [
+     247.5,
+     396.0
+    ],
+    "10": [
+     825.0,
+     1320.0
+    ]
+   },
+   "wealth_10y_total_billion": [
+    4538,
+    7260
+   ]
+  },
+  "10x": {
+   "cost_10y_billion": 5000,
+   "households_5y": [
+    25000000.0,
+    40000000.0
+   ],
+   "households_10y": [
+    50000000.0,
+    80000000.0
+   ],
+   "share_of_us_10y_pct": [
+    37.8,
+    60.5
+   ],
+   "years_to_equal_cost_burdened_renters": [
+    2.8,
+    4.5
+   ],
+   "years_to_equal_all_us_households": [
+    16.5,
+    26.4
+   ],
+   "wealth_by_year_billion": {
+    "1": [
+     165.0,
+     264.0
+    ],
+    "2": [
+     330.0,
+     528.0
+    ],
+    "3": [
+     495.0,
+     792.0
+    ],
+    "10": [
+     1650.0,
+     2640.0
+    ]
+   },
+   "wealth_10y_total_billion": [
+    9075,
+    14520
+   ]
+  },
+  "50x": {
+   "cost_10y_billion": 25000,
+   "households_5y": [
+    150000000.0,
+    250000000.0
+   ],
+   "households_10y": [
+    300000000.0,
+    500000000.0
+   ],
+   "share_of_us_10y_pct": [
+    226.9,
+    378.2
+   ],
+   "years_to_equal_cost_burdened_renters": [
+    0.4,
+    0.7
+   ],
+   "years_to_equal_all_us_households": [
+    2.6,
+    4.4
+   ],
+   "wealth_by_year_billion": {
+    "1": [
+     990.0,
+     1650.0
+    ],
+    "2": [
+     1980.0,
+     3300.0
+    ],
+    "3": [
+     2970.0,
+     4950.0
+    ],
+    "10": [
+     9900.0,
+     16500.0
+    ]
+   },
+   "wealth_10y_total_billion": [
+    54450,
+    90750
+   ]
+  }
+ },
+ "roi_moderate_10y_repeated": {
+  "cohort_years": 55.0,
+  "savings_billion": 825.0,
+  "multiplier_billion": 1100.0,
+  "ongoing_as_total": {
+   "with_multiplier": {
+    "cost_billion": 637.5,
+    "return_billion": 1925.0,
+    "net_billion": 1287.5,
+    "ratio": 3.02
+   },
+   "savings_only": {
+    "cost_billion": 637.5,
+    "return_billion": 825.0,
+    "net_billion": 187.5,
+    "ratio": 1.29
+   }
+  },
+  "ongoing_every_year": {
+   "with_multiplier": {
+    "cost_billion": 1875.0,
+    "return_billion": 1925.0,
+    "net_billion": 50.0,
+    "ratio": 1.03
+   },
+   "savings_only": {
+    "cost_billion": 1875.0,
+    "return_billion": 825.0,
+    "net_billion": -1050.0,
+    "ratio": 0.44
+   }
+  }
+ },
+ "roi_substantial_20y_repeated": {
+  "cohort_years": 210.0,
+  "savings_billion": 6825.0,
+  "multiplier_billion": 8400.0,
+  "ongoing_as_total": {
+   "with_multiplier": {
+    "cost_billion": 6050.0,
+    "return_billion": 15225.0,
+    "net_billion": 9175.0,
+    "ratio": 2.52
+   },
+   "savings_only": {
+    "cost_billion": 6050.0,
+    "return_billion": 6825.0,
+    "net_billion": 775.0,
+    "ratio": 1.13
+   }
+  },
+  "ongoing_every_year": {
+   "with_multiplier": {
+    "cost_billion": 26000.0,
+    "return_billion": 15225.0,
+    "net_billion": -10775.0,
+    "ratio": 0.59
+   },
+   "savings_only": {
+    "cost_billion": 26000.0,
+    "return_billion": 6825.0,
+    "net_billion": -19175.0,
+    "ratio": 0.26
+   }
+  }
+ },
  "gini_bound": {
   "transfer_billion": 60.0,
   "us_income_trillion": 15.14,
