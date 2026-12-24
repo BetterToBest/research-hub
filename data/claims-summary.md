@@ -19,10 +19,10 @@ Figures: **26656** on 75 pages and PDFs. 921 of them are in a PDF only (the PDF 
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
-| simulation | 11180 | 11180 | 0 | 0 | 0 |
+| simulation | 11179 | 11179 | 0 | 0 | 0 |
 | derived | 1411 | 1221 | 138 | 52 | 0 |
 | external source | 6664 | 6579 | 85 | 0 | 0 |
-| design parameter | 1825 | 1713 | 71 | 41 | 0 |
+| design parameter | 1826 | 1714 | 71 | 41 | 0 |
 | illustrative projection | 509 | 434 | 20 | 55 | 0 |
 | corpus metadata | 2982 | 2978 | 0 | 0 | 4 |
 | no basis found | 2085 | 0 | 432 | 469 | 1184 |
@@ -116,7 +116,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | papers/pdfs/democratic-governance-pth.pdf | 0 | 0 | 3 | 10 | 0 | 14 | 42 |
 | papers/pdfs/drug-policy-reform.pdf | 0 | 0 | 45 | 10 | 0 | 80 | 529 |
 | papers/pdfs/dual-currency-inflation.pdf | 5 | 9 | 5 | 25 | 0 | 42 | 9 |
-| papers/pdfs/economic-modeling-simulation.pdf | 446 | 23 | 8 | 104 | 0 | 247 | 0 |
+| papers/pdfs/economic-modeling-simulation.pdf | 445 | 23 | 8 | 105 | 0 | 247 | 0 |
 | papers/pdfs/integrated-digital-governance.pdf | 0 | 0 | 1 | 20 | 0 | 26 | 43 |
 | papers/pdfs/optimal-transfer-design.pdf | 15 | 1 | 4 | 25 | 0 | 31 | 1 |
 | papers/pdfs/pth-government-integration.pdf | 0 | 27 | 0 | 81 | 0 | 3 | 60 |
