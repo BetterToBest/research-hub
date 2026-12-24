@@ -72,9 +72,20 @@ REVIEW = [
     (r"dual-currency-inflation", r"Note \(Dec 22, 2026\): these three", META, "date", "keep", "the page itself", "", "", r"^22$"),
     (r"dual-currency-inflation", r"raises basic units with prices once inflation passes 5%", PAR, "model setting", "keep", "the Compassionism Simulation's settings", "", ""),
     # ---- S102 (Nov 28, 2026): pages and data files added since the first ledger; each rule written after reading the passage
-    (r"cco-ptf-integrated-framework", r"385\.5 million|4,645 million|83\.2 million|629\.4 million|\(8\.3%\)|down 9\.[02]%", EXT, "fact", "keep", "WIR Bank Genossenschaft, annual report 2024, Wichtigste Zahlen 2024 (gb.wir.ch)", "opened", "figures in the dated note of Nov 28, 2026"),
-    (r"cco-ptf-integrated-framework", r"Dated note, Nov 28|WIR Bank Genossenschaft, annual report 2024|have no source", META, "correction note", "keep", "the page's dated note", "", "the note quotes the unsourced WIR figures and gives what the bank's 2024 report shows"),
-    (r"cco-ptf-integrated-framework", r"WIR Bank system in Switzerland|62,000 businesses|4\.5 billion", NONE, "fact", "relabel", "", "", "unsourced and not in the bank's 2022-2024 annual reports (no count of firms, no turnover); dated note added Nov 28, 2026 (S102)"),
+    # ---- cco-ptf-integrated-framework (HTML and PDF), rewritten Dec 24, 2026 (S139)
+    (r"^data/integrated-framework\.json$", ALL, DER, "calculation", "keep", "tools/build_integrated.py (inputs named in the file)", "recomputed (--check)", ""),
+    (r"cco-ptf-integrated-framework", r"^(?:1\. |3\.1\.2)[^¦]*¦.*(?:1\.618|1x to 9x|0\.8 to 1\.2)", PAR, "specification", "keep", "the framework's design", "", ""),
+    (r"cco-ptf-integrated-framework", r"385\.5 million|4,645 million|WIR Bank Genossenschaft", EXT, "fact", "keep", "WIR Bank Genossenschaft, annual report 2024, Wichtigste Zahlen 2024 (gb.wir.ch)", "opened", ""),
+    (r"cco-ptf-integrated-framework", r"Revision note, Dec|Reference note, Dec|revised December|reserved as DOI|\(reserved; not yet published\)|© 2025|^References|^Author Declarations", META, "metadata", "keep", "the page itself", "", ""),
+    (r"cco-ptf-integrated-framework", r"Kept, but unverified|\$14,000 in equity|86\.8%|10\.38%|83% of cooperatives", NONE, "fact", "relabel", "", "", "the page itself says the source was not found and the figures should not be relied on"),
+    (r"cco-ptf-integrated-framework", r"inflation is 0\.00 to 0\.19|backs 0\.2 to 19\.5%|15\.5 to 50\.3|stays under 5% a year only when backing", SIM, "simulation result", "keep", "release v5.9.23, programme inflation table (data/releases/v5.9.23-release2.json)", "", "stated as a result of the release, with the full-backing case labelled a design statement"),
+    (r"cco-ptf-integrated-framework", r"about 7% at most|household's costs would fall by about 7\.2%|saving is about 3\.5% of the budget|rise from 7\.2%|Food is 9\.0%|Utilities are about 3\.5%|Transport is 19\.6%", DER, "calculation", "keep", "tools/build_integrated.py, data/integrated-framework.json (budget shares and PTF prices from the engine)", "recomputed (--check)", "the 18.9% case is labelled an illustration"),
+    (r"cco-ptf-integrated-framework", r"^(?:3\.4 [^¦]*|3\.1\.[134] [^¦]*) ¦|Table 1\. A|12 lunch", DER, "calculation", "keep", "tools/build_integrated.py, data/integrated-framework.json (the design's formulas)", "recomputed (--check)", "the rates in the formulas are design parameters"),
+    (r"cco-ptf-integrated-framework", r"^(?:3 |3\.\d)[^¦]*¦[^¦]*Barcelona", EXT, "fact", "keep", "City of Barcelona, named in the page's reference note", "read in a search summary", ""),
+    (r"cco-ptf-integrated-framework", r"^4\.4 ", ILL, "scenario definition", "keep", "scenarios proposed for later work; the page says no results are claimed", "", ""),
+    (r"cco-ptf-integrated-framework", r"^2\. |^2\.\d |^5\.9 ", EXT, "fact", "keep", "named beside the figure and in the page's reference list; a dagger marks what was read only in a search summary", "opened or read in a search summary, as marked", ""),
+    (r"cco-ptf-integrated-framework", r"^(?:Abstract|1\. |4\.[123] |5\.|7\. )", SIM, "simulation result", "keep", "release v5.9.23; compassionism-simulation data/studies/cp-parts.json, cp-cost.json, cp-children.json, cp-means.json, r2-effects.json; report dev/reports/equal-cost-and-parts.md", "read against the files", "Tables 2 and 3 were generated from the files"),
+    (r"cco-ptf-integrated-framework", r"^3\.|^6\.|octave|1\.618", PAR, "specification", "keep", "the framework's design", "", ""),
     (r"corporate-transformation", r"Dated note, Nov 20, 2026|Pencavel", EXT, "fact", "keep", "Pencavel (2015), The Economic Journal, opened for the Nov 20, 2026 note", "opened", "the note says what the paper finds"),
     (r"corporate-transformation", r"four-day-week trial", EXT, "fact", "keep", "the 2022 UK four-day-week trial, cited in the dated note", "cited, not opened", ""),
     (r"cco-ptf-integrated-framework|dual-currency-inflation|economic-modeling-simulation", r"programme inflation is 0\.00 to 0\.19|backs 0\.2 to 19\.5%|15\.5 to 50\.3|stays under 5% a year only when backing", SIM, "simulation result", "keep", "release v5.9.23, programme inflation table (data/releases/v5.9.23-release2.json)", "", "stated as a result of the release, with the full-backing case labelled a design statement"),
@@ -408,18 +419,6 @@ REVIEW = [
     (r"public-trust-financial\.pdf$", r"α = Equity conversion rate|ractive = 1\.0|Basic unit allocation|Work contributions|Reduced payments|Break-even typically achieved", PAR, "specification", "keep", "the PDF version's model definitions", "", ""),
     (r"public-trust-financial\.pdf$", r".", NONE, "projection", "relabel", "", "", "PDF only: outcomes with no model; the PDF is an older version of the paper"),
 
-    # ---- cco-ptf-integrated-framework (HTML and PDF)
-    (r"cco-ptf-integrated-framework", r"Bristol Pound.{0,120}billion|£5 billion|GBP 5 billion", EXT, "fact", "correct", "Wikipedia 'Bristol pound', citing the Bristol Post (9 Dec 2017)", "opened: 'By late 2017, five million Bristol pounds had been spent'", "B011: £5 billion should be about £5 million", r"billion|£5|5"),
-    (r"cco-ptf-integrated-framework", r"15 percentage point", DER, "calculation", "correct", "Section 5.1: 98% − 85%", "recompute.py (S29): 13 points, not 15", "B103/B127; both inputs are themselves unsupported"),
-    (r"cco-ptf-integrated-framework", r"Berman and Reamy|Alaska Permanent Fund \(20%", EXT, "fact", "keep", "Berman & Reamy, named in the paper", "cited, not opened", "", r"^20%$|60 billion"),
-    (r"cco-ptf-integrated-framework", r"Hasdell|Stanford Basic Income Lab|Thomas and Chrystal|Ithaca HOURS|Nature Communications stock-flow|Bristol Pound's 2012-2021", EXT, "fact", "keep", "named in the paper's literature review", "cited, not opened", ""),
-    (r"cco-ptf-integrated-framework", r"WIR Bank|Norway operates|Norwegian sovereign|313 CLTs|CLT homeowners accumulate|10 times less likely|Italian cooperative|Basque Country|Earned Income Tax Credit \(7\.3|Conditional Cash Transfer programs \(32|Monte Carlo methodologies for economic modeling typically", NONE, "fact", "correct", "", "", "real-world figures with no citation: cite a source for each"),
-    (r"cco-ptf-integrated-framework", r"Financial Gravity Model|0\.2361", NONE, "fact", "remove", "", "", "B015: rests on a fringe source"),
-    (r"cco-ptf-integrated-framework", r"^3\.1\.\d|^3\.2\.\d|α represents the elasticity|Pay-in \(Renters\)", PAR, "specification", "keep", "the framework's design (Section 3)", "", ""),
-    (r"cco-ptf-integrated-framework", r"A merchant offering a \$12 lunch", ILL, "example", "keep", "the page presents it as an example", "", ""),
-    (r"cco-ptf-integrated-framework", r"^4\.1 Monte Carlo Simulation Framework", PAR, "simulation input", "keep", "the paper's stated simulation inputs", "", "inputs of a simulation that is not published"),
-    (r"cco-ptf-integrated-framework", r"^4\.3 Stress Testing", ILL, "scenario definition", "keep", "the paper's stress scenarios", "", ""),
-    (r"cco-ptf-integrated-framework", r".", NONE, "simulation result", "remove", "", "", "stated as Monte Carlo results; S30 found no code that produced 85%, 98%, $37,000 or $82,000 (the last only with an error since fixed); S25 replaces them with release results"),
 
     # ---- dual-currency-inflation (HTML and PDF)
     (r"dual-currency-inflation", r"Date: August", META, "date", "keep", "the page itself", "", ""),
