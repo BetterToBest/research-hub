@@ -40,8 +40,6 @@ REVIEW = [
     (r"^data/housing-examples\.json$", ALL, DER, "calculation", "keep", "tools/build_housing_examples.py", "recomputed by the script", "worked examples; the inputs are assumptions printed in the paper"),
     (r"^data/drug-policy-costs\.json$", ALL, DER, "calculation", "keep", "tools/build_drug_policy_costs.py; each input's source is named beside it", "recomputed by the script", ""),
     (r"^docs/video/", ALL, META, "video timing", "keep", "the file itself", "", ""),
-    (r"^citizens-internet-portal\.html$", r"An earlier draft dated the", META, "correction note", "keep", "the page itself", "", "says what an earlier draft stated"),
-    (r"^citizens-internet-portal\.html$", r"total cost of federal elections rose", EXT, "fact", "keep", "OpenSecrets, cost of election", "cited; the page says the 2000 figure was checked against an archived table and the 2020 figure was not opened", "367% is computed from the two amounts (14.4 / 3.1 = 4.65)"),
     (r"^(?:index|research-summary)\.html$", r"1,000 BU in the examples", PAR, "example base", "keep", "the framework's examples", "", ""),
     (r"^(?:index|research-summary)\.html$", r"assumed at 2\.64", PAR, "assumption", "keep", BLEI, "", "the page says it is assumed and not calibrated to data"),
     (r"^(?:index|research-summary)\.html$", r"\$1,300 rent on \$2,083|0\.62 \(the paper's near-poverty profile", ILL, "worked example", "keep", BLEI + ", near-poverty profile", "recomputed: 1,300 / 2,083 = 0.62", ""),
@@ -480,25 +478,22 @@ REVIEW = [
     (r"community-monetary-development\.pdf$", r"Projected Impact", NONE, "projection", "relabel", "", "", "no model"),
     (r"community-monetary-development", r".", NONE, "finding", "remove", "", "", "effects stated with no model, data or source"),
 
-    # ---- citizens-internet-portal (HTML and the 59-page PDF)
-    (r"citizens-internet-portal", r"Date: December|59-page", META, "date or length", "keep", "the page itself", "", ""),
+    # ---- citizens-internet-portal (HTML and PDF), revised Dec 24, 2026 (S142)
+    (r"data/citizens-portal\.json", r".", ILL, "calculation", "keep", "tools/build_citizens_portal.py", "recomputed Dec 24, 2026", "scenario and penalty inputs are assumed; spending growth uses OpenSecrets totals"),
+    (r"citizens-internet-portal", r"Date: December|revised Dec|first edition of this paper ran|This HTML version|reading notes", META, "date or length", "keep", "the page itself", "", ""),
     (r"citizens-internet-portal", r"501\(c\)", META, "statute name", "keep", "US tax code section", "", "", r"^501$"),
-    (r"citizens-internet-portal", r"Kish-Gephart|Mayer \(2016\)|Project on Government Oversight", EXT, "fact", "keep", "cited in the paper", "cited, not opened", ""),
-    (r"citizens-internet-portal", r"political spending exploded|0\.01% of Americans contribute|spend \$3\.7 billion annually on federal lo|2,300\+ Local DAs", NONE, "fact", "correct", "", "", "plausible (OpenSecrets, Bonica et al.) but uncited: cite a source and year", r"\$|%|2,300"),
-    (r"citizens-internet-portal", r"a 12:1 ratio", DER, "calculation", "keep", "$3.7B / $0.3B", "recomputed: 12.3", "inputs uncited", r"^12$"),
-    (r"citizens-internet-portal", r"a 12:1 ratio", NONE, "fact", "correct", "", "", "uncited"),
-    (r"citizens-internet-portal", r"Estimated minimum cost: \$50-250|Expected benefit from policy capture", NONE, "estimate", "relabel", "", "", "no derivation"),
-    (r"citizens-internet-portal", r"Traditional systems: P\(Detection\)|CIP-enhanced: 0\.75", DER, "calculation", "relabel", "Section 8.2", "recomputed: $7,500; $2.325M; 310x", "arithmetic holds; detection and conviction probabilities are assumptions: label as illustrative"),
-    (r"citizens-internet-portal", r"^6\.2 Network Value|CCO merit multipliers specifically reward|merit multipliers of 2-3x", PAR, "specification", "keep", "the paper's model and design", "", ""),
-    (r"citizens-internet-portal", r"^6\.1 |^6\.3 |Reducing corruption benefits|85-97% reduction", NONE, "projection", "remove", "", "", "effects on corruption with no model, data or source"),
-    (r"citizens-internet-portal", r"Success metric", PAR, "target", "keep", "the deployment plan's target", "", ""),
-    (r"citizens-internet-portal", r"^4\.\d |^5\.\d |^7\.\d ", PAR, "specification", "keep", "the paper's proposed structure and plan", "", "rules, thresholds and sizes the proposal sets"),
-    (r"citizens-internet-portal\.pdf$", r"Estonia's e-governance|Most platforms achieve low participation|Six corporations control 90%|congressmembers become lobbyists", NONE, "fact", "correct", "", "", "real-world figures with no citation (some dated, e.g. the 'six corporations' media claim): cite or remove"),
-    (r"citizens-internet-portal\.pdf$", r"Direct value: |Logarithmic value|Total value: |interaction-units", DER, "calculation", "keep", "PDF Section 6.5 network formula", "not recomputed", "k values are assumptions"),
-    (r"citizens-internet-portal\.pdf$", r"[-+]\d[\d,.]*%|reduction\)|Economic vulnerability:|Vote buying (?:success|susceptibility)", NONE, "projection", "remove", "", "", "effects on corruption with no model, data or source"),
-    (r"citizens-internet-portal\.pdf$", r"P\(Detection\)", DER, "calculation", "relabel", "PDF Section 8.2", "recomputed", "assumed probabilities: label as illustrative"),
-    (r"citizens-internet-portal\.pdf$", r"Estimated (?:minimum )?[Cc]ost|Corruption Benefit|Expected Benefit", NONE, "estimate", "relabel", "", "", "no derivation"),
-    (r"citizens-internet-portal\.pdf$", r".", PAR, "specification", "keep", "the PDF's proposed structure, safeguards and plan", "", "rules, sizes, thresholds and phase targets the proposal sets"),
+    (r"citizens-internet-portal", r"vote buying -97%|cost \$50-250 billion", NONE, "estimate", "keep", "", "not verified", "first-edition figures quoted as having no recorded basis"),
+    (r"citizens-internet-portal", r"reduces corruption by 85-97%", NONE, "projection", "keep", "", "withdrawn", "quoted only to withdraw it as a result"),
+    (r"citizens-internet-portal", r"^6\.3 .*¦|^6\.3 .*(?:midpoint|multiplying the two|3-5% of witnesses)|People economically open|Success of vote buying|Success of manipulation|Attempts that are detected|Detected cases prosecuted", ILL, "scenario", "keep", "tools/build_citizens_portal.py; assumed levels from the first edition", "recomputed Dec 24, 2026", "assumed, and labelled so in the text"),
+    (r"citizens-internet-portal", r"^6\.3 ", ILL, "scenario", "keep", "tools/build_citizens_portal.py", "recomputed Dec 24, 2026", "workplace survey figure (69%) read in a search summary", r"^(?!69)"),
+    (r"citizens-internet-portal", r"^5\.4 |^6\.2 |^8\.2 ", ILL, "calculation", "keep", "tools/build_citizens_portal.py; portal docs/halt-power.md", "recomputed Dec 24, 2026", "inputs are assumed, and labelled so in the text"),
+    (r"citizens-internet-portal", r"2,330|2,300", EXT, "fact", "keep", "BJS, Prosecutors in State Courts 2007", "opened Dec 24, 2026", ""),
+    (r"citizens-internet-portal", r"\$90,925", EXT, "fact", "keep", "OPM, 2026 General Schedule", "read in a search summary, not opened", ""),
+    (r"citizens-internet-portal", r"\$125 million a year", DER, "calculation", "keep", "500 and 2,000 guardians x $250,000", "recomputed Dec 24, 2026", ""),
+    (r"citizens-internet-portal", r"total cost of federal elections rose|The rise began earlier", EXT, "fact", "keep", "OpenSecrets, cost of election", "2000 and 2008 opened in an archived table; 2020 read in a press report", "172% = 14.4 / 5.29"),
+    (r"citizens-internet-portal", r"^3\.2 ", EXT, "fact", "keep", "named in the text", "read in search summaries, not opened", ""),
+    (r"citizens-internet-portal", r"^4\.\d |^5\.\d |^7\.\d ", PAR, "specification", "keep", "the paper's proposed structure and plan", "", "rules, thresholds, sizes and targets the proposal sets"),
+    (r"citizens-internet-portal", r".", EXT, "fact", "keep", "named in the text and reference list", "abstract or summary read Dec 24, 2026; see the reading notes in the reference list", ""),
 
     # ---- integrated-digital-governance (HTML and PDF)
     (r"integrated-digital-governance", r"Date: August", META, "date", "keep", "the page itself", "", ""),
@@ -572,7 +567,6 @@ REVIEW = [
     # ---- late cross-page rules (reach PDF fragments before their page's fallback)
     (ALL, r"Phase \d+:? .{0,40}\((?:Months?|Years?|Weeks?|Days?) [−-]?\d+|^(?:Phase \d+|Months? \d+[–-]\d+|Years? \d+[–-]\d+)", PAR, "plan", "keep", "the paper's phase plan", "", "planned timing, not a forecast", r"^[−-]?\d+(?:[–-]\d+)?(?: to \d+)?$|^\d+\+$"),
     (ALL, r"^Portugal \(2001-2024\)|^Switzerland \(1994-2024\)", META, "period label", "keep", "the page itself", "", ""),
-    (r"citizens-internet-portal", r"Gilens and Page \(2014\)", EXT, "fact", "keep", "Gilens & Page (2014), cited", "cited, not opened", ""),
     (r"pth-independent-financing", r"pays their own mortgage over 15-30 years", EXT, "fact", "keep", "standard US mortgage terms", "standard fact, not cited", ""),
 
     # ---- S102 catch-alls for pages and data files added since the first ledger (after the generic rules)
