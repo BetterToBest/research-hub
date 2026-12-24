@@ -34,6 +34,19 @@
    "central": 14100000.0,
    "high": 21500000.0
   },
+  "price_level_2006_to_2025": {
+   "source": "US Bureau of Labor Statistics via FRED (opened Dec 24, 2026): CPI-U medical care services in US city average (series CUSR0000SAM2) and CPI-U all items (CPIAUCSL), annual averages of the monthly values. Jones et al. (2009) express costs in 2006 dollars.",
+   "medical_care_services_2006": 350.6,
+   "medical_care_services_2025": 632.8,
+   "all_items_2006": 201.6,
+   "all_items_2025": 322.0
+  },
+  "retention_in_opioid_treatment_programs": {
+   "source": "DeLisle, Mark, Katz, Dowd, Barch & Kluckman (2026), JAMA Network Open 9(1):e2553538 (abstract opened via PubMed; no conflicts reported). Medicaid patients at 1,138 US opioid treatment programs, measurement year 2023: median share of an episode retained beyond 30, 90 and 180 days.",
+   "beyond_30_days": 0.612,
+   "beyond_90_days": 0.415,
+   "beyond_180_days": 0.275
+  },
   "context_only": {
    "source": "Florence, Luo & Rice (2021), Drug and Alcohol Dependence 218:108350 (abstract opened). Not used in the model.",
    "opioid_use_disorder_and_fatal_overdose_cost_2017_trillion_usd": 1.02
@@ -428,5 +441,239 @@
    "methadone": 97.8,
    "buprenorphine": 13.6
   }
+ },
+ "price_level_factor_2006_to_2025": {
+  "medical_care_services": 1.8,
+  "all_items": 1.6
+ },
+ "phased_design_parameters": {
+  "enrolment_cap_as_share_of_current_recipients_per_year": {
+   "values": [
+    0.1,
+    0.25,
+    0.5
+   ],
+   "note": "Design parameter, no source: the most people who can newly start medication in a year, as a share of the 2.353 million who received it in 2022. Stands for workforce, clinic and prescriber limits, which this paper has no data to measure."
+  },
+  "tail_hazard_per_day_after_180_days": {
+   "values": [
+    0.0046,
+    0.002
+   ],
+   "note": "Daily chance of leaving treatment after 180 days. 0.0046 continues the observed 90 to 180 day rate (ln(0.275/0.415)/90); 0.0020 is a labelled assumption that long-stay patients leave more slowly. Neither is observed beyond 180 days in the source opened."
+  },
+  "cost_multiplier": {
+   "values": [
+    1.8,
+    2.0,
+    3.0
+   ],
+   "note": "1.8 is the price-level change alone (CPI medical care services 2006 to 2025); 2 and 3 add allowance for counselling, outreach and start-up, as in the main grid."
+  },
+  "causal_share": {
+   "values": [
+    0.25,
+    0.5,
+    1.0
+   ],
+   "note": "Share of the in-treatment versus out-of-treatment mortality gap that is caused by treatment, not by who enters or stays in it."
+  }
+ },
+ "phased_results_by_scenario": {
+  "25% methadone": {
+   "central": {
+    "funded_person_years_per_year_if_unconstrained": 1373292,
+    "enrolments_per_year_cap": 588250,
+    "person_years_in_year_1": 125464,
+    "person_years_in_year_5": 232810,
+    "person_years_in_year_10": 232939,
+    "people_enrolled_over_10_years": 5882500,
+    "deaths_averted_year_1": 634,
+    "deaths_averted_year_5": 1176,
+    "deaths_averted_year_10": 1176,
+    "deaths_averted_10_years_total": 11097,
+    "share_of_funded_person_years_reached_in_year_10": 0.17,
+    "spent_year_10_busd": 0.82
+   },
+   "low_end_of_grid": {
+    "funded_person_years_per_year_if_unconstrained": 915528,
+    "enrolments_per_year_cap": 235300,
+    "person_years_in_year_1": 50186,
+    "person_years_in_year_5": 93124,
+    "person_years_in_year_10": 93176,
+    "people_enrolled_over_10_years": 2353000,
+    "deaths_averted_year_1": 127,
+    "deaths_averted_year_5": 235,
+    "deaths_averted_year_10": 235,
+    "deaths_averted_10_years_total": 2219,
+    "share_of_funded_person_years_reached_in_year_10": 0.06,
+    "spent_year_10_busd": 0.3
+   },
+   "high_end_of_grid": {
+    "funded_person_years_per_year_if_unconstrained": 1525880,
+    "enrolments_per_year_cap": 1176500,
+    "person_years_in_year_1": 255898,
+    "person_years_in_year_5": 692068,
+    "person_years_in_year_10": 715752,
+    "people_enrolled_over_10_years": 11765000,
+    "deaths_averted_year_1": 2585,
+    "deaths_averted_year_5": 6990,
+    "deaths_averted_year_10": 7229,
+    "deaths_averted_10_years_total": 63474,
+    "share_of_funded_person_years_reached_in_year_10": 0.78,
+    "spent_year_10_busd": 3.79
+   }
+  },
+  "25% buprenorphine": {
+   "central": {
+    "funded_person_years_per_year_if_unconstrained": 600815,
+    "enrolments_per_year_cap": 588250,
+    "person_years_in_year_1": 125464,
+    "person_years_in_year_5": 232810,
+    "person_years_in_year_10": 232939,
+    "people_enrolled_over_10_years": 5882500,
+    "deaths_averted_year_1": 201,
+    "deaths_averted_year_5": 372,
+    "deaths_averted_year_10": 373,
+    "deaths_averted_10_years_total": 3516,
+    "share_of_funded_person_years_reached_in_year_10": 0.39,
+    "spent_year_10_busd": 1.88
+   },
+   "low_end_of_grid": {
+    "funded_person_years_per_year_if_unconstrained": 400544,
+    "enrolments_per_year_cap": 235300,
+    "person_years_in_year_1": 50186,
+    "person_years_in_year_5": 93124,
+    "person_years_in_year_10": 93176,
+    "people_enrolled_over_10_years": 2353000,
+    "deaths_averted_year_1": 40,
+    "deaths_averted_year_5": 74,
+    "deaths_averted_year_10": 75,
+    "deaths_averted_10_years_total": 703,
+    "share_of_funded_person_years_reached_in_year_10": 0.14,
+    "spent_year_10_busd": 0.68
+   },
+   "high_end_of_grid": {
+    "funded_person_years_per_year_if_unconstrained": 667573,
+    "enrolments_per_year_cap": 1176500,
+    "person_years_in_year_1": 255898,
+    "person_years_in_year_5": 667573,
+    "person_years_in_year_10": 667573,
+    "people_enrolled_over_10_years": 11765000,
+    "deaths_averted_year_1": 819,
+    "deaths_averted_year_5": 2136,
+    "deaths_averted_year_10": 2136,
+    "deaths_averted_10_years_total": 19322,
+    "share_of_funded_person_years_reached_in_year_10": 1.0,
+    "spent_year_10_busd": 4.84
+   }
+  },
+  "50% methadone": {
+   "central": {
+    "funded_person_years_per_year_if_unconstrained": 2746584,
+    "enrolments_per_year_cap": 588250,
+    "person_years_in_year_1": 125464,
+    "person_years_in_year_5": 232810,
+    "person_years_in_year_10": 232939,
+    "people_enrolled_over_10_years": 5882500,
+    "deaths_averted_year_1": 634,
+    "deaths_averted_year_5": 1176,
+    "deaths_averted_year_10": 1176,
+    "deaths_averted_10_years_total": 11097,
+    "share_of_funded_person_years_reached_in_year_10": 0.08,
+    "spent_year_10_busd": 0.82
+   },
+   "low_end_of_grid": {
+    "funded_person_years_per_year_if_unconstrained": 1831056,
+    "enrolments_per_year_cap": 235300,
+    "person_years_in_year_1": 50186,
+    "person_years_in_year_5": 93124,
+    "person_years_in_year_10": 93176,
+    "people_enrolled_over_10_years": 2353000,
+    "deaths_averted_year_1": 127,
+    "deaths_averted_year_5": 235,
+    "deaths_averted_year_10": 235,
+    "deaths_averted_10_years_total": 2219,
+    "share_of_funded_person_years_reached_in_year_10": 0.03,
+    "spent_year_10_busd": 0.3
+   },
+   "high_end_of_grid": {
+    "funded_person_years_per_year_if_unconstrained": 3051761,
+    "enrolments_per_year_cap": 1176500,
+    "person_years_in_year_1": 255898,
+    "person_years_in_year_5": 692068,
+    "person_years_in_year_10": 715752,
+    "people_enrolled_over_10_years": 11765000,
+    "deaths_averted_year_1": 2585,
+    "deaths_averted_year_5": 6990,
+    "deaths_averted_year_10": 7229,
+    "deaths_averted_10_years_total": 63474,
+    "share_of_funded_person_years_reached_in_year_10": 0.39,
+    "spent_year_10_busd": 3.79
+   }
+  },
+  "50% buprenorphine": {
+   "central": {
+    "funded_person_years_per_year_if_unconstrained": 1201631,
+    "enrolments_per_year_cap": 588250,
+    "person_years_in_year_1": 125464,
+    "person_years_in_year_5": 232810,
+    "person_years_in_year_10": 232939,
+    "people_enrolled_over_10_years": 5882500,
+    "deaths_averted_year_1": 201,
+    "deaths_averted_year_5": 372,
+    "deaths_averted_year_10": 373,
+    "deaths_averted_10_years_total": 3516,
+    "share_of_funded_person_years_reached_in_year_10": 0.19,
+    "spent_year_10_busd": 1.88
+   },
+   "low_end_of_grid": {
+    "funded_person_years_per_year_if_unconstrained": 801087,
+    "enrolments_per_year_cap": 235300,
+    "person_years_in_year_1": 50186,
+    "person_years_in_year_5": 93124,
+    "person_years_in_year_10": 93176,
+    "people_enrolled_over_10_years": 2353000,
+    "deaths_averted_year_1": 40,
+    "deaths_averted_year_5": 74,
+    "deaths_averted_year_10": 75,
+    "deaths_averted_10_years_total": 703,
+    "share_of_funded_person_years_reached_in_year_10": 0.07,
+    "spent_year_10_busd": 0.68
+   },
+   "high_end_of_grid": {
+    "funded_person_years_per_year_if_unconstrained": 1335145,
+    "enrolments_per_year_cap": 1176500,
+    "person_years_in_year_1": 255898,
+    "person_years_in_year_5": 692068,
+    "person_years_in_year_10": 715752,
+    "people_enrolled_over_10_years": 11765000,
+    "deaths_averted_year_1": 819,
+    "deaths_averted_year_5": 2215,
+    "deaths_averted_year_10": 2290,
+    "deaths_averted_10_years_total": 20111,
+    "share_of_funded_person_years_reached_in_year_10": 0.89,
+    "spent_year_10_busd": 8.66
+   }
+  }
+ },
+ "mean_person_years_per_enrolment_over_30_years_by_tail_hazard": {
+  "0.0046": 0.4,
+  "0.002": 0.61
+ },
+ "plausibility_check_existing_treatment": {
+  "methadone": {
+   "deaths_averted_per_year_at_causal_share_0.25_to_1": [
+    5941,
+    23765
+   ]
+  },
+  "buprenorphine": {
+   "deaths_averted_per_year_at_causal_share_0.25_to_1": [
+    1882,
+    7530
+   ]
+  },
+  "note": "If all 2.353 million people who received medication in 2022 had the mortality gap of one drug, the model would say existing treatment averts this many overdose deaths a year; compare 81,806 opioid-involved overdose deaths in 2022. The true mix of drugs is not in the sources opened. A scale check only, not a validation."
  }
 }
