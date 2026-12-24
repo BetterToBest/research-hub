@@ -5,7 +5,7 @@
 
 Writes what is inside each <!-- EMS:name -->...<!-- /EMS --> block. The numbers come from data/studies/r2-effects.json,
 r2-backing.json, r2-financed.json, r2-work.json, r2-distribution.json, r2-curves.json (release v5.9.23, engine 50bc51d) and
-cp-means.json, cp-cost.json, cp-parts.json, cp-children.json (the equal-cost and five-parts study, same engine). The pilot
+cp-means.json, cp-cost.json, cp-parts.json, cp-children.json (the equal-cost and five-parts study, same engine; cash below full backing from the corrected rerun). The pilot
 sample sizes are computed here from the stated assumptions. Nothing in a block is typed by hand.
 """
 import json, math, os, re, sys
@@ -101,7 +101,7 @@ def _tables(title):
     """a table of the study's own published tables file (cells already carry the verdicts)"""
     s = open(os.path.join(os.path.dirname(os.path.dirname(SIM)), 'dev', 'reports', 'equal-cost-and-parts-tables.md'), encoding='utf-8').read()
     part = s.split('## ' + title + '\n')[1].split('\n## ')[0]
-    return [[c.strip() for c in l.strip().strip('|').split('|')] for l in part.splitlines() if l.startswith('|') and not l.startswith('|---')]
+    return [[c.strip() for c in l.strip()[1:-1].split('|')] for l in part.splitlines() if l.startswith('|') and not l.startswith('|---')]
 
 
 def cost(pay):
@@ -119,14 +119,32 @@ def cost(pay):
 
 def verdicts():
     out = []
-    # rows below full backing are held: the price rule leaves cash payments out of cash income (check of Dec 24, 2026)
-    want = [('new money, fully backed', 'New money, fully backed'), ('a contribution', 'A contribution')]
+    want = [('new money, fully backed', 'New money, fully backed'), ('new money, half backed', 'New money, half backed'), ('new money, not backed', 'New money, not backed'), ('a contribution', 'A contribution')]
     for n, dn in (('full-coverage design', 'Full coverage'), ('opt-in design', 'Opt-in')):
         rows = _tables(f'Against cash, all six cells: {n}')
         for k, label in want:
             for r in rows[1:]:
                 if r[0] == k: out.append([dn, label, r[1]] + [x.replace('no material difference', 'level') for x in r[2:]])
     return table(['Design', 'Both paid for by', 'Compared with', 'Below 30 days of basic living', 'Below the cost of living', 'Too little wealth', 'Median real wealth', 'Inflation'], out)
+
+
+def unequal():
+    out = []
+    for n, dn in (('full-coverage design', 'Full coverage'), ('opt-in design', 'Opt-in')):
+        for r in _tables(f'Fully backed design against cash with less backing: {n}')[1:]:
+            out.append([dn, r[0].replace('new money, ', '').capitalize(), r[1]] + [x.replace('no material difference', 'level') for x in r[2:]])
+    return table(['Fully backed design', 'Cash is', 'Compared with', 'Below 30 days of basic living', 'Below the cost of living', 'Too little wealth', 'Median real wealth', 'Inflation'], out)
+
+
+def partial():
+    """cash below full backing, corrected rows; the superseded first figures in the source table are left out"""
+    rows = _tables('Half backed and not backed, corrected: Reference, 20 years')
+    want = ['', 'Backing', 'below the cost of living (points)', 'too little wealth (points)', 'Median real wealth, corrected', 'Inflation, corrected']
+    at, out = [rows[0].index(w) for w in want], []
+    for r in rows[1:]:
+        c = [r[i] for i in at]
+        out.append([f'<strong>{x}</strong>' for x in c] if c[0].endswith('design') else c)
+    return table(['Reference, 20 years', 'Backing', 'Below the cost of living, %', 'Too little wealth, %', 'Median real wealth', 'Inflation, points a year'], out)
 
 
 def parts():
@@ -160,7 +178,7 @@ def pilot():
 
 
 BLOCKS = {'main': main_effects, 'backing': backing, 'financed': financed, 'work': work, 'readings': readings, 'cost-money': lambda: cost('paid for by new money, fully backed'),
-          'cost-contribution': lambda: cost('paid for by a contribution'), 'verdicts': verdicts, 'parts': parts, 'children': children, 'pilot': pilot}
+          'cost-contribution': lambda: cost('paid for by a contribution'), 'verdicts': verdicts, 'partial': partial, 'unequal': unequal, 'parts': parts, 'children': children, 'pilot': pilot}
 
 if __name__ == '__main__':
     s = open(PAGE, encoding='utf-8').read()

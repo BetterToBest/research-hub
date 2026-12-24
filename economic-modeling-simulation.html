@@ -208,7 +208,7 @@
 <h2>Abstract</h2>
 <p>Creative Currency Octaves (CCO) is a proposed second currency for essentials. Everyone who takes part receives a monthly allowance of Basic Units that buys only essentials and expires. Expired units become ordinary dollars at rates earned through project work. This paper reports what an open simulation finds when CCO runs together with four partner institutions: Public Trust Foundations, Public Trust Housing, Social Zone Harmonization and the Citizens Internet Portal. The model follows 500 simulated US adults and their children for 20 or 40 years, 500 times, with and without the program on the same random draws.</p>
 <p>If every dollar the program pays is matched by new output, which is an assumption and not a finding, the full-coverage design cuts the share of adults below the cost of living from 36.4% to 3.5% over 20 years. The opt-in design cuts it to 16.0%. Both raise median real wealth. If the payout is not matched, prices rise by tens of percent a year. If it is paid for by a contribution instead, the full-coverage design's gains are much smaller, and the opt-in design leaves more people below the cost of living than no program does in several settings.</p>
-<p>Against cash of the same total cost, neither design is better overall. The full-coverage design leaves higher median wealth, while a basic income or a negative income tax leaves fewer people below the cost of living. Against cash that costs only what the Basic Units cost, the full-coverage design does better, but that comparison leaves out the cost of conversion. When both sides are fully backed, or both are paid for by a contribution, both designs keep more children above 30 days of basic living than every cash design tested. Almost all of the effect on poverty and wealth comes from CCO itself. We set out which questions the model cannot answer, and a pilot that could answer some of them.</p>
+<p>Against cash of the same total cost, neither design is better overall. The full-coverage design leaves higher median wealth, while a basic income or a negative income tax leaves fewer people below the cost of living. Against cash that costs only what the Basic Units cost, the full-coverage design does better, but that comparison leaves out the cost of conversion. If the payout is less than fully matched, the full-coverage design raises prices less than cash of the same total cost, and the opt-in design does not. Both designs keep more children above 30 days of basic living than every cash design tested. Almost all of the effect on poverty and wealth comes from CCO itself. We set out which questions the model cannot answer, and a pilot that could answer some of them.</p>
 <p><strong>Keywords:</strong> agent-based modeling, dynamic microsimulation, complementary currency, basic income, negative income tax, poverty, Creative Currency Octaves, Public Trust Foundations</p>
 <p><strong>JEL Classification:</strong> C63, C15, E61, H53, I32, D85</p>
 </section>
@@ -277,7 +277,7 @@
 <h3>3.5 Money, backing and prices</h3>
 <p>In the main runs a public Source issues the Basic Units and pays the conversions. Let N be a year's payout and a the share of it matched by new output, which we call <em>backing</em>. The rest is new money with nothing new to buy, and it raises the general price level:</p>
 <p>P<sub>t+1</sub> = P<sub>t</sub> × [1 + λ(1 − a)N<sub>t</sub>/Y<sub>t</sub>], with λ = 1</p>
-<p>where Y is the year's cash income from wages, conversion and Social Security. Setting λ = 1 means that every unmatched dollar reaches prices. That is a cautious placeholder and not an estimate. Housing and medical prices also rise when demand for them passes capacity.</p>
+<p>where Y is the year's cash income from wages, conversion and Social Security. For the cash designs below full backing it also includes the cash payment (Section 6.2). Setting λ = 1 means that every unmatched dollar reaches prices. That is a cautious placeholder and not an estimate. Housing and medical prices also rise when demand for them passes capacity.</p>
 <p>Two points follow. First, <strong>full backing (a = 1) is what the design states, and the model takes it as given</strong>. The model does not show that project work, safeguards or community participation would produce that output. When it is asked how much output its own mechanisms produce, the answer is far below full backing (Section 5.2). Second, wages follow prices in full in the main runs, which softens the harm that inflation does to workers. Section 5.4 relaxes that.</p>
 
 <h3>3.6 What is measured</h3>
@@ -479,11 +479,43 @@
 </table>
 <!-- /EMS -->
 <p>When a contribution pays, the order turns for the full-coverage design. It does better than a basic income of the same total cost on the cost of living and median wealth in five of six settings and on too little wealth in all six. It does worse on basic living in all six. At this size a contribution takes back much of what a basic income pays out.</p>
-<p><strong>Below full backing: under review.</strong> The study also compared the program with cash when only half or none of the payout is backed. A check on December 24, 2026 found that the model's price rule divides new money by an income total that leaves out the cash payment itself. That overstates inflation for cash that is not fully backed. All comparisons with such cash, on prices, wealth, poverty and children, are therefore held back here until a full rerun is finished. The fully backed rows, the program's own figures in Table 2 and the contribution rows are not affected. Appendix C gives the verdicts for every environment and length.</p>
+<p><strong>Below full backing.</strong> The study was also run with only half or none of the payout backed, on both sides.</p>
+<p class="cap"><strong>Table 8.</strong> Both designs and cash below full backing (Reference, 20 years, new money).</p>
+<!-- EMS:partial -->
+<table>
+<thead><tr><th>Reference, 20 years</th><th>Backing</th><th>Below the cost of living, %</th><th>Too little wealth, %</th><th>Median real wealth</th><th>Inflation, points a year</th></tr></thead>
+<tbody>
+<tr><td><strong>Full-coverage design</strong></td><td><strong>half backed</strong></td><td><strong>4.1</strong></td><td><strong>4.8</strong></td><td><strong>$360,008</strong></td><td><strong>20.0</strong></td></tr>
+<tr><td>Basic income, same total cost</td><td>half backed</td><td>1.4 (cash better)</td><td>3.0 (cash better)</td><td>$329,890 (design better)</td><td>27.2 (design better)</td></tr>
+<tr><td>Negative income tax, same total cost</td><td>half backed</td><td>0.7 (cash better)</td><td>2.0 (cash better)</td><td>$317,993 (design better)</td><td>28.9 (design better)</td></tr>
+<tr><td>Basic income, cost of the Basic Units only</td><td>half backed</td><td>24.5 (design better)</td><td>15.7 (design better)</td><td>$289,494 (design better)</td><td>10.1 (cash better)</td></tr>
+<tr><td>Negative income tax, cost of the Basic Units only</td><td>half backed</td><td>18.1 (design better)</td><td>13.7 (design better)</td><td>$287,534 (design better)</td><td>10.6 (cash better)</td></tr>
+<tr><td><strong>Full-coverage design</strong></td><td><strong>not backed</strong></td><td><strong>4.5</strong></td><td><strong>5.2</strong></td><td><strong>$318,241</strong></td><td><strong>38.8</strong></td></tr>
+<tr><td>Basic income, same total cost</td><td>not backed</td><td>1.8 (cash better)</td><td>4.3</td><td>$296,986 (design better)</td><td>51.0 (design better)</td></tr>
+<tr><td>Negative income tax, same total cost</td><td>not backed</td><td>1.0 (cash better)</td><td>2.7 (cash better)</td><td>$289,457 (design better)</td><td>54.2 (design better)</td></tr>
+<tr><td>Basic income, cost of the Basic Units only</td><td>not backed</td><td>24.8 (design better)</td><td>14.9 (design better)</td><td>$278,497 (design better)</td><td>20.0 (cash better)</td></tr>
+<tr><td>Negative income tax, cost of the Basic Units only</td><td>not backed</td><td>18.7 (design better)</td><td>13.1 (design better)</td><td>$277,667 (design better)</td><td>20.8 (cash better)</td></tr>
+<tr><td><strong>Opt-in design</strong></td><td><strong>half backed</strong></td><td><strong>16.2</strong></td><td><strong>10.8</strong></td><td><strong>$311,757</strong></td><td><strong>19.0</strong></td></tr>
+<tr><td>Basic income, same total cost</td><td>half backed</td><td>10.6 (cash better)</td><td>9.0 (cash better)</td><td>$309,399</td><td>18.1</td></tr>
+<tr><td>Negative income tax, same total cost</td><td>half backed</td><td>3.5 (cash better)</td><td>6.5 (cash better)</td><td>$301,071</td><td>19.2</td></tr>
+<tr><td>Basic income, cost of the Basic Units only</td><td>half backed</td><td>27.6 (design better)</td><td>17.6 (design better)</td><td>$281,091 (design better)</td><td>7.8 (cash better)</td></tr>
+<tr><td>Negative income tax, cost of the Basic Units only</td><td>half backed</td><td>25.5 (design better)</td><td>16.5 (design better)</td><td>$280,639 (design better)</td><td>8.1 (cash better)</td></tr>
+<tr><td><strong>Opt-in design</strong></td><td><strong>not backed</strong></td><td><strong>16.6</strong></td><td><strong>10.7</strong></td><td><strong>$286,459</strong></td><td><strong>36.5</strong></td></tr>
+<tr><td>Basic income, same total cost</td><td>not backed</td><td>11.9 (cash better)</td><td>9.6 (cash better)</td><td>$285,822</td><td>34.3 (cash better)</td></tr>
+<tr><td>Negative income tax, same total cost</td><td>not backed</td><td>3.8 (cash better)</td><td>7.5 (cash better)</td><td>$280,519</td><td>36.3</td></tr>
+<tr><td>Basic income, cost of the Basic Units only</td><td>not backed</td><td>27.7 (design better)</td><td>16.6 (design better)</td><td>$276,631</td><td>15.5 (cash better)</td></tr>
+<tr><td>Negative income tax, cost of the Basic Units only</td><td>not backed</td><td>25.8 (design better)</td><td>15.5 (design better)</td><td>$276,420</td><td>16.0 (cash better)</td></tr>
+</tbody>
+</table>
+<!-- /EMS -->
+<p>At the same total cost, prices rise fast for everyone. The full-coverage design raises them less than cash does, in all six settings. It leaves higher median wealth in all six at half backing and in three of six with no backing. Cash still leaves fewer people below the cost of living, and it is level or better on too little wealth. The opt-in design has no inflation advantage: it is level with cash or worse in every setting. It has no general advantage in median wealth either. Against cash that costs only what the Basic Units cost, both designs raise prices more, because they create more money, and both leave fewer people below the cost of living.</p>
+<p>Two features of the model shape these rows. Project work and reinvestment count as new output in the designs even when the payout is called "not backed", and cash has no such term. That favors the designs. Against them, the Basic Units people spend count as new money but not as income.</p>
+<p><strong>If the program is fully backed and cash is not.</strong> This is closest to the framework's own claim. Both designs then win clearly on inflation, and the full-coverage design also on median wealth. The full-coverage design is still level with or worse than cash of the same total cost on the cost of living, and the opt-in design is worse. So the poverty result does not rest on the equal-backing assumption, and the inflation result does. Appendix C gives the verdicts for every environment and length.</p>
+<p><strong>A corrected rerun.</strong> The first runs overstated inflation for cash below full backing, because the price rule left the cash payment out of the year's cash income. On December 24, 2026 all 96 affected comparisons were run again, 500 runs each, with the payment counted. This page uses only the corrected figures. No other row changed.</p>
 <p>At the same total cost, more people stay employed under the full-coverage design: 79.0%, against 72.8% with the basic income and 67.9% with the negative income tax (Reference, 20 years; 82.5% with no program).</p>
 
 <h3>6.3 Children</h3>
-<p class="cap"><strong>Table 8.</strong> Children under each design.</p>
+<p class="cap"><strong>Table 9.</strong> Children under each design.</p>
 <!-- EMS:children -->
 <table>
 <thead><tr><th>Reference, 20 years, new money, fully backed</th><th>Below the family's cost of living, %</th><th>Below 30 days of basic living, %</th><th>Family has too little wealth, last year, %</th></tr></thead>
@@ -502,13 +534,13 @@
 </tbody>
 </table>
 <!-- /EMS -->
-<p>Both designs keep more children above 30 days of basic living than every cash design tested when both are fully backed or both are paid for by a contribution. That holds at both sizes, in every environment and at both lengths. On the family's cost of living, a negative income tax of the same total cost does better in the Reference environment. When a contribution pays, the full-coverage design still helps children on all three measures. The opt-in design then leaves more children below the cost of living than no program does in three of the six settings.</p>
+<p>Both designs keep more children above 30 days of basic living than every cash design tested, at both sizes, in every environment, at both lengths and for every way of paying. On the family's cost of living, a negative income tax of the same total cost does better in the Reference environment. When a contribution pays, the full-coverage design still helps children on all three measures. The opt-in design then leaves more children below the cost of living than no program does in three of the six settings.</p>
 </section>
 
 <section id="parts">
 <h2>7. What Each Part Adds</h2>
-<p>All 32 on-and-off combinations of the five parts were run, fully backed. Table 9 shows each part's effect when it is the only part, and when it is added last to the other four.</p>
-<p class="cap"><strong>Table 9.</strong> Contribution of each part to the share below the cost of living.</p>
+<p>All 32 on-and-off combinations of the five parts were run, fully backed. Table 10 shows each part's effect when it is the only part, and when it is added last to the other four.</p>
+<p class="cap"><strong>Table 10.</strong> Contribution of each part to the share below the cost of living.</p>
 <!-- EMS:parts -->
 <table>
 <thead><tr><th>Part (change in the share below the cost of living, points; Reference, 20 years)</th><th>Full coverage: alone</th><th>added last</th><th>Opt-in: alone</th><th>added last</th></tr></thead>
@@ -589,8 +621,8 @@
 <li><strong>All at once</strong> (5 years): the fastest and the riskiest, since backing would be unknown when the money goes out.</li>
 </ul>
 <h3>10.3 A pilot that could prove the idea wrong</h3>
-<p>The most useful pilot measures the two things the model assumes: how much new output a dollar of payout produces, and how much reaches prices. We suggest four arms: no program, a basic income at the cost of the Basic Units, CCO alone, and CCO with housing and Foundations. Neighborhoods and not individuals should be assigned at random, because prices and collectives are shared. Table 10 gives the size needed to compare any two arms.</p>
-<p class="cap"><strong>Table 10.</strong> Pilot size per arm (80% power, 5% two-sided test, starting from the model's 36.4% below the cost of living). The last two columns assume 100 adults per neighborhood and that 2% of the variation lies between neighborhoods. Both are planning assumptions.</p>
+<p>The most useful pilot measures the two things the model assumes: how much new output a dollar of payout produces, and how much reaches prices. We suggest four arms: no program, a basic income at the cost of the Basic Units, CCO alone, and CCO with housing and Foundations. Neighborhoods and not individuals should be assigned at random, because prices and collectives are shared. Table 11 gives the size needed to compare any two arms.</p>
+<p class="cap"><strong>Table 11.</strong> Pilot size per arm (80% power, 5% two-sided test, starting from the model's 36.4% below the cost of living). The last two columns assume 100 adults per neighborhood and that 2% of the variation lies between neighborhoods. Both are planning assumptions.</p>
 <!-- EMS:pilot -->
 <table>
 <thead><tr><th>Smallest fall in the share below the cost of living the pilot should detect</th><th>Adults per arm if people are assigned at random</th><th>Adults per arm if neighborhoods are</th><th>Neighborhoods per arm</th></tr></thead>
@@ -627,20 +659,20 @@
 <li>The model's safety net is weaker than the real one.</li>
 <li>With 500 adults, the very rich and people without homes are few.</li>
 <li>The cash designs are simple versions, not any particular proposal.</li>
-<li>Comparisons with cash that is not fully backed are under review because of a fault in the price rule (Section 6.2).</li>
+<li>Below full backing, the price rule treats the designs and cash differently in two ways (Section 6.2). A second reading that counts all support as income on both sides is still being run.</li>
 </ul>
 </section>
 
 <section id="conclusion">
 <h2>12. Conclusion</h2>
-<p>If its payout were fully matched by new output, Creative Currency Octaves with full coverage would, in this model, bring almost everyone above the cost of living and roughly double median real wealth over 20 years. The result keeps its sign under every one of the 62 alternative readings tested at full backing. Set beside cash that is paid for in the same way, the most consistent advantage is for children, in the two ways of paying reported here. More people stay in work than under fully backed cash of the same total cost.</p>
+<p>If its payout were fully matched by new output, Creative Currency Octaves with full coverage would, in this model, bring almost everyone above the cost of living and roughly double median real wealth over 20 years. The result keeps its sign under every one of the 62 alternative readings tested at full backing. The most consistent advantage over cash is for children, and it holds for every way of paying. More people stay in work than under fully backed cash of the same total cost.</p>
 <p>The same model shows where the case is weakest. It does not produce the output it assumes. Without that output, prices rise very fast. With a contribution instead, the gains shrink and the opt-in design can do harm. Cash of the same total cost leaves fewer people below the cost of living. Beyond CCO itself, the other parts add little that this model can see.</p>
 <p>These findings point to a clear next step. The framework's distinctive claim is that support limited to essentials, joined to paid community work, calls forth more output and less inflation than cash does. A pilot that measures output and prices beside a cash arm would test exactly that. The model, its data and every result are open for others to use, check and improve.</p>
 </section>
 
 <section id="availability">
 <h2>Data, Code and Attribution</h2>
-<p>Engine: Compassionism Simulation, release v5.9.23 (engine commit <code>50bc51d</code>), <a href="https://github.com/BetterToBest/compassionism-simulation">github.com/BetterToBest/compassionism-simulation</a>. Tables 1 to 5 use <code>data/studies/r2-*.json</code>. Tables 6 to 9 use <code>data/studies/cp-*.json</code>, made with <code>node runner/jobs/compare-parts.js</code>. This page's tables are written from those files by <code>tools/build_economic_modeling.py</code>. Raw results of the main runs are at <a href="https://doi.org/10.5281/zenodo.24636474">doi.org/10.5281/zenodo.24636474</a>. Raw results of the equal-cost and five-parts study are deposited under DOI 10.5281/zenodo.25592678, which becomes active when the record is published. Reports: <code>dev/reports/equal-cost-and-parts.md</code>, <code>s82-supply-indexing.md</code>, <code>s85-output-per-hour.md</code>, <code>s74-central-bank.md</code>, <code>s5-participation.md</code> and <code>history-and-child-credit.md</code>.</p>
+<p>Engine: Compassionism Simulation, release v5.9.23 (engine commit <code>50bc51d</code>), <a href="https://github.com/BetterToBest/compassionism-simulation">github.com/BetterToBest/compassionism-simulation</a>. Tables 1 to 5 use <code>data/studies/r2-*.json</code>. Tables 6 to 10 use <code>data/studies/cp-*.json</code>, made with <code>node runner/jobs/compare-parts.js</code>. The rows for cash below full backing (Table 8 and Appendix C) come from the corrected rerun of December 24, 2026, made with the same script and the option <code>--yc=cash</code>. This page's tables are written from those files by <code>tools/build_economic_modeling.py</code>. Raw results of the main runs are at <a href="https://doi.org/10.5281/zenodo.24636474">doi.org/10.5281/zenodo.24636474</a>. Raw results of the equal-cost and five-parts study are deposited under DOI 10.5281/zenodo.25592678, which becomes active when the record is published. Reports: <code>dev/reports/equal-cost-and-parts.md</code>, <code>s82-supply-indexing.md</code>, <code>s85-output-per-hour.md</code>, <code>s74-central-bank.md</code>, <code>s5-participation.md</code> and <code>history-and-child-credit.md</code>.</p>
 <p>The math and code of the simulation were engineered by Claude, an AI model made by Anthropic, from the concepts in Duke Johnson's book <em>Better To Best</em> and his related vision for eradicating extreme poverty while enriching cultures and supporting human flourishing. The model has not yet been reviewed by an independent economist. The full code is open for anyone to check, and expert collaborators are welcome.</p>
 </section>
 
@@ -762,7 +794,7 @@
 
 <section id="appendix-c">
 <h2>Appendix C: Every Cash Comparison</h2>
-<p>Each cell counts the six settings (three environments, 20 and 40 years) in which the program is better than, worse than or level with cash by the rule fixed in advance. Rows below full backing are under review (Section 6.2) and are not shown.</p>
+<p>Each cell counts the six settings (three environments, 20 and 40 years) in which the program is better than, worse than or level with cash by the rule fixed in advance. Rows below full backing are the corrected ones (Section 6.2).</p>
 <!-- EMS:verdicts -->
 <table>
 <thead><tr><th>Design</th><th>Both paid for by</th><th>Compared with</th><th>Below 30 days of basic living</th><th>Below the cost of living</th><th>Too little wealth</th><th>Median real wealth</th><th>Inflation</th></tr></thead>
@@ -771,6 +803,14 @@
 <tr><td>Full coverage</td><td>New money, fully backed</td><td>Negative income tax, same total cost</td><td>level (all 6)</td><td>worse (all 6)</td><td>worse (all 6)</td><td>better (all 6)</td><td>level (all 6)</td></tr>
 <tr><td>Full coverage</td><td>New money, fully backed</td><td>Basic income, cost of the Basic Units only</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>level (all 6)</td></tr>
 <tr><td>Full coverage</td><td>New money, fully backed</td><td>Negative income tax, cost of the Basic Units only</td><td>better 3, level 3</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>level (all 6)</td></tr>
+<tr><td>Full coverage</td><td>New money, half backed</td><td>Basic income, same total cost</td><td>level (all 6)</td><td>worse (all 6)</td><td>level 2, worse 4</td><td>better (all 6)</td><td>better (all 6)</td></tr>
+<tr><td>Full coverage</td><td>New money, half backed</td><td>Negative income tax, same total cost</td><td>level (all 6)</td><td>worse (all 6)</td><td>worse (all 6)</td><td>better (all 6)</td><td>better (all 6)</td></tr>
+<tr><td>Full coverage</td><td>New money, half backed</td><td>Basic income, cost of the Basic Units only</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>worse (all 6)</td></tr>
+<tr><td>Full coverage</td><td>New money, half backed</td><td>Negative income tax, cost of the Basic Units only</td><td>better 2, level 4</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>worse (all 6)</td></tr>
+<tr><td>Full coverage</td><td>New money, not backed</td><td>Basic income, same total cost</td><td>level (all 6)</td><td>worse (all 6)</td><td>level (all 6)</td><td>better 3, level 3</td><td>better (all 6)</td></tr>
+<tr><td>Full coverage</td><td>New money, not backed</td><td>Negative income tax, same total cost</td><td>level (all 6)</td><td>worse (all 6)</td><td>worse (all 6)</td><td>better 3, level 3</td><td>better (all 6)</td></tr>
+<tr><td>Full coverage</td><td>New money, not backed</td><td>Basic income, cost of the Basic Units only</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>worse (all 6)</td></tr>
+<tr><td>Full coverage</td><td>New money, not backed</td><td>Negative income tax, cost of the Basic Units only</td><td>better 1, level 5</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>worse (all 6)</td></tr>
 <tr><td>Full coverage</td><td>A contribution</td><td>Basic income, same total cost</td><td>worse (all 6)</td><td>better 5, level 1</td><td>better (all 6)</td><td>better 5, level 1</td><td>level (all 6)</td></tr>
 <tr><td>Full coverage</td><td>A contribution</td><td>Negative income tax, same total cost</td><td>worse (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>level (all 6)</td></tr>
 <tr><td>Full coverage</td><td>A contribution</td><td>Basic income, cost of the Basic Units only</td><td>better (all 6)</td><td>better 5, level 1</td><td>better (all 6)</td><td>better 3, level 3</td><td>level (all 6)</td></tr>
@@ -779,10 +819,42 @@
 <tr><td>Opt-in</td><td>New money, fully backed</td><td>Negative income tax, same total cost</td><td>worse (all 6)</td><td>better 1, level 1, worse 4</td><td>level 2, worse 4</td><td>better 5, level 1</td><td>level (all 6)</td></tr>
 <tr><td>Opt-in</td><td>New money, fully backed</td><td>Basic income, cost of the Basic Units only</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>level (all 6)</td></tr>
 <tr><td>Opt-in</td><td>New money, fully backed</td><td>Negative income tax, cost of the Basic Units only</td><td>better 4, worse 2</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>level (all 6)</td></tr>
+<tr><td>Opt-in</td><td>New money, half backed</td><td>Basic income, same total cost</td><td>level 2, worse 4</td><td>worse (all 6)</td><td>level 2, worse 4</td><td>level (all 6)</td><td>level 4, worse 2</td></tr>
+<tr><td>Opt-in</td><td>New money, half backed</td><td>Negative income tax, same total cost</td><td>worse (all 6)</td><td>level 1, worse 5</td><td>level 2, worse 4</td><td>better 1, level 5</td><td>level 5, worse 1</td></tr>
+<tr><td>Opt-in</td><td>New money, half backed</td><td>Basic income, cost of the Basic Units only</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better 5, level 1</td><td>worse (all 6)</td></tr>
+<tr><td>Opt-in</td><td>New money, half backed</td><td>Negative income tax, cost of the Basic Units only</td><td>better 3, level 1, worse 2</td><td>better (all 6)</td><td>better (all 6)</td><td>better 5, level 1</td><td>worse (all 6)</td></tr>
+<tr><td>Opt-in</td><td>New money, not backed</td><td>Basic income, same total cost</td><td>level 2, worse 4</td><td>worse (all 6)</td><td>level 5, worse 1</td><td>level (all 6)</td><td>level 2, worse 4</td></tr>
+<tr><td>Opt-in</td><td>New money, not backed</td><td>Negative income tax, same total cost</td><td>worse (all 6)</td><td>level 2, worse 4</td><td>level 2, worse 4</td><td>level (all 6)</td><td>level 4, worse 2</td></tr>
+<tr><td>Opt-in</td><td>New money, not backed</td><td>Basic income, cost of the Basic Units only</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better 3, level 3</td><td>worse (all 6)</td></tr>
+<tr><td>Opt-in</td><td>New money, not backed</td><td>Negative income tax, cost of the Basic Units only</td><td>better 3, level 1, worse 2</td><td>better (all 6)</td><td>better (all 6)</td><td>better 3, level 3</td><td>worse (all 6)</td></tr>
 <tr><td>Opt-in</td><td>A contribution</td><td>Basic income, same total cost</td><td>level 2, worse 4</td><td>better 2, level 3, worse 1</td><td>better 1, level 5</td><td>better 3, level 3</td><td>level (all 6)</td></tr>
 <tr><td>Opt-in</td><td>A contribution</td><td>Negative income tax, same total cost</td><td>level 1, worse 5</td><td>better 5, worse 1</td><td>better 1, level 3, worse 2</td><td>better 5, level 1</td><td>level (all 6)</td></tr>
 <tr><td>Opt-in</td><td>A contribution</td><td>Basic income, cost of the Basic Units only</td><td>better 4, level 2</td><td>level 2, worse 4</td><td>level (all 6)</td><td>level 3, worse 3</td><td>level (all 6)</td></tr>
 <tr><td>Opt-in</td><td>A contribution</td><td>Negative income tax, cost of the Basic Units only</td><td>better 2, level 1, worse 3</td><td>level 2, worse 4</td><td>better 2, level 4</td><td>level 5, worse 1</td><td>level (all 6)</td></tr>
+</tbody>
+</table>
+<!-- /EMS -->
+<p>The next table sets the fully backed designs beside cash that is less than fully backed.</p>
+<!-- EMS:unequal -->
+<table>
+<thead><tr><th>Fully backed design</th><th>Cash is</th><th>Compared with</th><th>Below 30 days of basic living</th><th>Below the cost of living</th><th>Too little wealth</th><th>Median real wealth</th><th>Inflation</th></tr></thead>
+<tbody>
+<tr><td>Full coverage</td><td>Half backed</td><td>Basic income, same total cost</td><td>level (all 6)</td><td>level 3, worse 3</td><td>level 2, worse 4</td><td>better (all 6)</td><td>better (all 6)</td></tr>
+<tr><td>Full coverage</td><td>Half backed</td><td>Negative income tax, same total cost</td><td>level (all 6)</td><td>worse (all 6)</td><td>worse (all 6)</td><td>better (all 6)</td><td>better (all 6)</td></tr>
+<tr><td>Full coverage</td><td>Half backed</td><td>Basic income, cost of the Basic Units only</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td></tr>
+<tr><td>Full coverage</td><td>Half backed</td><td>Negative income tax, cost of the Basic Units only</td><td>better 2, level 4</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td></tr>
+<tr><td>Full coverage</td><td>Not backed</td><td>Basic income, same total cost</td><td>level (all 6)</td><td>level 3, worse 3</td><td>better 2, level 3, worse 1</td><td>better (all 6)</td><td>better (all 6)</td></tr>
+<tr><td>Full coverage</td><td>Not backed</td><td>Negative income tax, same total cost</td><td>level (all 6)</td><td>level 2, worse 4</td><td>better 1, level 1, worse 4</td><td>better (all 6)</td><td>better (all 6)</td></tr>
+<tr><td>Full coverage</td><td>Not backed</td><td>Basic income, cost of the Basic Units only</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td></tr>
+<tr><td>Full coverage</td><td>Not backed</td><td>Negative income tax, cost of the Basic Units only</td><td>better 1, level 5</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td><td>better (all 6)</td></tr>
+<tr><td>Opt-in</td><td>Half backed</td><td>Basic income, same total cost</td><td>worse (all 6)</td><td>worse (all 6)</td><td>worse (all 6)</td><td>better 3, level 2, worse 1</td><td>better (all 6)</td></tr>
+<tr><td>Opt-in</td><td>Half backed</td><td>Negative income tax, same total cost</td><td>worse (all 6)</td><td>worse (all 6)</td><td>worse (all 6)</td><td>better 3, level 2, worse 1</td><td>better (all 6)</td></tr>
+<tr><td>Opt-in</td><td>Half backed</td><td>Basic income, cost of the Basic Units only</td><td>better 4, level 2</td><td>better (all 6)</td><td>better 4, level 2</td><td>better 5, level 1</td><td>better (all 6)</td></tr>
+<tr><td>Opt-in</td><td>Half backed</td><td>Negative income tax, cost of the Basic Units only</td><td>better 1, level 1, worse 4</td><td>better (all 6)</td><td>better 5, level 1</td><td>better 5, level 1</td><td>better (all 6)</td></tr>
+<tr><td>Opt-in</td><td>Not backed</td><td>Basic income, same total cost</td><td>worse (all 6)</td><td>worse (all 6)</td><td>worse (all 6)</td><td>better 5, worse 1</td><td>better (all 6)</td></tr>
+<tr><td>Opt-in</td><td>Not backed</td><td>Negative income tax, same total cost</td><td>worse (all 6)</td><td>worse (all 6)</td><td>worse (all 6)</td><td>better 5, worse 1</td><td>better (all 6)</td></tr>
+<tr><td>Opt-in</td><td>Not backed</td><td>Basic income, cost of the Basic Units only</td><td>better 4, level 2</td><td>better (all 6)</td><td>better 4, level 2</td><td>better 5, level 1</td><td>better (all 6)</td></tr>
+<tr><td>Opt-in</td><td>Not backed</td><td>Negative income tax, cost of the Basic Units only</td><td>level 2, worse 4</td><td>better (all 6)</td><td>better 5, level 1</td><td>better 5, level 1</td><td>better (all 6)</td></tr>
 </tbody>
 </table>
 <!-- /EMS -->
