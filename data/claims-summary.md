@@ -11,40 +11,40 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 25563 of 25563; keyword fallbacks: 0.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 25583 of 25583; keyword fallbacks: 0.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **25563** on 76 pages and PDFs. 942 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **25583** on 76 pages and PDFs. 942 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
-| simulation | 10052 | 10052 | 0 | 0 | 0 |
+| simulation | 10054 | 10054 | 0 | 0 | 0 |
 | derived | 1381 | 1189 | 138 | 54 | 0 |
-| external source | 6681 | 6593 | 88 | 0 | 0 |
-| design parameter | 1755 | 1636 | 71 | 48 | 0 |
-| illustrative projection | 517 | 441 | 21 | 55 | 0 |
-| corpus metadata | 2556 | 2539 | 2 | 0 | 15 |
-| no basis found | 2621 | 0 | 434 | 485 | 1702 |
-| **all** | 25563 | 22450 | 754 | 642 | 1717 |
+| external source | 6679 | 6591 | 88 | 0 | 0 |
+| design parameter | 1756 | 1638 | 71 | 47 | 0 |
+| illustrative projection | 518 | 443 | 20 | 55 | 0 |
+| corpus metadata | 2575 | 2559 | 1 | 0 | 15 |
+| no basis found | 2620 | 0 | 433 | 485 | 1702 |
+| **all** | 25583 | 22474 | 751 | 641 | 1717 |
 
-On the front page, research summary, paper index, wiki and parameters file (17817 figures): simulation 9864, derived 225, external source 6075, design parameter 296, illustrative projection 61, corpus metadata 1249, no basis found 47.
+On the front page, research summary, paper index, wiki and parameters file (17822 figures): simulation 9866, derived 225, external source 6073, design parameter 297, illustrative projection 62, corpus metadata 1253, no basis found 46.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 25563. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 25583. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
 - the policy eras (`us-policy-eras.html`, `data/s75-us-eras.json`): 1923 figures: the model's results are simulation results, the historical series external sources;
-- the corrections log (`corrections.html`): 409 figures, classed corpus metadata because the log quotes the earlier and the current wording of each entry; each figure is traced on the page it concerns;
+- the corrections log (`corrections.html`): 424 figures, classed corpus metadata because the log quotes the earlier and the current wording of each entry; each figure is traced on the page it concerns;
 - dated notes added to the papers since October (withdrawn figures, the WIR Bank note, the Pencavel note, the programme-inflation figures): reviewed one by one in `tools/claims_review.py` (rules marked S102).
 
 Some figures from papers whose PDF has not been rebuilt since the page was edited carry new ids (the ids change with the surrounding text) and keep the class they had; the PDFs are rebuilt when their pages change. The WIR Bank sentence (first paragraph of the literature section of the integrated framework paper) is marked relabel and carries a dated note in the paper (Nov 28, 2026).
 
 Simulation: the Hub's simulation figures are generated blocks from release v5.9.23 (`tools/build_figures.py`, `data/releases/`); the BLEI paper still cites v4.4 (Full Integration, N = 5,000) with no command, seeds or results file, so those rows are marked to be rerun on a release with a recorded command.
 
-External sources: opened 6376, cited, not opened 172, named in the text, not opened 123, a standard fact or definition, not cited 10. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
+External sources: opened 6376, cited, not opened 170, named in the text, not opened 123, a standard fact or definition, not cited 10. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
 
 - Pencavel (2015), The Economic Journal, opened for the Nov 20, 2026 note: opened
 - Thaden (2010, 2011), Lincoln Institute working papers, opened by the provenance thread: opened (other thread)
@@ -69,7 +69,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | comedy.md | 0 | 0 | 0 | 0 | 0 | 34 | 0 |
 | community-monetary-development.html | 0 | 38 | 2 | 6 | 19 | 24 | 17 |
 | corporate-transformation.html | 0 | 15 | 15 | 19 | 10 | 17 | 42 |
-| corrections.html | 0 | 14 | 0 | 10 | 0 | 374 | 11 |
+| corrections.html | 0 | 14 | 0 | 10 | 0 | 389 | 11 |
 | cultural-value-integration.html | 0 | 0 | 5 | 9 | 16 | 9 | 5 |
 | data/cannabis-evidence/protocol.md | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
 | data/cannabis-evidence/search-results-amendment2.json | 0 | 0 | 0 | 0 | 0 | 235 | 0 |
@@ -93,14 +93,14 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | drug-policy-reform.html | 0 | 0 | 47 | 9 | 0 | 79 | 540 |
 | dual-currency-inflation.html | 5 | 9 | 5 | 23 | 0 | 43 | 6 |
 | economic-modeling-simulation.html | 5 | 8 | 16 | 48 | 4 | 41 | 276 |
-| index.html | 0 | 35 | 7 | 60 | 16 | 15 | 3 |
+| index.html | 0 | 35 | 6 | 59 | 16 | 17 | 3 |
 | integrated-digital-governance.html | 0 | 0 | 1 | 20 | 0 | 28 | 42 |
 | integrated-implementation-roadmap.html | 0 | 0 | 0 | 100 | 1 | 4 | 34 |
 | new-frame-and-lens.html | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | new-frame-and-lens.md | 0 | 0 | 0 | 0 | 0 | 5 | 0 |
 | optimal-transfer-design.html | 15 | 0 | 4 | 28 | 0 | 32 | 0 |
 | papers/corporate-transformation.html | 0 | 0 | 4 | 0 | 0 | 14 | 16 |
-| papers/index.html | 0 | 4 | 0 | 13 | 3 | 4 | 5 |
+| papers/index.html | 0 | 4 | 0 | 16 | 2 | 4 | 4 |
 | papers/pdfs/basic-living-economic-index.pdf | 0 | 295 | 22 | 127 | 42 | 30 | 55 |
 | papers/pdfs/cco-ptf-integrated-framework.pdf | 5 | 0 | 16 | 21 | 7 | 14 | 52 |
 | papers/pdfs/citizens-internet-portal.pdf | 0 | 10 | 6 | 35 | 0 | 18 | 28 |
@@ -124,14 +124,14 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | public-trust-financial.html | 0 | 8 | 0 | 47 | 14 | 4 | 54 |
 | publications.html | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | referendum.html | 0 | 0 | 0 | 21 | 0 | 6 | 1 |
-| research-summary.html | 0 | 38 | 8 | 62 | 26 | 17 | 10 |
+| research-summary.html | 0 | 38 | 7 | 61 | 28 | 19 | 10 |
 | research-summary.md | 0 | 0 | 0 | 1 | 0 | 4 | 0 |
 | risk-mitigation-framework.html | 0 | 0 | 0 | 30 | 0 | 19 | 0 |
 | universal-implementation-framework.html | 0 | 0 | 0 | 48 | 1 | 6 | 17 |
 | us-money-history.html | 0 | 0 | 207 | 0 | 0 | 2 | 0 |
 | us-policy-eras.html | 128 | 0 | 92 | 0 | 0 | 2 | 0 |
 | us-real-estate-transformation.html | 0 | 5 | 0 | 26 | 4 | 6 | 44 |
-| wiki/faq.html | 0 | 0 | 2 | 27 | 1 | 9 | 1 |
+| wiki/faq.html | 2 | 0 | 2 | 27 | 1 | 9 | 1 |
 | wiki/glossary.html | 0 | 0 | 2 | 23 | 15 | 6 | 1 |
 | wiki/implementation-roadmap.html | 0 | 0 | 0 | 42 | 0 | 3 | 7 |
 | wiki/index.html | 0 | 0 | 0 | 5 | 0 | 16 | 0 |
@@ -1373,13 +1373,12 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 - `a5478ad563` **75**: finding, relabel. …/ Product Development / 50 / 75 / +50%…
 - `69735f6a1c` **+50%**: finding, relabel. …/ Product Development / 50 / 75 / +50%…
 
-### papers/index.html (5)
+### papers/index.html (4)
 
-- `6c2739b0c6` **15-20%**: simulation result, correct. …Models show PTH achieving 15-20% market penetration within a decade with $70,000 average wealth accumu…
+- `79f8f2549d` **$70,000**: projection, relabel. …ipating households by years 8–12, and projects average Acre Equity of $70,000 per household over 20 years (the paper's projection; no model is publ…
+- `f4825e871a` **20**: projection, relabel. …Sets out a phased rollout reaching 200,000–400,000 participating households by years 8–12, and projects ave…
 - `7e9bec87b3` **50%**: simulation result, relabel. …Financial architecture demonstrating 50% market penetration achievable within 5-19 years.…
 - `84adb78bf6` **5-19**: simulation result, relabel. …l architecture demonstrating 50% market penetration achievable within 5-19 years.…
-- `d4f72a6d82` **25**: finding, relabel. …Key findings: 25-hour workweeks with CCO supplementation maintain productivity while r…
-- `0287877f12` **35-50%**: finding, relabel. …ith CCO supplementation maintain productivity while reducing overhead 35-50%.…
 
 ### papers/pdfs/basic-living-economic-index.pdf (55)
 
@@ -2794,9 +2793,9 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 
 - `7b5616d648` **730**: calculation, correct. …lity score / days / 18.3 days (baseline) → 70.7 days at entry → about 730 days by month 33 if the household also saves about 10% of its financi…
 - `4982b1bd58` **33**: calculation, correct. …/ 18.3 days (baseline) → 70.7 days at entry → about 730 days by month 33 if the household also saves about 10% of its financial bandwidth (Flo…
-- `31a8e4062b` **33**: calculation, correct. …, near-poverty participants reach this threshold within approximately 33 months through compounding Acre Equity accumulation; under the baseli…
-- `f70f0a80ec` **730+**: calculation, correct. …Near-poverty participants reach the Flourishing tier (730+ days) within ~33 months.…
-- `94e313682f` **~33**: calculation, correct. …ar-poverty participants reach the Flourishing tier (730+ days) within ~33 months.…
+- `a3878b7986` **33**: calculation, correct. …ear-poverty participant under CCO-PTF reaches this threshold in about 33 months if the household also saves about 10% of its financial bandwid…
+- `5c9f3a7f84` **730+**: calculation, correct. …ustrative case, near-poverty participants reach the Flourishing tier (730+ days) in about 33 months if they also save about 10% of their financi…
+- `b8ecc42d70` **33**: calculation, correct. …-poverty participants reach the Flourishing tier (730+ days) in about 33 months if they also save about 10% of their financial bandwidth.…
 - `fa09c73745` **$70,000**: projection, relabel. …ipating households by years 8–12, and projects average Acre Equity of $70,000 per household over 20 years (the paper's projection; no model is publ…
 - `6fb369f011` **20**: projection, relabel. …Sets out a phased rollout reaching 200,000–400,000 participating households by years 8–12, and projects ave…
 - `b2297583a6` **$22,800–$59,900**: estimate, relabel. …Earlier totals of $22,800–$59,900 added the one-time change to the annual flows.…
