@@ -5,8 +5,8 @@ Usage: python3 tools/extract_claims.py [hub root] [--out figures.csv]   (prints 
 
 Reads every HTML page, every Markdown page, every PDF in papers/pdfs (pdftotext)
 and data/optimal-parameters.json. The frozen /v1/ archive, repository files
-(CLAUDE.md, CONTRIBUTING.md, CITATION.cff), this step's own summary and the search-console
-stub are skipped.
+(CLAUDE.md, CONTRIBUTING.md, CITATION.cff), the two summaries generated from the ledger
+(they would count their own figures) and the search-console stub are skipped.
 
 `context` is the sentence, or for a long sentence (PDF text often runs table
 cells together) a window of 120 characters each side of the figure.
@@ -25,7 +25,7 @@ import csv, hashlib, html, json, pathlib, re, subprocess, sys
 from html.parser import HTMLParser
 
 SKIP_DIRS = {".git", "v1", "tools"}
-SKIP_FILES = {"CLAUDE.md", "CONTRIBUTING.md", "googlea418ef0496eb2fdc.html", "claims-summary.md"}
+SKIP_FILES = {"CLAUDE.md", "CONTRIBUTING.md", "googlea418ef0496eb2fdc.html", "claims-summary.md", "claims-by-page.md"}
 
 NUM = r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?|\.\d+"
 SCALE = r"(?:\s?(?:trillion|billion|million|thousand|bn|[TBMK])\b)"
@@ -100,6 +100,10 @@ def pdf_blocks(path):
             # this, an appendix after the references would be read as part of the reference list
             if len(lines) > 1 and re.fullmatch(r"Appendix [A-Z]\b.{0,60}", lines[0]):
                 sec, lines = lines[0][:90], lines[1:]
+            # likewise a "References" heading run into the first entry: without this, the
+            # reference list is read as part of the section before it
+            elif len(lines) > 1 and lines[0] == "References":
+                sec, lines = lines[0], lines[1:]
             t = re.sub(r"-\n(?=[a-z])", "", "\n".join(lines))
             blocks.append((f"p.{pno} {sec}".strip(), re.sub(r"\s+", " ", t)))
     return blocks
