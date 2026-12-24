@@ -27,6 +27,25 @@ BLEI = "BLEI paper (basic-living-economic-index.html)"
 SUM = r"^(index|research-summary)\.html$|^wiki/"
 
 REVIEW = [
+    # ---- dual-currency-inflation, rewritten in S139 (Dec 24, 2026); HTML and PDF
+    (r"^data/dual-currency-inflation\.json$", r"^sourced", EXT, "fact", "keep", "FRED series named in the key, 2023 values", "read Dec 24, 2026", ""),
+    (r"^data/dual-currency-inflation\.json$", r"^paper", PAR, "paper's input", "keep", "dual-currency-inflation.html, sections 1 and 5.1", "", ""),
+    (r"^data/dual-currency-inflation\.json$", r"^illustration", ILL, "illustrative input", "keep", "tools/build_dual_currency.py", "", ""),
+    (r"^data/dual-currency-inflation\.json$", r"^simulation", SIM, "simulation result", "keep", "compassionism-simulation data/studies/cp-means.json and r2-backing.json (release v5.9.23, seeds 1-500)", "copied from the files Dec 24, 2026", ""),
+    (r"^data/dual-currency-inflation\.json$", r".", DER, "calculation", "keep", "tools/build_dual_currency.py", "recomputed by the script's --check", ""),
+    (r"dual-currency-inflation", r"^[^¦]*¦ *(?:Date: August|Revised December|How to read the figures)", META, "date", "keep", "the page itself", "", ""),
+    (r"dual-currency-inflation", r"raising the allowance a year late", SIM, "simulation result", "keep", "compassionism-simulation dev/reports/s82-supply-indexing.md, section 2 item 3", "read Dec 24, 2026", "no backing, 20 years"),
+    (r"dual-currency-inflation", r"providing \$12,000 annually|15% of adults converting|If every unit issued|average adult already|If every unit became|money stock \(M2\) averaged|basic units for every adult would come|would pay \$3\.72 trillion|A 20% fee|overstated the effect", DER, "calculation", "keep", "tools/build_dual_currency.py, data/dual-currency-inflation.json", "recomputed by the script's --check", ""),
+    (r"dual-currency-inflation", r"sensitivities \(0\.18|Price elasticities|Supply elasticities|Creator Collective participation|Average conversion rate|Basic unit (?:distribution|amount)|Maximum octave|Adult population|Theorem 3|value of 0\.7|A pilot program|Phase \d|Numerical requirements", PAR, "paper's input or proposal", "keep", "the page itself, labelled as an input, assumption or proposal", "", ""),
+    (r"dual-currency-inflation", r"GDP: \$26\.9|Essential sector share|Source check", EXT, "fact", "keep", "Bureau of Economic Analysis; FRED series named in the reference list", "series read Dec 24, 2026", "input left as published, with the source check beside it"),
+    (r"dual-currency-inflation", r"rural Kenya|rural Mexico|Deliveries of food|Recipients raise food|Pandemic support|Over 30 years and 110|110 countries|SNAP|housing vouchers|unsubsidized low-income|randomized trial in France|1% rise in benefits|too small to move prices", EXT, "fact", "keep", "the study cited beside the figure", "see the mark in the reference list", ""),
+    (r"dual-currency-inflation", r"^(?:5\.2|5 |6\.3|6 |9)[^¦]*¦|0\.2 to 19\.5%|75 (?:to|and) 90%|no material difference|\$80,835|\$81,|follows 500 adults|only half of the new money is backed", SIM, "simulation result", "keep", "compassionism-simulation data/studies/cp-means.json, cp-cost.json and r2-backing.json (release v5.9.23, seeds 1-500)", "copied from the files Dec 24, 2026", ""),
+    (r"dual-currency-inflation", r"^(?:4\.1|4\.3|4\.4|3\.4)[^¦]*¦", DER, "calculation", "keep", "tools/build_dual_currency.py, data/dual-currency-inflation.json", "recomputed by the script's --check", "labelled illustration on the page"),
+    (r"dual-currency-inflation", r"^A\.\d", DER, "derivation", "keep", "the paper's appendix proofs", "Propositions 4 and 5 checked numerically by tools/build_dual_currency.py", ""),
+    (r"dual-currency-inflation", r"^(?:References|Appendix A)[^¦]*¦", EXT, "citation", "keep", "the reference itself", "", ""),
+    (r"dual-currency-inflation", r"^(?:1\.|1 |3\.|4\.|7\.|8\.|B\.1)", PAR, "specification", "keep", "the paper's model and proposals", "", ""),
+    (r"^corrections\.html$", r"dual-currency paper rewritten|Kenyan transfers raised prices|Kenyan figure is 0\.1%|the simulation's price rule had left cash", META, "correction note", "keep", "the page itself", "", ""),
+
     # ---- S44 (Dec 24, 2026): pages reworded to match the corrected papers
     (r"^corrections\.html$", r"FAQ, glossary and planning guides|Pages that still repeated figures", META, "correction record", "keep", "the corrections log: quotes the earlier and the current wording of each entry", "", "each figure is traced on the page it concerns"),
     (r"^wiki/faq\.html$", r"participation falls 1 to 5 points", SIM, "simulation result", "keep", "release v5.9.23, 500 paired seeds (compassionism-simulation README and dev/reports/s64-findings-page-text.md; commands in REPRODUCE.md)", "", "adults who leave work for the program", r"1 to 5"),
