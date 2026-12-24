@@ -31,6 +31,7 @@ REVIEW = [
     (r"^data/cannabis-evidence/", ALL, META, "search and source-check record", "keep", "the file itself: the preregistered PubMed search and the record of what each source says", "", "a record of sources, not a claim of the Hub's; each figure used in the paper is classed there"),
     (r"^data/housing-examples\.json$", ALL, DER, "calculation", "keep", "tools/build_housing_examples.py", "recomputed by the script", "worked examples; the inputs are assumptions printed in the paper"),
     (r"^data/drug-policy-costs\.json$", ALL, DER, "calculation", "keep", "tools/build_drug_policy_costs.py; each input's source is named beside it", "recomputed by the script", ""),
+    (r"^data/government-integration\.json$", ALL, DER, "calculation", "keep", "tools/build_government_integration.py", "recomputed by the script", "the inputs are the paper's assumptions, labelled in the text"),
     (r"^docs/video/", ALL, META, "video timing", "keep", "the file itself", "", ""),
     (r"^citizens-internet-portal\.html$", r"An earlier draft dated the", META, "correction note", "keep", "the page itself", "", "says what an earlier draft stated"),
     (r"^citizens-internet-portal\.html$", r"total cost of federal elections rose", EXT, "fact", "keep", "OpenSecrets, cost of election", "cited; the page says the 2000 figure was checked against an archived table and the 2020 figure was not opened", "367% is computed from the two amounts (14.4 / 3.1 = 4.65)"),
@@ -356,6 +357,17 @@ REVIEW = [
     (r"pth-independent-financing\.pdf$", r"Initial capacity|Year 5: 75,000|Year 10: 3", NONE, "projection", "relabel", "", "", "household counts with no model"),
     (r"pth-independent-financing\.pdf$", r"Monthly payment: \$800-1,400|Direct monthly payments|Acre Equity conversion: 70-80%|Required reserve fund", PAR, "specification", "keep", "the framework's design (PDF version)", "", ""),
 
+    # ---- pth-government-integration, revised Dec 24, 2026 (S25): rules for the new text come first
+    (r"pth-government-integration", r"Revised Dec 24, 2026|revised December 24, 2026|revised Dec 24|[Rr]eference note, Dec|earlier (?:text|figure|versions)|Earlier (?:text|versions)|The .2\.5x.|earlier \$50-75B", META, "note", "keep", "the page itself", "", "figures quoted in a dated revision note"),
+    (r"pth-government-integration", r"^2\.1 .*(?:\$57\.9B|\$32\.4B|\$16\.0B|\$5\.5B|\$4\.1B|\$141 million|8\.6%)|\$57\.9 billion", EXT, "fact", "keep", "NLIHC FY24 budget chart; Public Law 118-42", "opened Dec 24, 2026", ""),
+    (r"pth-government-integration", r"15-20% for all programs|per person a year\. The published|\$8,000 per household annually|per neighborhood annually|per child annually|Local procurement|Tax base expansion", NONE, "estimate", "keep", "", "not verified", "kept and marked unverified in the text"),
+    (r"pth-government-integration", r"Congressional Budget Office range|Susin \(2002\) estimated", EXT, "fact", "keep", "named in the text", "found by search, not opened", ""),
+    (r"pth-government-integration", r"\$10,803|over 4\.5 million|28 months|\$204,000|Medicaid costs fell|\$576", EXT, "fact", "keep", "CBPP 2021, GAO-18-637 and CORE 2016 read in NLIHC summaries; MDRC page; HUD FY 2025 Budget in Brief", "summary opened Dec 24, 2026", ""),
+    (r"pth-government-integration", r"^2\.3 |about \$14,000|44 million|22\.4 million|771,480", EXT, "fact", "keep", "Wang et al. 2019; Thaden 2011; Chetty et al. 2016; Census ACS; Harvard JCHS 2024; HUD AHAR 2024", "opened (some by other threads)", ""),
+    (r"pth-government-integration", r"Average assistance|\$500 billion over 10 years|Community wealth creation: \$5-8B|Gini|Healthcare savings: \$20-32B|^3\.6 |^3\.7 |^3\.8 |^7\.3 |If repeated every year|[Rr]epeated every year, |every year 5 to 8 million|Reinvestment drives|compound to 38\.7|Against PTH alone|23-38%|\$150-200B over 10 years", DER, "calculation", "keep", "tools/build_government_integration.py (data/government-integration.json)", "recomputed Dec 24, 2026", "the assumed inputs are labelled in the text"),
+    (r"pth-government-integration", r"Public Law 118-42|three rental lines|round baseline|HUD budget chart|FY24 [Bb]udget [Cc]hart", EXT, "fact", "keep", "NLIHC FY24 budget chart; Public Law 118-42", "opened Dec 24, 2026", ""),
+    (r"pth-government-integration", r"^7\.1 .*(?:\$35,578|\$12,800)|published figure of \$35,578|costs \$12,800", EXT, "fact", "keep", "National Alliance to End Homelessness (2017)", "opened Dec 24, 2026", ""),
+    (r"pth-government-integration", r"^7\.1 |^7\.2 |Direct Financial Returns|investment multiplier \(assumed\)|PTH Standalone|PTH-CCO Integrated|initial costs of \$12,000", ILL, "scenario assumption", "keep", "the paper's assumptions (labelled, Dec 24, 2026)", "", "no source; the text says assumed or unverified"),
     # ---- pth-government-integration (HTML and PDF)
     (r"pth-government-integration", r"Date: September", META, "date", "keep", "the page itself", "", ""),
     (r"pth-government-integration", r"2\.5x greater efficiency|40% cost reduction compared to standalone|Total cost reduction: 40%", DER, "calculation", "correct", "Section 5.1", "recompute.py (S29): 2.5x is the wealth-building column; with the 40% cost cut it is 4.2x; 15% + 12% + 18% gives 45%, not 40%", "B052: name the metric"),
@@ -370,7 +382,7 @@ REVIEW = [
     (r"pth-government-integration", r"^6\.\d Year .*¦ (?:Pilot programs|Programs in|\d)", PAR, "plan", "keep", "the paper's rollout plan", "", "enrolment targets"),
     (r"pth-government-integration", r"44 million", NONE, "fact", "correct", "", "", "plausible (ACS renter households) but uncited"),
     (r"pth-government-integration", r"^7\.1 Return|^7\.2 Comparative", NONE, "estimate", "relabel", "", "", "per-unit savings and multipliers with no source: cite or label as assumptions"),
-    (r"pth-government-integration", r".", NONE, "projection", "relabel", "", "", "households served, wealth, jobs, savings and penetration with no model: label as illustrative projections"),
+    (r"pth-government-integration", r".", ILL, "projection", "keep", "the paper's scenarios (labelled assumed or illustrative, Dec 24, 2026)", "", "no model; the text says so"),
 
     # ---- integrated-implementation-roadmap (a plan: phases, legislation, training, specs)
     (r"integrated-implementation-roadmap", r"Public mandate through 70%", ILL, "scenario assumption", "keep", "the roadmap's stated core assumptions", "", ""),
