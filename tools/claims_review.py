@@ -533,6 +533,7 @@ REVIEW = [
     (r"universal-implementation-framework", r"^2\.5 |Table 2\b|two thirds of everything|4\.4 hours|up to 6 faulty|4,200 a second|336,000|2 payments a day", DER, "calculation", "keep", "tools/build_universal_framework.py", "recomputed Dec 24, 2026", "inputs named in the text"),
     (r"universal-implementation-framework", r"3,500|20,000|59 studies|15 studies", EXT, "fact", "keep", "named in the text (Androulaki 2018; Gorenflo 2019; Diaconu 2021; Post 2018)", "abstract opened Dec 24, 2026", ""),
     (r"universal-implementation-framework", r"^6\.3 |^4\.\d .*(?:Weeks?|Months?|Hours) \d|(?:Weeks?|Months?|Hours) \d+-\d+|\d+-\d+ months|12 to 84 months|^3\. |Planning timeline|24-72 hours|within 24 hours|satisfaction below 60%|99\.95%|at least 21|more than 10,000|1 GB|7 days of payments|^8\.3 |These 36 months|18 months", PAR, "plan", "keep", "the framework's planning assumptions and specifications", "", "planned durations, settings and targets, not forecasts"),
+    (r"universal-implementation-framework", r"0\.288 in 2022|2412\.08927", EXT, "fact", "keep", "named in the text and reference list (Statistics Netherlands 2026; arXiv 2412.08927)", "source page or abstract opened Dec 26, 2026", ""),
     (r"universal-implementation-framework", r".", EXT, "fact", "keep", "named in the text and reference list", "read in a search summary Dec 24, 2026, not opened (marked in the text)", ""),
 
     # ---- democratic-governance-pth (HTML and PDF)
