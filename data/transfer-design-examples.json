@@ -1,0 +1,72 @@
+{
+ "source": "tools/build_transfer_design.py",
+ "example_4_6": {
+  "basic_units": 1200,
+  "essentials_share": 0.4347,
+  "other_income": 500,
+  "cash_budget": 1700,
+  "cash_essentials": 739,
+  "cash_other": 961,
+  "units_essentials": 1200,
+  "units_other": 500,
+  "units_converted_to_match_cash": {
+   "1": 461,
+   "2": 231,
+   "4": 115
+  },
+  "other_income_above_which_units_equal_cash": 1561,
+  "payout_if_match_at_rate": {
+   "1": 1200,
+   "2": 1431,
+   "4": 1546
+  }
+ },
+ "power_8_2": {
+  "alpha": 0.05,
+  "power": 0.8,
+  "households_per_community": 100,
+  "rows": [
+   {
+    "starting_poverty": 0.35,
+    "relative_cut": 0.1,
+    "households_per_arm": 2841,
+    "communities_per_arm": {
+     "0.01": 57,
+     "0.02": 85,
+     "0.05": 169
+    }
+   },
+   {
+    "starting_poverty": 0.35,
+    "relative_cut": 0.2,
+    "households_per_arm": 688,
+    "communities_per_arm": {
+     "0.01": 14,
+     "0.02": 21,
+     "0.05": 41
+    }
+   },
+   {
+    "starting_poverty": 0.35,
+    "relative_cut": 0.3,
+    "households_per_arm": 294,
+    "communities_per_arm": {
+     "0.01": 6,
+     "0.02": 9,
+     "0.05": 18
+    }
+   },
+   {
+    "starting_poverty": 0.35,
+    "relative_cut": 0.5,
+    "households_per_arm": 96,
+    "communities_per_arm": {
+     "0.01": 2,
+     "0.02": 3,
+     "0.05": 6
+    }
+   }
+  ],
+  "largest_icc_with_25_communities_per_arm": 0.0088
+ }
+}
