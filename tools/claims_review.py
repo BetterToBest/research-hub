@@ -560,7 +560,7 @@ REVIEW = [
     (r"optimal-transfer-design", r"Rates above 50% at some points", NONE, "fact", "keep", "", "not verified", "kept and marked unverified in the text"),
     (r"optimal-transfer-design", r"^8\.2 |^4\.6 ", DER, "calculation", "keep", "data/transfer-design-examples.json (tools/build_transfer_design.py)", "recomputed Dec 24, 2026", "planning assumptions are labelled in the text"),
     (r"optimal-transfer-design", r"^5\.6 ", SIM, "simulation result", "keep", "release v5.9.23: compassionism-simulation data/studies/cp-means.json and dev/reports/s64-round2-q7-work.md", "", "secondary measures"),
-    (r"optimal-transfer-design", r"^5\.[2-7] |^Abstract|^10\. |^9\. ", SIM, "simulation result", "keep", "release v5.9.23: compassionism-simulation dev/reports/equal-cost-and-parts.md, data/studies/cp-*.json; deposit 10.5281/zenodo.25592678 (reserved)", "", "model result under stated assumptions, not a forecast"),
+    (r"optimal-transfer-design", r"^5\.[2-7] |^Abstract|^10\. |^9\. ", SIM, "simulation result", "keep", "release v5.9.23: compassionism-simulation dev/reports/equal-cost-and-parts.md, data/studies/cp-*.json; deposit 10.5281/zenodo.25592678", "", "model result under stated assumptions, not a forecast"),
     (r"optimal-transfer-design", r"^2\.\d ", EXT, "fact", "keep", "the study named in the text", "read in a search summary or abstract, as marked in the reference list; Temkin et al. (2010) summary opened", ""),
     (r"optimal-transfer-design", r"^References", META, "citation", "keep", "the reference list", "", ""),
     (r"optimal-transfer-design", r"^[3467]\.\d |^A\.|^B\.|^8\.1", PAR, "specification", "keep", "the paper's design and model", "", ""),
