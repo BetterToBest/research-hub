@@ -637,6 +637,50 @@
    }
   ]
  },
+ "pay_in_pr55_inputs": [
+  {
+   "cash_equity_share_max": 0.399,
+   "debt_service_month": 0,
+   "debt_share": 0,
+   "price": 125000,
+   "surplus_month": 569
+  },
+  {
+   "cash_equity_share_max": 0.101,
+   "debt_service_month": 424,
+   "debt_share": 0.5,
+   "price": 125000,
+   "surplus_month": 144
+  },
+  {
+   "cash_equity_share_max": 0.0,
+   "debt_service_month": 848,
+   "debt_share": 1.0,
+   "price": 125000,
+   "surplus_month": -280
+  },
+  {
+   "cash_equity_share_max": 0.399,
+   "debt_service_month": 0,
+   "debt_share": 0,
+   "price": 204000,
+   "surplus_month": 569
+  },
+  {
+   "cash_equity_share_max": 0.0,
+   "debt_service_month": 692,
+   "debt_share": 0.5,
+   "price": 204000,
+   "surplus_month": -124
+  },
+  {
+   "cash_equity_share_max": 0.0,
+   "debt_service_month": 1385,
+   "debt_share": 1.0,
+   "price": 204000,
+   "surplus_month": -816
+  }
+ ],
  "sensitivity": {
   "base (rates 5.8%-7.2%)": {
    "interest_independent": 325002,

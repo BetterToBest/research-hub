@@ -118,6 +118,19 @@ def pay_in_ledger():
     return dict(payment=pay, assumed_equity_share=.8, equity_per_month_assumed=960, cases=len(rows),
                 cases_where_960_is_covered_by_cash=len(ok), best_surplus_month=best, rows=rows)
 
+def pay_in_pr55_inputs():
+    """Same ledger with the inputs of the government integration paper (draft): payment $1,426, operating cost $746 plus $40
+    replacements a month, vacancy 5%, 7.2% over 30 years. Those inputs were taken from that paper, not opened here."""
+    pay, opex, vac, r = 1426, 746 + 40, .05, .072; out = []
+    for price in (125000, 204000):
+        for share in (0, .5, 1.0):
+            loan = price * share; i = r / 12
+            ds = loan * i / (1 - (1 + i) ** -360) if loan else 0.0
+            s = pay * (1 - vac) - opex - ds
+            out.append(dict(price=price, debt_share=share, debt_service_month=round(ds), surplus_month=round(s),
+                            cash_equity_share_max=round(max(0.0, s) / pay, 3)))
+    return out
+
 def instruments(outlay=10_000_000):
     """Equal philanthropic outlay, four instruments; homes started in year 1 and cumulative at year 20. Assumptions labelled."""
     out = {}
@@ -137,7 +150,7 @@ def instruments(outlay=10_000_000):
 
 def main():
     data = dict(note="Illustrative arithmetic for pth-independent-financing.html; see tools/build_housing_review_examples.py",
-                household_ledger=household_ledger(), sensitivity=sensitivity(), growth=growth(), pay_in_ledger=pay_in_ledger(), instruments=instruments())
+                household_ledger=household_ledger(), sensitivity=sensitivity(), growth=growth(), pay_in_ledger=pay_in_ledger(), pay_in_pr55_inputs=pay_in_pr55_inputs(), instruments=instruments())
     txt = json.dumps(data, indent=1, sort_keys=True) + "\n"; f = ROOT / "data" / "housing-review-examples.json"
     c = ROOT / "data" / "housing-example-ledger.csv"; ctxt = ledger_csv()
     if "--check" in sys.argv: sys.exit(0 if f.read_text() == txt and c.read_text() == ctxt else 1)
