@@ -27,6 +27,14 @@ BLEI = "BLEI paper (basic-living-economic-index.html)"
 SUM = r"^(index|research-summary)\.html$|^wiki/"
 
 REVIEW = [
+    # ---- S44 (Dec 24, 2026): pages reworded to match the corrected papers
+    (r"^corrections\.html$", r"FAQ, glossary and planning guides|Pages that still repeated figures", META, "correction record", "keep", "the corrections log: quotes the earlier and the current wording of each entry", "", "each figure is traced on the page it concerns"),
+    (r"^wiki/faq\.html$", r"participation falls 1 to 5 points", SIM, "simulation result", "keep", "release v5.9.23, 500 paired seeds (compassionism-simulation README and dev/reports/s64-findings-page-text.md; commands in REPRODUCE.md)", "", "adults who leave work for the program", r"1 to 5"),
+    (r"^wiki/faq\.html$", r"adds 15\.5 to 50\.3 points", SIM, "simulation result", "keep", "release v5.9.23, programme inflation table (data/releases/v5.9.23-release2.json)", "", "the model's own backing mechanism; the same figures as dual-currency-inflation.html", r"15\.5|50\.3"),
+    (r"^papers/index\.html$", r"phased rollout reaching", PAR, "plan", "keep", "us-real-estate-transformation.html, the paper's rollout plan", "", "", r"200,000|8–12"),
+    (r"^papers/index\.html$", r"average Acre Equity of \$70,000", NONE, "projection", "relabel", "", "", "the page says no model is published", r"\$70,000|^20$"),
+    (r"^papers/index\.html$", r"Design targets include a 25-hour", PAR, "design target", "keep", "the framework's design", "", "the page calls it a design target"),
+    (r"^research-summary\.html$", r"if they also save about 10%", ILL, "assumption", "keep", BLEI, "", "the saving the illustrative case assumes", r"^10%$"),
     # ---- S117 (Dec 24, 2026): figures the keyword fallbacks had guessed at, each read in place, and data files added since S102
     (r"^data/cannabis-evidence/", ALL, META, "search and source-check record", "keep", "the file itself: the preregistered PubMed search and the record of what each source says", "", "a record of sources, not a claim of the Hub's; each figure used in the paper is classed there"),
     (r"^data/housing-examples\.json$", ALL, DER, "calculation", "keep", "tools/build_housing_examples.py", "recomputed by the script", "worked examples; the inputs are assumptions printed in the paper"),
