@@ -31,6 +31,8 @@ REVIEW = [
     (r"^data/cannabis-evidence/", ALL, META, "search and source-check record", "keep", "the file itself: the preregistered PubMed search and the record of what each source says", "", "a record of sources, not a claim of the Hub's; each figure used in the paper is classed there"),
     (r"^data/housing-examples\.json$", ALL, DER, "calculation", "keep", "tools/build_housing_examples.py", "recomputed by the script", "worked examples; the inputs are assumptions printed in the paper"),
     (r"^data/drug-policy-costs\.json$", ALL, DER, "calculation", "keep", "tools/build_drug_policy_costs.py; each input's source is named beside it", "recomputed by the script", ""),
+    (r"^data/pay-in-model\.json$", ALL, DER, "calculation", "keep", "tools/build_pay_in_model.py", "recomputed by the script", "each input is sourced or labelled an assumption in the script"),
+    (r"^data/pay-in/", ALL, EXT, "fact", "keep", "Census ACS 2025 1-year, B25077, B25064, B25119, B01003, B25003", "downloaded Dec 28, 2026", ""),
     (r"^data/government-integration\.json$", ALL, DER, "calculation", "keep", "tools/build_government_integration.py", "recomputed by the script", "the inputs are the paper's assumptions, labelled in the text"),
     (r"^docs/video/", ALL, META, "video timing", "keep", "the file itself", "", ""),
     (r"^citizens-internet-portal\.html$", r"An earlier draft dated the", META, "correction note", "keep", "the page itself", "", "says what an earlier draft stated"),
@@ -358,6 +360,8 @@ REVIEW = [
     (r"pth-independent-financing\.pdf$", r"Monthly payment: \$800-1,400|Direct monthly payments|Acre Equity conversion: 70-80%|Required reserve fund", PAR, "specification", "keep", "the framework's design (PDF version)", "", ""),
 
     # ---- pth-government-integration, revised Dec 24, 2026 (S25): rules for the new text come first
+    (r"pth-government-integration", r"96, with more than|72% of the homes|24\.5%|\$4,137|\$0\.29|6\.6 years|1437f|up to 20% of its vouchers|7\.21%|\$57,048|Yardi|Mortgagee Letter|arXiv|CNHED|Advocates|McClure|American Community Survey|Rental Assistance Demonstration", EXT, "fact", "keep", "named in the text and reference list", "Dec 28, 2026: opened, or marked as read in a summary or search result", ""),
+    (r"pth-government-integration", r"^3\.9 |^4\.5 |^4\.6 |^4\.7 |^6\.4 |^7\.4 |^7\.5 |^2\.4 |Homes take time to open|58%|76%|15 cents|13 to 26 cents|What each level of public money|add up to|different layers|What the budget for one home adds", DER, "calculation", "keep", "tools/build_pay_in_model.py (data/pay-in-model.json)", "computed Dec 28, 2026", "worked budget; assumed inputs are labelled in the text"),
     (r"pth-government-integration", r"Revised Dec 24, 2026|revised December 24, 2026|revised Dec 24|[Rr]eference note, Dec|earlier (?:text|figure|versions)|Earlier (?:text|versions)|The .2\.5x.|earlier \$50-75B", META, "note", "keep", "the page itself", "", "figures quoted in a dated revision note"),
     (r"pth-government-integration", r"^2\.1 .*(?:\$57\.9B|\$32\.4B|\$16\.0B|\$5\.5B|\$4\.1B|\$141 million|8\.6%)|\$57\.9 billion", EXT, "fact", "keep", "NLIHC FY24 budget chart; Public Law 118-42", "opened Dec 24, 2026", ""),
     (r"pth-government-integration", r"15-20% for all programs|per person a year\. The published|\$8,000 per household annually|per neighborhood annually|per child annually|Local procurement|Tax base expansion", NONE, "estimate", "keep", "", "not verified", "kept and marked unverified in the text"),
