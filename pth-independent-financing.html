@@ -209,7 +209,7 @@
 
     <section>
         <h2>Abstract</h2>
-        <p>This paper describes proposed government-independent financing models for Public Trust Housing (PTH), from grassroots homeowner cooperation to philanthropic endowments. It works one example of the "avalanche method" for collective mortgage payoff, in which homeowners pool payments and send the freed money to the highest-rate mortgage first. Recomputed from its inputs, pooling the example's own payments retires the last of five mortgages in 18.3 years instead of 19.3 and saves about $900 of interest. By pooling their payments and adding $640 a month each, the five households could be debt-free in about 10 years, saving about $324,000 in interest; that saving comes from the added payments, not from pooling. Refinancing is shown at three assumed rates. The paper then sets out two growth scenarios (passive benefit distribution and active investment participation), endowment scenarios from $1 million to $1 billion, four participation pathways (pay-in, buy-in, sell-in and earn-in), a break-even table and an implementation roadmap. Everything in those later sections is a proposal or an assumption, not a result: the market-penetration ranges, household counts, community-wealth figures, break-even thresholds and cost savings come from no model, simulation or outside source. The paper does not show that any of these models would work; it states what would have to be tested.</p>
+        <p>This paper describes proposed government-independent financing models for Public Trust Housing (PTH), from grassroots homeowner cooperation to philanthropic endowments. It works one example of the "avalanche method" for collective mortgage payoff, in which homeowners pool payments and send the freed money to the highest-rate mortgage first. Recomputed from its inputs, pooling the example's own payments retires the last of five mortgages in 18.3 years instead of 19.3 and saves about $900 of interest. By pooling their payments and adding $640 a month each, the five households could be debt-free in about 10 years, saving about $324,000 in interest; that saving comes from the added payments, not from pooling. Refinancing is shown at three assumed rates. The paper then sets out two growth scenarios (passive benefit distribution and active investment participation), endowment scenarios from $1 million to $1 billion, four participation pathways (pay-in, buy-in, sell-in and earn-in), a break-even table and an implementation roadmap. Everything in those later sections is a proposal or an assumption, not a result: the market-penetration ranges, household counts, community-wealth figures, break-even thresholds and cost savings come from no model, simulation or outside source. The paper does not show that any of these models would work; it states what would have to be tested. Added Dec 28, 2026, after an outside review: the example now includes an equal-budget comparison and household cash flows (pooling adds about $12,000 of the $324,000), a monthly ledger for one pay-in unit that shows an 80% cash equity share cannot be paid from a $1,200 payment, a check of the buy-in and sell-in examples, a candidate definition of an Acre Equity credit, and a comparison of grants, loans, guarantees and endowments at equal outlay.</p>
         
         <p><strong>Keywords:</strong> Public Trust Housing, Community Finance, Avalanche Method, Philanthropic Housing, Cooperative Economics, Housing Finance</p>
     </section>
@@ -217,6 +217,18 @@
     <section>
         <h2>1. Introduction</h2>
         <p>While government programs and market mechanisms dominate housing policy discussions, some communities use grassroots cooperation and philanthropic funding to address housing challenges without state action (for example community land trusts and housing cooperatives; this paper does not measure their results). The best evidence found for one such model is Thaden's studies of community land trusts: at the end of 2009 prime market loans were 5.9 times as likely to be in foreclosure as land-trust mortgages (42 trusts, 2,173 mortgages), and at the end of 2010 0.46% of land-trust mortgages were in foreclosure against 4.63% of market loans (Thaden, 2010, 2011). The data are reported by the trusts, the 2011 survey was commissioned by the National CLT Network, and the comparison is to a national average, not to matched owners, so this shows low foreclosure in land trusts, not that the PTH models here would do the same. This paper examines how Public Trust Housing can achieve financial sustainability and scale through independent funding mechanisms, from small-group cooperation to major philanthropic investment.</p>
+
+        <p><strong>What "government-independent" means here.</strong> <em>Added Dec 28, 2026; Claude's reading of the design, for Duke Johnson to confirm.</em> It means the proposed financing does not depend on direct government appropriations. It does not mean no public support at all: property tax exemptions, land transfers, subsidised or guaranteed loans and tax advantages are public support and are named where a section assumes them. The Section 2 mortgage example uses private loans only. Models that rely on subsidy (many land trusts use public funds) are therefore not a like-for-like comparison.</p>
+
+        <h3>1.1 Established models compared</h3>
+        <p><em>Added Dec 28, 2026.</em> Closest existing models, on the features a charter would have to specify. Only the first row's figures were read in an opened source.</p>
+        <table>
+            <tr><th>Model</th><th>Occupancy and ownership</th><th>Resale or equity rule</th><th>Evidence and its status</th></tr>
+            <tr><td>Shared-equity homeownership through a community land trust (Champlain Housing Trust, Vermont)</td><td>Owner holds the home; the trust holds the land under a ground lease or a subsidy covenant</td><td>Seller keeps 25% of the increase in appraised value (worked example: a home bought at $100,000 sells for $112,500 after rising from $200,000 to $300,000 in value)</td><td>683 families served and 233 resales, 1984-2009; buyers' median income 52.3% of the area median in 2008; 2 of 435 homes (0.5%) in foreclosure in Dec 2009 against 1.0% county-wide; 15 homes entered foreclosure over 26 years (2.2%), reported as similar to national cumulative rates (Temkin, Theodos and Price, 2010; opened). Prepared for a lender and a housing-finance agency, not an independent trial.</td></tr>
+            <tr><td>Limited-equity housing cooperative</td><td>Member owns a share and holds a right to occupy; the co-op owns the building</td><td>Resale price usually the original share price adjusted by a flat rate (about 1-3%), an inflation index or a change in area median income</td><td>Found by search (Local Housing Solutions); not opened. Not yet compared with PTH on lender recourse or governance.</td></tr>
+            <tr><td>Nonprofit acquisition or preservation fund</td><td>Fund buys or finances existing homes and keeps them affordable</td><td>Depends on the fund</td><td>No source opened yet; to be added.</td></tr>
+            <tr><td>PTH (proposed)</td><td>Four pathways; rights not yet specified (Section 5.5 offers a candidate)</td><td>Credits accumulate from payments; no resale formula yet</td><td>No evidence; the models above are the nearest benchmarks.</td></tr>
+        </table>
 
         <p>The paper asks whether PTH could reach meaningful market penetration (meeting demand with small surplus) through voluntary participation and private funding. It does not answer the question with evidence. It sets out proposed mechanisms: collective debt strategies, investment models, endowment scenarios, and four participation pathways intended to be open at all income levels.</p>
     </section>
@@ -344,6 +356,30 @@
         </table>
         <p><em>Basis: derived calculation (<code>data/housing-examples.json</code>). The amounts are chosen to show the range; they are not estimates of what a charter would find.</em></p>
 
+        <p><strong>Equal-budget comparison (what pooling itself adds).</strong> <em>Added Dec 28, 2026, after an outside review.</em> To separate pooling from the extra money, the same $640 a month is added in two ways: each household puts it on its own mortgage (no pooling), or all of it goes into the pool in avalanche order. Independent prepayment costs $325,002 in interest, against $636,346 with no extra payments, so it saves about $311,000. Pooling costs $312,553, which is $12,450 less again. Most of the $324,000 therefore comes from the extra payments, and pooling adds about $12,000.</p>
+        <p><strong>Household cash flows.</strong> The group total does not show that every household is better off. Under pooling each household keeps paying its own payment plus $640 until the last mortgage ends in month 120; paying separately, each stops when its own mortgage ends (months 112 to 130). Totals paid, in dollars, with the difference in present value at 4% a year (an assumed discount rate):</p>
+        <table>
+            <tr><th>Household</th><th>Months paying, separate</th><th>Months paying, pooled</th><th>Cash paid, separate</th><th>Cash paid, pooled</th><th>Pooled minus separate</th><th>Same, present value at 4%</th></tr>
+            <tr><td>A</td><td>121</td><td>120</td><td>$245,454</td><td>$243,318</td><td>-$2,136</td><td>-$1,431</td></tr>
+            <tr><td>B</td><td>130</td><td>120</td><td>$296,482</td><td>$273,136</td><td>-$23,346</td><td>-$15,408</td></tr>
+            <tr><td>C</td><td>113</td><td>120</td><td>$206,588</td><td>$219,463</td><td>$12,875</td><td>$8,744</td></tr>
+            <tr><td>D</td><td>127</td><td>120</td><td>$270,219</td><td>$255,245</td><td>-$14,974</td><td>-$9,936</td></tr>
+            <tr><td>E</td><td>112</td><td>120</td><td>$216,259</td><td>$231,390</td><td>$15,131</td><td>$10,291</td></tr>
+            </table>
+        <p>Households B, D and A pay less under pooling; households C and E, whose own mortgages would have ended earlier, pay more ($12,875 and $15,131 in total) because they keep contributing after their own debts are gone. The five differences sum to the $12,450 gain. A charter would need a rule for sharing the gain (for example, B and D compensating C and E); the paper does not set one. <em>Basis: derived calculation (<code>data/housing-review-examples.json</code>; month-by-month ledger of the pooled case in <code>data/housing-example-ledger.csv</code>). Rule for the last month: every open mortgage receives its own payment first, the rest goes to the highest rate, and the final month's contributions are scaled to the amount needed.</em></p>
+        <p><strong>Break-even for administration.</strong> A gain of $12,450 over 120 months is about $104 a month for the group, or $20.75 per household per month. If bookkeeping, legal and reserve costs of pooling are larger than that, pooling adds nothing in this example. The paper has no estimate of those costs.</p>
+        <p><strong>Other portfolios and a lapse.</strong> The gain from pooling depends on how different the rates are and how the balances are staggered, so the example is one case, not a general result. Same $640 a month each, interest in dollars:</p>
+        <table>
+            <tr><th>Case</th><th>Interest, separate</th><th>Interest, pooled</th><th>Gain from pooling</th><th>Last month, pooled</th></tr>
+            <tr><td>base (rates 5.8%-7.2%)</td><td>$325,002</td><td>$312,553</td><td>$12,450</td><td>120</td></tr>
+            <tr><td>dispersed rates (4%, 5%, 6.5%, 8%, 9%)</td><td>$348,037</td><td>$291,786</td><td>$56,251</td><td>118</td></tr>
+            <tr><td>household B stops its $640 from month 37 (both paths)</td><td>$350,578</td><td>$327,014</td><td>$23,563</td><td>127</td></tr>
+            <tr><td>household E stops its $640 from month 37 (both paths)</td><td>$346,542</td><td>$327,014</td><td>$19,527</td><td>127</td></tr>
+            <tr><td>similar rates (all 6.5%)</td><td>$337,510</td><td>$334,051</td><td>$3,459</td><td>122</td></tr>
+            <tr><td>staggered balances (half-paid loans A, B)</td><td>$211,666</td><td>$176,324</td><td>$35,342</td><td>87</td></tr>
+            </table>
+        <p>Similar rates leave little to gain; dispersed rates and staggered balances raise the gain. When one household stops its $640 in month 37 (it still pays its own mortgage), pooling gains more but the last mortgage ends in month 127. These cases do not cover early exits with a payout, correlated income shocks across nearby households, or administration costs; a real group would need local data and a pilot, and would have to report who declines to enrol and who leaves. <em>Basis: derived calculation; the alternative portfolios are assumed rates and balances, not observed ones.</em></p>
+
         <p><strong>Worksheet for a charter (blank: each charter fills in its own figures).</strong> For each household, enter the current monthly cost, the monthly saving the charter expects from buying as a group, and any added contribution. Use quotes, not the paper's percentages.</p>
         <table>
             <tr><th>Household</th><th>Utilities now</th><th>Expected saving</th><th>Maintenance now</th><th>Expected saving</th><th>Insurance now</th><th>Expected saving</th><th>Added contribution</th><th>Extra for the mortgages (sum of the savings and the contribution)</th></tr>
@@ -384,10 +420,10 @@
 
         <p><strong>Growth Dynamics:</strong></p>
         <ul>
-            <li>Linear growth pattern</li>
+            <li>Described as a linear growth pattern, but the 3.6% a year used for its penetration time compounds; the two descriptions do not match (Section 3.4)</li>
             <li>Dependent on continuous external funding</li>
             <li>Limited network effects</li>
-            <li>50% market penetration: stated as 18-142 years. Added Dec 24, 2026: the calculation behind this range has been found (Section 3.7 of the government integration paper). Its stated rate, 3.6% a year, gives 99 to 354 years, so the stated range does not reproduce; the 3.6% rate is an assumption, not an observed one</li>
+            <li>50% market penetration: stated as 18-142 years. Recomputed in Section 3.4 at the stated 3.6% a year: about 99 to 361 years, so the stated range does not reproduce. The 3.6% rate is an assumption, not an observed one</li>
         </ul>
 
         <h3>3.2 Active Investment Participation Model</h3>
@@ -406,11 +442,11 @@
             <li>Possible faster growth (an assumption, not tested)</li>
             <li>Self-reinforcing network effects</li>
             <li>Participant-driven expansion</li>
-            <li>50% market penetration: stated as 5-19 years. Added Dec 24, 2026: the calculation behind this range has been found (Section 3.7 of the government integration paper). It holds only if the network doubles every year, which is not observed; at 25% growth a year it takes 16 to 57 years, and at 10% a year 37 to 133 years</li>
+            <li>50% market penetration: stated as 5-19 years. Recomputed in Section 3.4, it holds only if the network doubles every year (5 to 19 years), which has not been observed; at 25% a year it takes about 16 to 57 years and at 10% a year about 37 to 134 years</li>
         </ul>
 
         <h3>3.3 Hybrid Progressive Model</h3>
-        <p>Optimal implementation combines both approaches:</p>
+        <p>A candidate implementation combines both approaches (the paper does not show it is optimal):</p>
 
         <p><strong>Phase Structure:</strong></p>
         <ol>
@@ -418,6 +454,20 @@
             <li>Years 4-8: Acceleration as network effects emerge (30-50% growth)</li>
             <li>Years 9+: Mature system with steady expansion (20-30% growth)</li>
         </ol>
+            <h3>3.4 How long to reach half of U.S. households (calculated)</h3>
+        <p><em>Added Dec 28, 2026, after an outside review asked for the starting cohort, the denominator and the derivation.</em> Years = ln(target &divide; starting households) &divide; ln(1 + yearly growth). Assumptions: the starting endowment houses 20 households per $1 million (about $50,000 each); the target is half of all U.S. households, taken as 66 to 69 million (not checked against the Census here); growth is a constant yearly rate with no limit on money, housing supply or management capacity. Years to reach the target (the two numbers are the 66 and 69 million targets):</p>
+        <table>
+            <tr><th>Starting endowment</th><th>Households at start</th><th>Doubling every year (active)</th><th>25% a year</th><th>10% a year</th><th>3.6% a year (passive: 30% of $6,000 yearly savings &divide; $50,000)</th></tr>
+            <tr><td>$10 million</td><td>200</td><td>18.3-18.4</td><td>56.9-57.1</td><td>133.3-133.8</td><td>359.3-360.5</td></tr>
+            <tr><td>$1 billion</td><td>20,000</td><td>11.7-11.8</td><td>36.3-36.5</td><td>85.0-85.5</td><td>229.1-230.3</td></tr>
+            <tr><td>$100 billion</td><td>2,000,000</td><td>5.0-5.1</td><td>15.7-15.9</td><td>36.7-37.2</td><td>98.9-100.1</td></tr>
+            </table>
+        <ul>
+            <li>The earlier 5-19 years is reproduced only by annual doubling. At $10 million the last doubling alone would add about 33 million homes in one year, which is not a forecast anyone could rely on.</li>
+            <li>The earlier 18-142 years is not reproduced by the stated 3.6% a year, which gives about 99 to 361 years. The 3.6% itself is an assumption.</li>
+            <li>The size of the first endowment matters less than the yearly rate at which participants reinvest. None of these rates has been observed. <em>Basis: derived calculation (<code>data/housing-review-examples.json</code>); the same calculation appears in the government integration paper (a draft), whose upper passive figure of 354 years differs slightly because it rounds differently.</em></li>
+        </ul>
+
     </section>
 
     <section>
@@ -433,7 +483,7 @@
             <li>Operations/reserves: $100,000</li>
         </ul>
 
-        <p><strong>Expected Outcomes:</strong></p>
+        <p><strong>Illustrative targets (assumed, not forecasts):</strong></p>
         <ul>
             <li>Year 1: 30 households (20 pay-in, 10 buy-in), 40% cost reduction</li>
             <li>Year 3: 80 households, financial sustainability</li>
@@ -491,6 +541,16 @@
             <li>National policy influence</li>
             <li>International replication interest</li>
         </ul>
+            <h3>4.5 Grants, loans, guarantees and endowments at equal outlay (calculated)</h3>
+        <p><em>Added Dec 28, 2026.</em> The scenarios above assign budgets but not instruments. At the same $10 million of philanthropic money, the instrument changes how many homes it can start and how many it can support over 20 years. Assumptions: unit cost $125,000 (the paper's figure) or $204,000 (the median cost per home in tax-credit projects finished in 2011-2015, as cited in the government integration paper, a draft); a recoverable loan at 0% repaid over 20 years and re-lent at the same unit cost; a guarantee covering 15% first-loss on loans of 75% of unit cost, if lenders accept it; an endowment spending 4% a year while keeping the principal; no inflation, no operating costs.</p>
+        <table>
+            <tr><th>Instrument ($10 million)</th><th>Homes at $125,000</th><th>Homes at $204,000</th><th>What it depends on</th></tr>
+            <tr><td>Grant, spent at once</td><td>80</td><td>49</td><td>Nothing to repay; money is used up</td></tr>
+            <tr><td>Recoverable loan, repaid over 20 years and re-lent</td><td>80 at the start, 156 over 20 years</td><td>49 at the start, 96 over 20 years</td><td>Rents must repay the loan; the pay-in ledger in Section 6.4 leaves little surplus</td></tr>
+            <tr><td>Guarantee (15% first loss)</td><td>400 homes started</td><td>245 homes started</td><td>Lenders accepting it, and rents covering the debt service (not shown)</td></tr>
+            <tr><td>Endowment, 4% spending rule</td><td>3.2 homes a year, 64 over 20 years</td><td>2.0 homes a year, 39 over 20 years</td><td>Principal kept; slowest start</td></tr>
+        </table>
+        <p>Which instrument fits depends on whether the aim is the fastest start (grant), reuse (recoverable loan), the most homes from the same outlay if lenders accept (guarantee) or a permanent flow (endowment), and on lender treatment of subordinated debt, which the paper has not checked. <em>Basis: derived calculation (<code>data/housing-review-examples.json</code>); the instrument terms are assumptions.</em></p>
     </section>
 
     <section>
@@ -537,6 +597,7 @@
             <li>20-year wealth building: $151,200 in Acre Equity ($630 × 240 months; arithmetic only, with no growth or inflation)</li>
         </ul>
 
+        <p><strong>Check added Dec 28, 2026.</strong> The first month's interest on $250,000 at 6% is $1,250 ($250,000 &times; 0.06 &divide; 12), so a $900 payment does not cover interest: if the lender received only $900 the balance would grow by about $350 a month. At $1,500 a month the loan is repaid in about 30 years. The $600 a month gap has to be paid by someone. Two balanced readings: (a) the trust or a donor pays $600 a month to the lender, which costs $144,000 per household over 20 years ($600 &times; 240 months, undiscounted) against the $151,200 of Acre Equity the example credits; (b) the household keeps paying $1,500 and receives a smaller credit. As written, the example does not balance. <em>Basis: derived calculation.</em></p>
         <p><strong>Risk Mitigation:</strong></p>
         <ul>
             <li>Property remains in trust ownership</li>
@@ -567,6 +628,14 @@
             <li>Net improvement: $1,000-1,500/month <em>(illustrative; it holds only if the seller's costs before the sale, mortgage payment, property tax, insurance and upkeep, come to about $1,800-2,700 a month. The example does not state them)</em></li>
         </ul>
 
+        <p><strong>Check added Dec 28, 2026: cash, credits or both.</strong> The three readings need very different capital.</p>
+        <table>
+            <tr><th>Reading</th><th>Cash the trust pays at closing</th><th>Claim the trust owes afterwards</th><th>Balance against a $400,000 home</th></tr>
+            <tr><td>Cash only</td><td>$400,000</td><td>none</td><td>balances</td></tr>
+            <tr><td>Credits instead of cash</td><td>enough to pay off any mortgage, otherwise $0</td><td>up to $400,000 in credits</td><td>balances, but the seller gets no liquidity and a mortgage must still be paid off</td></tr>
+            <tr><td>Cash plus $400,000 of credits</td><td>$400,000</td><td>$400,000</td><td>$800,000 of obligations against a $400,000 asset: does not balance</td></tr>
+        </table>
+        <p>The most cautious reading is credits instead of cash for the part of the value left in the trust, and cash for the rest. The paper does not choose; a charter would. <em>Basis: derived arithmetic.</em></p>
         <p><strong>Benefits:</strong></p>
         <ul>
             <li>Immediate liquidity without displacement</li>
@@ -632,6 +701,18 @@
             <tr><td>1,000</td><td>0.1</td><td>0.5</td><td>1.0</td><td>2.0</td></tr>
         </table>
         <p>A charter chooses the milestone sizes, the multipliers and the hours it asks for, and so the timelines. For example, a charter that wants entry level within about 2 to 4 months would set earnings near 25 to 50 credits a month (the pace the paper's earlier timelines implied); one using the example earnings above would reach entry level within a month. <em>Basis: derived calculation (<code>data/housing-examples.json</code>, milestones &divide; monthly credits). The multipliers, earnings and milestone sizes are charter choices, not findings. Revised Dec 23, 2026, on Duke Johnson's decision that rates and timelines depend on each charter.</em></p>
+            <h3>5.5 What an Acre Equity credit could be (candidate design)</h3>
+        <p><em>Added Dec 28, 2026, after an outside review noted that the credit is not defined. This is Claude's reading of the design, a modelling assumption for Duke Johnson to confirm or change. It is not legal advice and has not been reviewed by a lawyer.</em></p>
+        <ol>
+            <li>A credit is a recorded claim on the trust's net resident-equity pool. It is not a deposit and not a share of the property's gross value.</li>
+            <li>Funded part: the part of each payment actually set aside in a segregated cash reserve. It cannot exceed the unit's surplus (Section 6.4), so for the example unit it is at most about $740 a month and often zero.</li>
+            <li>Unfunded part: the rest is a contingent claim, payable only from net exit proceeds (sale of the unit or of the trust's share) after lenders and reserves. It is not wealth until it is paid.</li>
+            <li>Redemption: from the cash reserve only, in a queue, capped at a stated share of the reserve a year (a design parameter to be swept). Several households redeeming together are paid in order and the rest wait.</li>
+            <li>Loss rule: if net assets fall below total credits, credits are reduced pro rata. The trust never owes more than it holds. Lenders rank first.</li>
+            <li>Transfer: only to another PTH participant, at the current credit value, recorded by the trust.</li>
+            <li>Buy-in and sell-in: credits are issued instead of cash for the same value, never in addition (Section 5.3).</li>
+        </ol>
+        <p>Open questions the paper cannot answer: how the credit is valued over time, what happens in insolvency, and whether labour credits in the earn-in pathway (Section 5.4) are additional to a cash wage or replace it and who funds them.</p>
     </section>
 
     <section>
@@ -718,6 +799,24 @@
             <li>Technology automation saves 30% on administration</li>
             <li>Volunteer coordination provides additional value</li>
         </ul>
+            <h3>6.4 A monthly ledger for one pay-in unit (calculated, illustrative)</h3>
+        <p><em>Added Dec 28, 2026, after an outside review asked for a consistency test.</em> The paper's urban example sets aside $960 of a $1,200 payment (80%) as equity. If that is cash, only $240 is left for vacancy, operating costs and debt service. Surplus per unit per month is the payment less vacancy and collection loss, less operating costs, less debt service (30-year loan). Assumptions, not findings: operating costs of $400 or $700 a month (taxes, insurance, repairs, management and replacement reserve together; no source opened), vacancy 5% or 10%, unit cost $125,000 or $204,000. Selected cases from a sweep of 48:</p>
+        <table>
+            <tr><th>Unit cost</th><th>Debt</th><th>Operating cost a month</th><th>Vacancy</th><th>Debt service a month</th><th>Surplus a month</th><th>Largest cash-funded equity share of $1,200</th></tr>
+            <tr><td>$125,000</td><td>0% debt</td><td>$400</td><td>5%</td><td>$0</td><td>$740</td><td>62%</td></tr>
+            <tr><td>$125,000</td><td>0% debt</td><td>$700</td><td>10%</td><td>$0</td><td>$380</td><td>32%</td></tr>
+            <tr><td>$125,000</td><td>50% debt at 6%</td><td>$400</td><td>5%</td><td>$375</td><td>$365</td><td>30%</td></tr>
+            <tr><td>$125,000</td><td>50% debt at 6%</td><td>$700</td><td>10%</td><td>$375</td><td>$5</td><td>0%</td></tr>
+            <tr><td>$125,000</td><td>100% debt at 6%</td><td>$400</td><td>5%</td><td>$749</td><td>-$9</td><td>0%</td></tr>
+            <tr><td>$125,000</td><td>100% debt at 6%</td><td>$700</td><td>10%</td><td>$749</td><td>-$369</td><td>0%</td></tr>
+            <tr><td>$204,000</td><td>0% debt</td><td>$400</td><td>5%</td><td>$0</td><td>$740</td><td>62%</td></tr>
+            <tr><td>$204,000</td><td>0% debt</td><td>$700</td><td>10%</td><td>$0</td><td>$380</td><td>32%</td></tr>
+            <tr><td>$204,000</td><td>50% debt at 6%</td><td>$400</td><td>5%</td><td>$612</td><td>$128</td><td>11%</td></tr>
+            <tr><td>$204,000</td><td>50% debt at 6%</td><td>$700</td><td>10%</td><td>$612</td><td>-$232</td><td>0%</td></tr>
+            <tr><td>$204,000</td><td>100% debt at 6%</td><td>$400</td><td>5%</td><td>$1,223</td><td>-$483</td><td>0%</td></tr>
+            <tr><td>$204,000</td><td>100% debt at 6%</td><td>$700</td><td>10%</td><td>$1,223</td><td>-$843</td><td>0%</td></tr>
+            </table>
+        <p>In none of the 48 swept cases does the surplus reach $960 a month; the best is $740 (no debt, $400 operating cost, 5% vacancy), a 62% share, and with debt the surplus is near zero or negative. So an 80% equity share cannot be paid as cash from a $1,200 payment under these assumptions. It can only be an unfunded claim (Section 5.5) or must be supported by subsidy or a higher payment. <em>Basis: derived calculation (<code>data/housing-review-examples.json</code>); a real property needs local rents, quotes and operating data, and a pilot.</em></p>
     </section>
 
     <section>
@@ -830,10 +929,10 @@
     </section>
 
     <section>
-        <h2>9. Case Studies and Projections</h2>
+        <h2>9. Worked Examples and Illustrative Projections</h2>
         
         <h3>9.1 Urban Pay-In Initiative (50 Households)</h3>
-        <p><em>Illustrative example. The arithmetic checks ($960 × 12 × 5 = $57,600; × 50 = $2.88M), but the 80% equity share and the $1,200 rate are assumptions, and the example does not show that $1,200 covers costs. The $57,600 over 5 years is also not reconciled with the $70,000 over 20 years used as a target in other papers.</em></p>
+        <p><em>Illustrative example. The arithmetic checks ($960 × 12 × 5 = $57,600; × 50 = $2.88M), but the 80% equity share and the $1,200 rate are assumptions, and the example does not show that $1,200 covers costs. Section 6.4 now tests this: in no swept case does a $1,200 payment leave $960 a month of cash surplus. The $57,600 over 5 years is also not reconciled with the $70,000 over 20 years used as a target in other papers.</em></p>
         <p><strong>Initial Situation:</strong></p>
         <ul>
             <li>Target: Young professionals and service workers</li>
@@ -890,7 +989,7 @@
 
             <li><strong>Avalanche method (calculated):</strong> in the five-household example, pooling the same total payment saves about $900 of interest (0.14%) and brings the last mortgage forward about a year (18.3 against 19.3 years). With $640 a month added by each household, the five could be debt-free in about 10 years, saving about $324,000; that saving comes from the added payments, and where they would come from is an assumption. Refinancing is an alternative, shown at assumed rates in Section 2.3.</li>
 
-            <li><strong>Passive and active participation (assumed):</strong> the paper states that active investment participation reaches 50% market penetration in 5-19 years and passive distribution in 18-142 years. Added Dec 24, 2026: the calculation behind these ranges has been found (Section 3.7 of the government integration paper, currently a draft). The 5-19 years follows only if the network doubles every year; the stated passive rate of 3.6% a year gives 99 to 354 years, not 18-142. How much participants reinvest matters more than the size of the first endowment, but none of these growth rates has been observed.</li>
+            <li><strong>Passive and active participation (assumed):</strong> the paper states that active investment participation reaches 50% market penetration in 5-19 years and passive distribution in 18-142 years. Section 3.4 recomputes these: 5 to 19 years holds only if the network doubles every year, and the passive 3.6% a year gives about 99 to 361 years. How much participants reinvest matters more than the size of the first endowment, but none of these growth rates has been observed.</li>
 
             <li><strong>Philanthropic endowments (illustrative):</strong> the household counts and community-wealth figures for $1 million to $1 billion are illustrative projections without a cost or growth model.</li>
 
@@ -921,6 +1020,10 @@
         <p>National Low Income Housing Coalition. (2024). <em>The Gap: A Shortage of Affordable Homes</em>. Washington, DC. <a href="https://nlihc.org/gap">Link</a></p>
 
         <p>Urban Institute. (2024). "Expanding Housing Options for Renters." Washington, DC. <em>[Unverified: the Urban Institute site blocked automated access, so this could not be checked.]</em></p>
+
+        <p>Temkin, K., Theodos, B., &amp; Price, D. (2010). <em>Shared Equity Homeownership Evaluation: Case Study of Champlain Housing Trust</em>. Washington, DC: Urban Institute, for NCB Capital Impact. <a href="https://cltweb.org/wp-content/uploads/2025/01/Shared-Equity-Homeownership-Evaluation-Case-Study-of-Champlain-Housing-Trust.pdf">Link</a> (opened Dec 24, 2026)</p>
+
+        <p>Local Housing Solutions. "Limited equity cooperatives." <a href="https://www.localhousingsolutions.org/housing-policy-library/limited-equity-cooperatives/">Link</a> <em>[Found by search, Dec 28, 2026; not opened.]</em></p>
 
         <p>U.S. Census Bureau. (2024). "Nearly All U.S. Counties Had More Homeowners Than Renters Between 2019 and 2023." Press release on the 2019-2023 American Community Survey 5-year estimates. <a href="https://www.census.gov/newsroom/press-releases/2024/acs-5-year-homeowners-renters.html">Link</a></p>
 

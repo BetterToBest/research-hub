@@ -27,6 +27,10 @@ BLEI = "BLEI paper (basic-living-economic-index.html)"
 SUM = r"^(index|research-summary)\.html$|^wiki/"
 
 REVIEW = [
+    (r"pth-independent-financing\.pdf", r"Households at Doubling", DER, "calculation", "keep", "Section 3.4 table (data/housing-review-examples.json); a range split across a line break in the PDF", "recomputed Dec 28, 2026", "PDF line-wrap artefact"),
+    (r"data/housing-review-examples", r".", DER, "calculation", "keep", "tools/build_housing_review_examples.py (Dec 28, 2026)", "recomputed Dec 28, 2026", "pure arithmetic from stated inputs; sweep values are assumptions"),
+    (r"pth-independent-financing", r"^1\.1 ", EXT, "external source", "keep", "Temkin, Theodos and Price (2010), opened Dec 24, 2026; the 1-3% limited-equity range is from a search result, not opened", "", "Champlain figures from an opened source; others marked in the table"),
+    (r"pth-independent-financing", r"^(?:3\.4|4\.5|5\.5|6\.4) |^Abstract ¦ .*(?:outside review|12,000|324,000|80%|1,200)|^(?:3\.1|3\.2|10\.) .*¦ (?:Recomputed|Described as|Section 3\.4|How much participants|The 3\.6% rate)", DER, "calculation", "keep", "data/housing-review-examples.json (tools/build_housing_review_examples.py, Dec 28, 2026)", "recomputed Dec 28, 2026", "rates, costs and prices are labelled assumptions"),
     (r"data/charter-credit-study", r".", ILL, "illustrative model output", "keep", "tools/charter_model.py run once as registered (research-update prereg/housing-charter-credit-study.md); scores are model properties, not forecasts", "run Dec 24, 2026", "calibration anchors are public figures, none a target; most not a result about real charters"),
     # ---- S117 (Dec 24, 2026): figures the keyword fallbacks had guessed at, each read in place, and data files added since S102
     (r"^data/cannabis-evidence/", ALL, META, "search and source-check record", "keep", "the file itself: the preregistered PubMed search and the record of what each source says", "", "a record of sources, not a claim of the Hub's; each figure used in the paper is classed there"),
