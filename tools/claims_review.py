@@ -27,6 +27,7 @@ BLEI = "BLEI paper (basic-living-economic-index.html)"
 SUM = r"^(index|research-summary)\.html$|^wiki/"
 
 REVIEW = [
+    (r"pth-independent-financing", r"^5\.5 .*¦ If a repair contractor|^5\.5 .*¦ This could tie in", ILL, "illustration", "keep", "charter option added Jan 1, 2027 on the author's instruction", "", "an example, not a finding"),
     (r"pth-independent-financing\.pdf", r"Households at Doubling", DER, "calculation", "keep", "Section 3.4 table (data/housing-review-examples.json); a range split across a line break in the PDF", "recomputed Dec 28, 2026", "PDF line-wrap artefact"),
     (r"data/housing-review-examples", r".", DER, "calculation", "keep", "tools/build_housing_review_examples.py (Dec 28, 2026)", "recomputed Dec 28, 2026", "pure arithmetic from stated inputs; sweep values are assumptions"),
     (r"pth-independent-financing", r"^1\.1 ", EXT, "external source", "keep", "Temkin, Theodos and Price (2010), opened Dec 24, 2026; the 1-3% limited-equity range is from a search result, not opened", "", "Champlain figures from an opened source; others marked in the table"),
