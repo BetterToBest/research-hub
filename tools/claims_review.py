@@ -115,7 +115,7 @@ REVIEW = [
     (ALL, r"stress-tested across a range of participation rate scenarios to establish the 0\.15–0\.25", NONE, "simulation result", "correct", "", "", "Says theta comes from Monte Carlo runs with a confidence interval; no run is published. Theta is a design parameter range (uniform 0.15-0.25 in the engine before v4.4): say so"),
     (ALL, r"θ\)?:? 0\.15–0\.25|Uniform 0\.15–0\.25|synergy coefficient.{0,30}0\.15", PAR, "model coefficient", "keep", "design parameter of the engine's wealth function", "", "a swept design parameter, not an estimate (research rule 3)"),
     (ALL, r"density-gated synergy|0 below 55% PTF density|scales to 0\.25 at 90", PAR, "model coefficient", "keep", "engine design parameter (v4.4 Table 6 in the BLEI paper)", "", ""),
-    (SUM, r"50% (?:PTH share|market share) within 5–19", ILL, "projection", "keep", "PTH government-integration paper's three pathways; labelled illustrative", "", ""),
+    (SUM, r"50% (?:PTH share|market share) within 5–19", ILL, "projection", "keep", "growth calculation in Section 3.7 of the government integration paper (doubling every year); labelled illustrative", "", ""),
     (r"^research-summary\.html$", r"modeling showing 50% market penetration achievable within 5–19", NONE, "simulation result", "relabel", "", "", "'modeling showing' but no run is published; the front page calls the same range illustrative"),
     (r"^research-summary\.html$", r"from pilot programs \(\$50B\) to transformational scale \(\$500B\)", PAR, "scenario sizes", "keep", "PTH government-integration paper's scenarios", "", "", r"\$"),
     (r"^research-summary\.html$", r"financial architecture demonstrating 50% PTH market penetration", NONE, "simulation result", "relabel", "", "", "'demonstrating': no run is published; an illustrative projection"),
@@ -406,10 +406,11 @@ REVIEW = [
 
     # ---- public-trust-financial (HTML and PDF)
     (r"public-trust-financial", r"Monte Carlo|10,000 scenarios|^6\.\d |median IRR of 8\.5%", NONE, "simulation result", "remove", "", "", "no simulation, code or results file is published (S30)"),
+    (r"public-trust-financial", r"99-354|94-336|16-57|5-19 years|18-142|35-142", DER, "calculation", "keep", "tools/build_government_integration.py (growth_to_half_of_households), Section 3.7 of the government integration paper", "recomputed Jan 1, 2027", "illustrative growth rates; 18-142 and 35-142 appear only as the earlier, corrected figures", r"99-354|94-336|16-57|5-19|18-142|35-142|3\.6%|^25%$|^50%$|^2-3%$"),
     (r"public-trust-financial", r"^2\.1 Per-Unit Economics", ILL, "cost assumption", "keep", "the paper's per-unit cost table", "", "assumed costs, uncited"),
     (r"public-trust-financial", r"^2\.2 Portfolio Scale|market penetration: \$", DER, "calculation", "correct", "Section 2.1 unit cost × an implied 37.5M units", "recomputed: consistent with $200,000 × 37.5M units × share", "the Section 4.1 table reaches 50% with $750B and 3.75M units, which contradicts $3.8 trillion here"),
     (r"public-trust-financial", r"^4\.1 Active Investment", PAR, "plan", "correct", "the paper's investment schedule", "recomputed: $200,000 per unit", "the penetration column implies 7.5M units in total, against 37.5M in Section 2.2"),
-    (r"public-trust-financial", r"^4\.2 Passive|18-142|35-142|5-19 years|25-120 years faster|\$1\.2 trillion|\$250 billion over 10", NONE, "projection", "relabel", "", "", "no model of either path is published; label as illustrative"),
+    (r"public-trust-financial", r"^4\.2 Passive|80% less total capital|\$1\.2 trillion|\$250 billion over 10", NONE, "projection", "relabel", "", "", "no model of either path is published; label as illustrative"),
     (r"public-trust-financial", r"^5\.1 Typical PTH Project Capital Stack", PAR, "specification", "keep", "the paper's capital-stack design", "", ""),
     (r"public-trust-financial", r"Weighted average: 3\.2%", DER, "calculation", "correct", "Section 5.1 capital stack", "recomputed: 3.5-3.9% with the table's own rates (equity at 8-12%)", "", r"3\.2%"),
     (r"public-trust-financial", r"Weighted average: 3\.2%|30% below-market rents", NONE, "fact or estimate", "correct", "", "", "6.5% market rate uncited; 30% below-market rents not derived"),
