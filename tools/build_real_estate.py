@@ -10,6 +10,7 @@ labelled so in the paper, and the ones that matter are varied.
 import csv, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import charter_model
+import real_estate_ledger as L
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "real-estate-transformation.json"
@@ -19,6 +20,9 @@ RENTS = ROOT / "data" / "pay-in" / "acs-2025-matched-rents.csv"     # Census ACS
 
 SOURCED = {
     "rented_homes": 44_600_000,             # Census, ACS 2019-2023 5-year release
+    "cleveland_vacant_for_sale": 1452,      # Census ACS 2025 1-year, B25004 (margin of error 704)
+    "cleveland_lower_quartile_value": 77_000, # Census ACS 2025 1-year, B25076
+    "rhfs_operating_cost_one_unit_year": 8670, # Census, Rental Housing Finance Survey 2024 infographic, 2023 mean (margin 1,109)
     "capital_needs_year": 3155,             # Abt Associates for HUD, Capital Needs in the Public Housing Program (2010), opened; 2010 dollars
     "renters_moved_last_year_pct": 21.1,    # Census ACS 2025 1-year, B07013: people in rented homes not in the same house a year ago
 }
@@ -50,75 +54,33 @@ LOAN, NET = size(PRICE, PAY)
 DEBT = pmt(LOAN); GRANT = PRICE - LOAN; BUFFER = (RUN + RES + DEBT) * ASSUMED["buffer_months"]
 assert round(LOAN) == SHARED["national_example"]["budget"]["loan"] and round(NET - DEBT) == SHARED["national_example"]["budget"]["left_over"]
 
-def trust(cash=.15, exits=.10, wait=5, refi=True, vac=VAC, run=1.0, repairs_year=0, repair_shock=None, value_drop=0, run_on=None,
-          no_entry=(), growth=0.0, cap=.5, hardship=0.0, years=30):
-    """One home's share of a trust, year by year: cash, loan, reserve, payouts and claims.
-    exits: share of households leaving each year; run_on=(year, share) adds a wave of leavers; no_entry: years with no new households."""
-    living = [1.0] + [0.0] * years            # living[t]: households with t full years of residence, per home
-    credit_year = PAY * CREDIT * 12
-    held = [0.0] * (years + 1)                # credits held by the cohort with t years
-    fund, buffer, loan, age, loan0, queue = 0.0, BUFFER, LOAN, 0, LOAN, []
-    empty = 0.0; rows = []; paid = asked = 0.0; waits = []; short_year = None; written_down = 0.0
-    left_early = left_all = 0.0
-    for y in range(1, years + 1):
-        g = (1 + growth) ** (y - 1)
-        occupied = sum(living)
-        income = PAY * g * 12 * (1 - vac) * occupied
-        cost = (RUN * run * g + RES * g) * 12 + repairs_year + (repair_shock[1] if repair_shock and y == repair_shock[0] else 0)
-        surplus = income - cost - pmt(loan0) * 12
-        age += 12
-        loan = max(0, bal(loan0, age))
-        # the 18-month reserve covers shortfalls in running costs and loan payments only, and is refilled before leavers are paid
-        if surplus < 0:
-            buffer += surplus
-        else:
-            refill = min(surplus, max(0, BUFFER - buffer)); buffer += refill; fund += surplus - refill
-        if buffer < 0 and short_year is None: short_year = y
-        if refi and y in (10, 20):
-            new = min(size(PRICE * g, PAY * g, RUN * run * g, RES * g, vac)[0], PRICE * (1 - value_drop) * g * .8)
-            if new > loan:
-                fund += new - loan; loan0, loan, age = new, new, 0
-        # a year of residence, then leavers
-        held = [0.0] + [h + n * credit_year * g for h, n in zip(held[:-1], living[:-1])]
-        living = [0.0] + living[:-1]
-        rate = exits + (run_on[1] if run_on and y == run_on[0] else 0)
-        due = sum(h * rate for t, h in enumerate(held) if t >= wait) * cash
-        left_early += sum(n * rate for t, n in enumerate(living) if t < wait); left_all += sum(living) * rate
-        held = [h * (1 - rate) for h in held]; gone = sum(living) * rate; living = [n * (1 - rate) for n in living]
-        if hardship:
-            d = sum(h for t, h in enumerate(held) if t >= wait) * .25 * hardship
-            due += d * cash; held = [h * (1 - .25 * hardship) if t >= wait else h for t, h in enumerate(held)]
-        if due: queue.append([y, due]); asked += due
-        pay_now = min(sum(q[1] for q in queue), fund * cap); fund -= pay_now; paid += pay_now
-        while queue and pay_now > 1e-9:
-            take = min(queue[0][1], pay_now); queue[0][1] -= take; pay_now -= take
-            waits.append((y - queue[0][0], take))
-            if queue[0][1] < 1e-9: queue.pop(0)
-        empty += gone
-        if y not in no_entry: living[0] += empty; empty = 0.0
-        value = PRICE * (1 - (value_drop if y >= 5 else 0)) * g
-        owed = sum(q[1] for q in queue); claims = sum(held) * cash
-        before = value + fund + buffer - loan        # a negative reserve is unpaid bills, a debt
-        rows.append({"year": y, "surplus": round(surplus), "fund": round(fund), "reserve": round(buffer), "loan": round(loan), "home": round(value),
-                     "waiting_to_be_paid": round(owed), "residents_claims": round(claims), "net_assets_before_claims": round(before),
-                     "community_stake_after_claims": round(before - owed - claims)})
-    longest = max([w for w, a in waits] + [years - q[0] for q in queue] + [0])
-    return {"break_even_surplus_year_1": rows[0]["surplus"], "paid_of_asked_pct": round(100 * paid / asked) if asked else None,
-            "paid_within_1_year_pct": round(100 * sum(a for w, a in waits if w <= 1) / asked) if asked else None,
-            "longest_wait_years": longest, "still_waiting_year_30": rows[-1]["waiting_to_be_paid"],
-            "reserve_runs_out_year": short_year, "lowest_reserve": min(r["reserve"] for r in rows),
-            "lowest_stake_after_claims": min(r["community_stake_after_claims"] for r in rows),
-            "claims_exceed_assets_year": next((r["year"] for r in rows if r["community_stake_after_claims"] < 0), None),
-            "left_before_wait_pct": round(100 * left_early / left_all), "rows": {str(y): rows[y - 1] for y in (5, 10, 15, 20, 30) if y <= years}}
+SH = dict(price=PRICE, payment=PAY, credit=CREDIT, run=RUN, repairs=RES, vac=VAC, rate=RATE, cover=COVER)
 
-def highest_rate(**kw):
-    """Highest cash value per credit (whole cents) at which every leaver is paid within a year for 30 years."""
-    best = 0
+def best_rate(**kw):
+    """Highest whole-cent value at which every leaver is paid within 12 months for 30 years, with no cut and the reserve intact."""
+    b = 0
     for c in range(1, 61):
-        r = trust(cash=c / 100, **kw)
-        if r["longest_wait_years"] <= 1 and r["still_waiting_year_30"] <= r["rows"]["30"]["fund"] and r["reserve_runs_out_year"] is None and r["claims_exceed_assets_year"] is None: best = c
-        else: break
-    return best
+        r = L.run(**{**SH, **kw, "cents": c / 100})
+        if r["breach"] or r["cut"] > 0 or r["lowest_value"] < c - .01 or r["reserve_gone"]: break
+        b = c
+    return b
+
+def brief(r):
+    return {"paid_within_12_months_pct": r["within_12_months_pct"], "longest_wait_years": r["worst_wait"], "target_missed": r["breach"], "unpaid_at_year_30": round(r["arrears_end"]),
+            "claims_cut": round(r["cut"]), "lowest_published_cents": round(r["lowest_value"], 1), "lowest_reserve": round(r["lowest_reserve"]), "reserve_gone_year": r["reserve_gone"],
+            "leavers_with_nothing_pct": r["nothing_pct"], "average_cash_per_leaver": round(r["paid_total"] / r["leavers"]),
+            "coverage_years_5_10_20_30": [None if r["rows"][k - 1]["coverage_12_months"] is None else round(r["rows"][k - 1]["coverage_12_months"], 2) for k in (5, 10, 20, 30)]}
+
+def bisect(ok, lo, hi, n=22):
+    """Smallest x in [lo, hi] with ok(x); ok must turn from False to True."""
+    if not ok(hi): return None
+    for _ in range(n):
+        m = (lo + hi) / 2
+        if ok(m): hi = m
+        else: lo = m
+    return hi
+
+def pv(amounts, r): return sum(a / (1 + r) ** (k + 1) for k, a in enumerate(amounts))
 
 def annuity(months, r):
     i = r / 12
@@ -188,6 +150,26 @@ def cities():
     rows.sort(key=lambda r: r["price"])
     return rows
 
+def cleveland(c):
+    """Recurring aid a month per home so that the lender's 1.15 test holds and leavers are paid within 12 months with no refinancing."""
+    run0 = c["owner_cost_no_mortgage"] + ASSUMED["routine_repairs_month"] + ASSUMED["management_month"]; full = SOURCED["capital_needs_year"] / 12
+    def need(payment, grant, cents, price=c["price"], repairs=full):
+        loan = price * (1 - grant); debt = pmt(loan) if loan else 0
+        net = payment * (1 - VAC) - run0 - repairs; lender = COVER * debt - net
+        ok = lambda a: not (lambda r: r["breach"] or r["reserve_gone"])(L.run(**{**SH, "price": price, "payment": payment, "run": run0, "repairs": repairs, "loan": loan, "cents": cents, "refi_years": (), "aid": a, "write_down": False}))
+        a = max(0, lender); return round(a if ok(a) else bisect(ok, a, a + 600))
+    base = c["renter_income"] * .3 / 12
+    grid = lambda f: {str(g): {str(round(100 * v)): f(g, v) for v in (0.0001, .07, .15)} for g in (1.0, .75, .5)}
+    reserve = (run0 + full) * 18
+    a15 = need(base, 1.0, .15); each = c["price"] + reserve + pv([a15 * 12] * 30, .03)
+    return {"public_money_per_home_with_aid": round(each), "homes_per_10_million_with_aid": int(10e6 // each), "homes_per_10_million_with_aid_and_25000_rehab": int(10e6 // (each + 25_000)),
+            "payment": round(base), "running": round(run0), "repairs": round(full), "by_grant_and_cents": grid(lambda g, v: need(base, g, v)), "at_90pct_of_3br_rent": grid(lambda g, v: need(.9 * c["rent_3br"], g, v)),
+            "by_income_full_grant": {str(s): {"income": round(c["renter_income"] * s), "payment": round(base * s), **{str(round(100 * v)): need(base * s, 1.0, v) for v in (0.0001, .07, .15)}} for s in (.5, .8, 1.0, 1.25)},
+            "by_repairs_full_grant_15": {str(r): need(base, 1.0, .15, repairs=r) for r in (40, 150, round(full))},
+            "by_price_grant_75_15": {str(p): need(base, .75, .15, price=p) for p in (77_000, 122_600, 145_000)},
+            "pv_30_years_of_100_a_month_at_3pct": round(pv([1200] * 30, .03)), "opening_reserve": round(reserve), "homes_per_10_million_full_grant": int(10e6 // (c["price"] + reserve)),
+            "vacant_homes_for_sale": SOURCED["cleveland_vacant_for_sale"], "lower_quartile_value": SOURCED["cleveland_lower_quartile_value"]}
+
 def main():
     A, S = ASSUMED, SOURCED
     m = A["months"]
@@ -195,23 +177,77 @@ def main():
     credits = [lo * m, hi * m]
     bonus = (5 * 1 + 5 * 1.5 + 10 * 2) / 20
     month_credit = PAY * CREDIT
-    cash_cents = (NET - DEBT) / month_credit * 100
+    cash_cents = (NET - DEBT) / (month_credit * (1 - VAC)) * 100   # credits are recorded on payments received
 
-    stress = {"base": {}, "no refinancing": {"refi": False}, "payout cap 25% of the fund a year": {"cap": .25}, "no payout cap": {"cap": 1.0},
-              "5% leave a year": {"exits": .05}, "20% leave a year": {"exits": .20}, "no waiting period": {"wait": 0},
-              "5% of households draw a quarter of their credits each year": {"hardship": .05},
-              "a third leave at once in year 8": {"run_on": (8, .33)}, "no new households in years 8 and 9": {"no_entry": (8, 9)},
-              "vacancy and missed payments 10%": {"vac": .10}, "running costs 10% higher": {"run": 1.1},
-              "a $10,000 repair in year 8": {"repair_shock": (8, 10_000)},
-              "big repairs at the public housing rate ($3,155 a year)": {"repairs_year": S["capital_needs_year"] - RES * 12},
-              "home values 20% lower from year 5": {"value_drop": .2},
-              "all together: values down 20%, 10% vacancy, a third leave in year 8, none enter in years 8 and 9, no refinancing":
-                  {"value_drop": .2, "vac": .10, "run_on": (8, .33), "no_entry": (8, 9), "refi": False},
-              "payments, costs and home values all rise 2.5% a year": {"growth": .025}}
-    tests = {c: {k: trust(cash=v, **kw) for k, kw in stress.items()} for c, v in (("at_15_cents", .15), ("at_40_cents", .40))}
-    tests["at_7_cents"] = {k: trust(cash=.07, **stress[k]) for k in ("base", "no refinancing", "20% leave a year")}
+    run = lambda **kw: L.run(**{**SH, **kw})
+    mild = {y: dict(income=.9, vac=.10, exits=.15) for y in (6, 7, 8)}; mild[10] = dict(no_refi=True)
+    severe = {y: dict(income=.8, vac=.12, exits=.20, no_entry=y in (6, 7)) for y in (6, 7, 8, 9)}; severe[10] = severe[20] = dict(no_refi=True)
+    full = S["capital_needs_year"] / 12
+    stress = {"base": {}, "no refinancing": dict(refi_years=()), "lender values the home at an 8% return": dict(cap_rate=.08), "lender values the home at a 9% return": dict(cap_rate=.09),
+              "20% leave a year": dict(exits=.20), "21% leave a year in the first three years, then 8%": dict(early_exits=.21, exits=.08),
+              "a third leave at once in year 8": dict(shocks={8: dict(wave=1 / 3)}), "5% of households draw hardship cash each year": dict(hardship=.05),
+              "vacancy and missed payments 10%": dict(vac=.10), "running costs 10% higher": dict(extra_cost=RUN * .1),
+              "repairs budgeted at $263 a month from the start": dict(repairs=full), "the same, with no refinancing": dict(repairs=full, refi_years=()),
+              "repairs cost $263 a month, budgeted at $40": dict(extra_cost=full - RES),
+              "linked downturn: incomes -10%, vacancy 10%, 15% leave in years 6-8, no refinancing in year 10": dict(shocks=mild),
+              "deep downturn: incomes -20%, vacancy 12%, 20% leave in years 6-9, none enter in years 6-7, no refinancing": dict(shocks=severe),
+              "payments and costs rise 2.5% a year": dict(grow_pay=.025, grow_cost=.025, grow_price=.025), "payments rise 1.5%, costs 2.5%": dict(grow_pay=.015, grow_cost=.025, grow_price=.015),
+              "payments rise 2.5%, costs 3.5%": dict(grow_pay=.025, grow_cost=.035, grow_price=.025)}
+    tests = {n: {k: brief(run(cents=v, **kw)) for k, kw in stress.items()} for n, v in (("at_15_cents", .15), ("at_7_cents", .07), ("at_40_cents", .40))}
 
-    gr = highest_rate(growth=.025, refi=False) / 100
+    # reverse stress test: the yearly cash shortfall the trust can carry before the 12-month target is missed
+    def room(cents, **kw):
+        x = bisect(lambda gain: not (lambda r: r["breach"] or r["reserve_gone"] or r["cut"] > 0)(run(cents=cents, extra_cost=-gain, **kw)), -120, 400)
+        return None if x is None else round(-x)
+    reverse = {f"{round(100 * c)} cents, {'refinancing' if rf else 'no refinancing'}": {w: room(c, refi_years=(10, 20) if rf else (), **({"shocks": {8: dict(wave=v)}} if v else {}))
+               for w, v in (("no wave", 0), ("15% extra leave in year 8", .15), ("a third leave in year 8", 1 / 3))} for c in (.07, .15) for rf in (True, False)}
+    rates = {"refinancing": best_rate(), "no_refinancing": best_rate(refi_years=()), "no_refinancing_no_wait": best_rate(refi_years=(), wait=0), "no_refinancing_two_year_wait": best_rate(refi_years=(), wait=2),
+             "no_refinancing_3_cents_protected": best_rate(refi_years=(), protected=.03), "no_refinancing_5_cents_protected": best_rate(refi_years=(), protected=.05),
+             "full_repairs_refinancing": best_rate(repairs=full), "full_repairs_no_refinancing": best_rate(repairs=full, refi_years=()),
+             "growth_2.5pct_no_refinancing": best_rate(grow_pay=.025, grow_cost=.025, grow_price=.025, refi_years=()), "growth_2.5pct_costs_3.5pct_no_refinancing": best_rate(grow_pay=.025, grow_cost=.035, grow_price=.025, refi_years=()),
+             "growth_2.5pct_costs_10pct_higher_no_refinancing": best_rate(grow_pay=.025, grow_cost=.025, grow_price=.025, refi_years=(), extra_cost=RUN * .1)}
+
+    # the published ledger, per home
+    ledger = run(cents=.15)
+    keys = [k for k in ledger["rows"][0] if k != "coverage_12_months"]
+    text = "\n".join([",".join(keys)] + [",".join(str(round(r[k], 1)) for k in keys) for r in ledger["rows"]]) + "\n"
+    path = ROOT / "data" / "real-estate-ledger.csv"
+    if "--check" in sys.argv:
+        if path.read_text() != text: sys.exit("out of date: data/real-estate-ledger.csv")
+    else: path.write_text(text)
+    pick = lambda r: {str(y): {k: (None if v is None else round(v, 2 if k.startswith("cov") else 0)) for k, v in r["rows"][y - 1].items()} for y in (1, 5, 10, 20, 30)}
+
+    # what a household leaves with, by time in the home and rule (payment never missed)
+    yearly = PAY * CREDIT * 12
+    def leaves(years, cents, wait, protected=0): return round(years * yearly * (protected + (max(0, cents - protected) if years >= wait else 0)))
+    vest = {n: {"cents": c, **{f"year_{y}": leaves(y, c / 100, w, p) for y in (2, 4, 6, 10, 20)}} for n, c, w, p in (
+        ("five-year wait", rates["no_refinancing"], 5, 0), ("two-year wait", rates["no_refinancing_two_year_wait"], 2, 0), ("no wait", rates["no_refinancing_no_wait"], 0, 0),
+        ("3 cents protected, five-year wait for the rest", rates["no_refinancing_3_cents_protected"], 5, .03))}
+    residents = {"A_leaves_after_4_years": {"credits": round(4 * yearly), "recorded_at_15": leaves(4, .15, 0), "cash_under_baseline": 0, "cash_with_3_cents_protected": leaves(4, .03, 0, .03), "if_move_was_involuntary": leaves(4, .15, 0)},
+                 "B_moves_trust_after_6_years": {"credits": round(6 * yearly), "claim_at_15": leaves(6, .15, 5), "after_value_falls_to_12": leaves(6, .12, 5)}}
+    by_income = {str(i): {"payment": round(i * .3 / 12), "claim_after_10_years_at_15": round(i * .3 * CREDIT * 10 * .15)} for i in (35_000, 57_048, 80_000)}
+
+    # equal total public cost, 30 years, 3% discount rate
+    surplus_rate = (NET - DEBT) / (month_credit * (1 - VAC))
+    aid15 = bisect(lambda a: not (lambda r: r["breach"] or r["cut"] > 0)(run(cents=.15, refi_years=(), aid=a, loan=LOAN)), 0, 300)
+    def option(r, aid=0):
+        e = r["rows"][-1]; kept = PRICE + e["operating_reserve"] + e["payout_fund"] + e["repair_reserve"] - e["loan"] - e["current_vested_claims"] - e["current_unvested_claims"] - e["queued_claims"] - e["protected_savings"]
+        put_in = GRANT + r["opening_reserve"] + pv([aid * 12] * 30, .03); net = put_in - kept / 1.03 ** 30
+        return {"public_money_put_in": round(put_in), "kept_at_year_30": round(kept), "net_cost_per_household_year": round(net / (30 * (1 - VAC))), "average_cash_per_leaver": round(r["paid_total"] / r["leavers"]),
+                "leavers_with_nothing_pct": r["nothing_pct"], "paid_within_12_months_pct": r["within_12_months_pct"] if r["within_12_months_pct"] is not None else 100}
+    sav = lambda a: run(cents=surplus_rate + a / (month_credit * (1 - VAC)), protected=surplus_rate + a / (month_credit * (1 - VAC)), wait=0, refi_years=(), aid=a, loan=LOAN)
+    equal = {"rental_surplus_saved": option(sav(0)), "pth_7_cents": option(run(cents=.07, refi_years=())), "pth_15_cents_refinancing": option(run(cents=.15)),
+             "pth_15_cents_with_aid": {"aid_a_month": round(aid15), **option(run(cents=.15, refi_years=(), aid=aid15, loan=LOAN), aid15)}, "rental_saved_same_aid": {"aid_a_month": round(aid15), **option(sav(aid15), aid15)},
+             "rental_saved_same_net_cost_as_15_with_aid": None, "surplus_cents": round(100 * surplus_rate, 1), "voucher_cost_per_household_year": SHARED["voucher"]["cost_per_household_year"]}
+
+    target = equal["pth_15_cents_with_aid"]["net_cost_per_household_year"]
+    same = bisect(lambda a: option(sav(a), a)["net_cost_per_household_year"] >= target, 0, 200)
+    equal["rental_saved_same_net_cost_as_15_with_aid"] = {"aid_a_month": round(same), **option(sav(same), same)}
+
+    savings_rate = surplus_rate + same / (month_credit * (1 - VAC))
+    equal["same_cost_by_years_stayed"] = {"rental_cents_from_day_one": round(100 * savings_rate, 1), **{f"rental_{y}": leaves(y, savings_rate, 0) for y in (2, 4, 6, 10, 20)}, **{f"pth_15_{y}": leaves(y, .15, 5) for y in (2, 4, 6, 10, 20)}}
+
+    gr = rates["growth_2.5pct_no_refinancing"] / 100
     grown = sum(month_credit * 12 * 1.025 ** k for k in range(20))
     growth_value = {"cents": round(100 * gr), "credits": round(grown), "cash_then": round(grown * gr), "cash_in_todays_dollars": round(grown * gr / 1.025 ** 20)}
 
@@ -252,12 +288,10 @@ def main():
                     "bonus_cents_per_credit_if_money_unchanged": round(15 / bonus, 1)},
         "seventy_thousand": {"payment_at_40_cents": round(70000 / .40 / m / .75), "payment_at_15_cents": round(70000 / .15 / m / .75)},
         "old_draft_example": {"payment_1121_75pct_20y_at_40": round(1121 * .75 * 240 * .4)},
-        "trust_model": {"highest_rate_paid_within_a_year": {"base": highest_rate(), "no_refinancing": highest_rate(refi=False),
-                            "no_refinancing_5pct_exits": highest_rate(refi=False, exits=.05), "no_refinancing_20pct_exits": highest_rate(refi=False, exits=.20), "no_waiting_period_no_refinancing": highest_rate(refi=False, wait=0),
-                            "growth_2.5pct": highest_rate(growth=.025), "growth_2.5pct_no_refinancing": highest_rate(growth=.025, refi=False),
-                            "growth_2.5pct_no_refinancing_costs_10pct_higher": highest_rate(growth=.025, refi=False, run=1.1),
-                            "growth_2.5pct_no_refinancing_10pct_vacancy": highest_rate(growth=.025, refi=False, vac=.10)},
-                        "growth_case_20_years": growth_value, **tests},
+        "ledger_at_15_cents": pick(ledger), "ledger_no_refinancing": pick(run(cents=.15, refi_years=())), "stress": tests, "reverse_stress_room_a_month": reverse, "highest_rate": rates, "growth_case_20_years": growth_value,
+        "vesting": vest, "worked_residents": residents, "by_income": by_income, "equal_public_cost": equal,
+        "restricted_value": {"at_7.2pct": round(NET * 12 / .072), "at_8pct": round(NET * 12 / .08), "at_9pct": round(NET * 12 / .09), "sale_to_next_trust_loan_supported": round(LOAN)},
+        "cleveland_break_even": cleveland(by["Cleveland city, Ohio"]),
         "left_before_five_years_pct": {"10pct_exits": round(100 * (1 - .9 ** 5)), "at_renter_mobility": round(100 * (1 - (1 - S["renters_moved_last_year_pct"] / 100) ** 5))},
         "pilot_market": {"cleveland": cle, "household_at_30pct_of_income": compare(cle, cle["at_30pct_of_income"]["payment"]),
                          "household_at_90pct_of_3br_rent": compare(cle, .9 * cle["rent_3br"]),
@@ -270,6 +304,7 @@ def main():
         "national_local_style_budget": round(703 + ASSUMED["routine_repairs_month"] + ASSUMED["management_month"] + S["capital_needs_year"] / 12),
         "national_median_1406": [{"payment": p, "rent_less": round((1406 - p) * m), "cash_at_15": round(p * s * m * .15), "gain": round((1406 - p) * m + p * s * m * .15)}
                                  for p, s in zip(A["payment"], A["credit_share"])],
+        "pilot_detectable_gap_points_adjusted": {str(n): round(100 * 2.8 * (2 * .8 * .2 * (1 + (50 * .85 - 1) * .02) / (n * .85)) ** .5 / .8) for n in (50, 100, 400)},
         "pilot_detectable_gap_points": {str(n): round(100 * 2.8 * (2 * .8 * .2 / n) ** .5) for n in (50, 100, 400)},
         "start_reserve_40_60_homes": [round(BUFFER * n) for n in (40, 60)],
         "hardship_draw_example": {"credits": 90000, "quarter": 22500, "cash_at_15": 3375},

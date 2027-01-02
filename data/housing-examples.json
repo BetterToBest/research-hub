@@ -150,6 +150,70 @@
    "interest_saved": 390052
   }
  ],
+ "earn_in_months_to_milestone": {
+  "milestones_credits": [
+   100,
+   500,
+   1000,
+   2000
+  ],
+  "rows": [
+   {
+    "credits_per_month": 25,
+    "months": [
+     4.0,
+     20.0,
+     40.0,
+     80.0
+    ]
+   },
+   {
+    "credits_per_month": 50,
+    "months": [
+     2.0,
+     10.0,
+     20.0,
+     40.0
+    ]
+   },
+   {
+    "credits_per_month": 100,
+    "months": [
+     1.0,
+     5.0,
+     10.0,
+     20.0
+    ]
+   },
+   {
+    "credits_per_month": 300,
+    "months": [
+     0.3,
+     1.7,
+     3.3,
+     6.7
+    ]
+   },
+   {
+    "credits_per_month": 500,
+    "months": [
+     0.2,
+     1.0,
+     2.0,
+     4.0
+    ]
+   },
+   {
+    "credits_per_month": 1000,
+    "months": [
+     0.1,
+     0.5,
+     1.0,
+     2.0
+    ]
+   }
+  ]
+ },
  "refinance_all_into_one_loan": {
   "3%": {
    "no_extra": {

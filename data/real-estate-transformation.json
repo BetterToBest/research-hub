@@ -1,6 +1,9 @@
 {
  "sourced": {
   "rented_homes": 44600000,
+  "cleveland_vacant_for_sale": 1452,
+  "cleveland_lower_quartile_value": 77000,
+  "rhfs_operating_cost_one_unit_year": 8670,
   "capital_needs_year": 3155,
   "renters_moved_last_year_pct": 21.1
  },
@@ -40,7 +43,7 @@
   "start_reserve": 23052,
   "start_reserve_50_homes": 1152599,
   "public_money_with_start_reserve": 75153,
-  "surplus_cents_per_credit": 6.9,
+  "surplus_cents_per_credit": 7.3,
   "credits_10_20": [
    128358,
    256716
@@ -95,2768 +98,1523 @@
  "old_draft_example": {
   "payment_1121_75pct_20y_at_40": 80712
  },
- "trust_model": {
-  "highest_rate_paid_within_a_year": {
-   "base": 19,
-   "no_refinancing": 11,
-   "no_refinancing_5pct_exits": 14,
-   "no_refinancing_20pct_exits": 11,
-   "no_waiting_period_no_refinancing": 9,
-   "growth_2.5pct": 42,
-   "growth_2.5pct_no_refinancing": 36,
-   "growth_2.5pct_no_refinancing_costs_10pct_higher": 18,
-   "growth_2.5pct_no_refinancing_10pct_vacancy": 19
+ "ledger_at_15_cents": {
+  "1": {
+   "year": 1,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 0.0,
+   "paid_to_leavers": 0.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 891.0,
+   "repair_reserve": 480.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 72187.0,
+   "current_vested_claims": 0.0,
+   "current_unvested_claims": 1646.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 45432.0,
+   "coverage_12_months": null
   },
-  "growth_case_20_years": {
-   "cents": 36,
-   "credits": 327886,
-   "cash_then": 118039,
-   "cash_in_todays_dollars": 72036
+  "5": {
+   "year": 5,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 600.0,
+   "paid_to_leavers": 600.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 3853.0,
+   "repair_reserve": 2400.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 68766.0,
+   "current_vested_claims": 5400.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 48641.0,
+   "coverage_12_months": 3.28
   },
+  "10": {
+   "year": 10,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 8593.0,
+   "refinancing_fee": 1458.0,
+   "new_claims": 1042.0,
+   "paid_to_leavers": 1042.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 12481.0,
+   "repair_reserve": 0.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 72899.0,
+   "current_vested_claims": 9381.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 46754.0,
+   "coverage_12_months": 6.33
+  },
+  "20": {
+   "year": 20,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 8593.0,
+   "refinancing_fee": 1458.0,
+   "new_claims": 1458.0,
+   "paid_to_leavers": 1458.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 16919.0,
+   "repair_reserve": 0.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 72899.0,
+   "current_vested_claims": 13120.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 47453.0,
+   "coverage_12_months": 6.22
+  },
+  "30": {
+   "year": 30,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 1603.0,
+   "paid_to_leavers": 1603.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 10328.0,
+   "repair_reserve": 0.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 62848.0,
+   "current_vested_claims": 14423.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 49611.0,
+   "coverage_12_months": 3.47
+  }
+ },
+ "ledger_no_refinancing": {
+  "1": {
+   "year": 1,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 0.0,
+   "paid_to_leavers": 0.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 891.0,
+   "repair_reserve": 480.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 72187.0,
+   "current_vested_claims": 0.0,
+   "current_unvested_claims": 1646.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 45432.0,
+   "coverage_12_months": null
+  },
+  "5": {
+   "year": 5,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 600.0,
+   "paid_to_leavers": 600.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 3853.0,
+   "repair_reserve": 2400.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 68766.0,
+   "current_vested_claims": 5400.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 48641.0,
+   "coverage_12_months": 3.28
+  },
+  "10": {
+   "year": 10,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 1042.0,
+   "paid_to_leavers": 1042.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 3887.0,
+   "repair_reserve": 0.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 62848.0,
+   "current_vested_claims": 9381.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 48212.0,
+   "coverage_12_months": 1.97
+  },
+  "20": {
+   "year": 20,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 1458.0,
+   "paid_to_leavers": 950.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 950.0,
+   "repair_reserve": 0.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 42242.0,
+   "current_vested_claims": 13120.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 1218.0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 60924.0,
+   "coverage_12_months": 0.18
+  },
+  "30": {
+   "year": 30,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 1603.0,
+   "paid_to_leavers": 891.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 891.0,
+   "repair_reserve": 0.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 0.0,
+   "current_vested_claims": 14423.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 7750.0,
+   "queued_over_12_months": 6147.0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 95272.0,
+   "coverage_12_months": 0.05
+  }
+ },
+ "stress": {
   "at_15_cents": {
    "base": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
+    "paid_within_12_months_pct": 100,
     "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
     "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 75023,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 3822,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 83108,
-      "community_stake_after_claims": 76012
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 13674,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 11286,
-      "net_assets_before_claims": 88827,
-      "community_stake_after_claims": 77541
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 11759,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 13761,
-      "net_assets_before_claims": 91046,
-      "community_stake_after_claims": 77285
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 18883,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 15222,
-      "net_assets_before_claims": 94036,
-      "community_stake_after_claims": 78814
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 11477,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 16594,
-      "net_assets_before_claims": 96681,
-      "community_stake_after_claims": 80087
-     }
-    }
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 11193,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     6.33,
+     6.22,
+     3.47
+    ]
    },
    "no refinancing": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 73,
-    "paid_within_1_year_pct": 49,
+    "paid_within_12_months_pct": 55,
+    "longest_wait_years": 5,
+    "target_missed": true,
+    "unpaid_at_year_30": 7750,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 8610,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     1.97,
+     0.18,
+     0.05
+    ]
+   },
+   "lender values the home at an 8% return": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 11193,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     4.04,
+     5.74,
+     4.29
+    ]
+   },
+   "lender values the home at a 9% return": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 1,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 11193,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     1.97,
+     6.24,
+     6.82
+    ]
+   },
+   "20% leave a year": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 65,
+    "average_cash_per_leaver": 5346,
+    "coverage_years_5_10_20_30": [
+     2.58,
+     5.58,
+     6.91,
+     4.94
+    ]
+   },
+   "21% leave a year in the first three years, then 8%": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 66,
+    "average_cash_per_leaver": 7252,
+    "coverage_years_5_10_20_30": [
+     5.71,
+     9.15,
+     8.78,
+     5.85
+    ]
+   },
+   "a third leave at once in year 8": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 1,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 45,
+    "average_cash_per_leaver": 9910,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     8.25,
+     6.67,
+     3.73
+    ]
+   },
+   "5% of households draw hardship cash each year": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 11740,
+    "coverage_years_5_10_20_30": [
+     3.18,
+     6.39,
+     6.31,
+     3.26
+    ]
+   },
+   "vacancy and missed payments 10%": {
+    "paid_within_12_months_pct": 30,
+    "longest_wait_years": 14,
+    "target_missed": true,
+    "unpaid_at_year_30": 3864,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 9316,
+    "coverage_years_5_10_20_30": [
+     0.04,
+     0.0,
+     0.67,
+     0.07
+    ]
+   },
+   "running costs 10% higher": {
+    "paid_within_12_months_pct": 0,
+    "longest_wait_years": 25,
+    "target_missed": true,
+    "unpaid_at_year_30": 33580,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 22923,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 0,
+    "coverage_years_5_10_20_30": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "repairs budgeted at $263 a month from the start": {
+    "paid_within_12_months_pct": 69,
+    "longest_wait_years": 5,
+    "target_missed": true,
+    "unpaid_at_year_30": 6401,
+    "claims_cut": 1016,
+    "lowest_published_cents": 12.9,
+    "lowest_reserve": 23575,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 8721,
+    "coverage_years_5_10_20_30": [
+     1.79,
+     2.85,
+     1.18,
+     0.04
+    ]
+   },
+   "the same, with no refinancing": {
+    "paid_within_12_months_pct": 19,
+    "longest_wait_years": 12,
+    "target_missed": true,
+    "unpaid_at_year_30": 17868,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23575,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5237,
+    "coverage_years_5_10_20_30": [
+     1.79,
+     0.28,
+     0.03,
+     0.01
+    ]
+   },
+   "repairs cost $263 a month, budgeted at $40": {
+    "paid_within_12_months_pct": 0,
+    "longest_wait_years": 16,
+    "target_missed": true,
+    "unpaid_at_year_30": 8749,
+    "claims_cut": 4096,
+    "lowest_published_cents": 0.0,
+    "lowest_reserve": -30477,
+    "reserve_gone_year": 13,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 0,
+    "coverage_years_5_10_20_30": [
+     null,
+     null,
+     0.0,
+     0.0
+    ]
+   },
+   "linked downturn: incomes -10%, vacancy 10%, 15% leave in years 6-8, no refinancing in year 10": {
+    "paid_within_12_months_pct": 68,
     "longest_wait_years": 6,
-    "still_waiting_year_30": 9517,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 75023,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 3822,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 83108,
-      "community_stake_after_claims": 76012
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 3623,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 11286,
-      "net_assets_before_claims": 88827,
-      "community_stake_after_claims": 77541
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 1708,
-      "reserve": 23052,
-      "loan": 54374,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 13761,
-      "net_assets_before_claims": 95386,
-      "community_stake_after_claims": 81625
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 916,
-      "reserve": 23052,
-      "loan": 42242,
-      "home": 125000,
-      "waiting_to_be_paid": 2136,
-      "residents_claims": 15222,
-      "net_assets_before_claims": 106726,
-      "community_stake_after_claims": 89368
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 891,
-      "reserve": 23052,
-      "loan": 0,
-      "home": 125000,
-      "waiting_to_be_paid": 9517,
-      "residents_claims": 16594,
-      "net_assets_before_claims": 148943,
-      "community_stake_after_claims": 122832
-     }
-    }
+    "target_missed": true,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 18536,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 44,
+    "average_cash_per_leaver": 10365,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     0.05,
+     8.54,
+     5.46
+    ]
    },
-   "payout cap 25% of the fund a year": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
+   "deep downturn: incomes -20%, vacancy 12%, 20% leave in years 6-9, none enter in years 6-7, no refinancing": {
+    "paid_within_12_months_pct": 13,
+    "longest_wait_years": 22,
+    "target_missed": true,
+    "unpaid_at_year_30": 26421,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 3027,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 45,
+    "average_cash_per_leaver": 1354,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     0.03,
+     0.0,
+     0.0
+    ]
+   },
+   "payments and costs rise 2.5% a year": {
+    "paid_within_12_months_pct": 100,
     "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
     "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 75023,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 3822,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 83108,
-      "community_stake_after_claims": 76012
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 13674,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 11286,
-      "net_assets_before_claims": 88827,
-      "community_stake_after_claims": 77541
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 11759,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 13761,
-      "net_assets_before_claims": 91046,
-      "community_stake_after_claims": 77285
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 18883,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 15222,
-      "net_assets_before_claims": 94036,
-      "community_stake_after_claims": 78814
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 11477,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 16594,
-      "net_assets_before_claims": 96681,
-      "community_stake_after_claims": 80087
-     }
-    }
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 15250,
+    "coverage_years_5_10_20_30": [
+     4.5,
+     16.95,
+     21.76,
+     17.31
+    ]
    },
-   "no payout cap": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
+   "payments rise 1.5%, costs 2.5%": {
+    "paid_within_12_months_pct": 85,
+    "longest_wait_years": 2,
+    "target_missed": true,
+    "unpaid_at_year_30": 4179,
+    "claims_cut": 1499,
+    "lowest_published_cents": 11.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 11540,
+    "coverage_years_5_10_20_30": [
+     3.21,
+     5.69,
+     3.01,
+     0.03
+    ]
+   },
+   "payments rise 2.5%, costs 3.5%": {
+    "paid_within_12_months_pct": 100,
     "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
     "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 75023,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 3822,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 83108,
-      "community_stake_after_claims": 76012
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 13674,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 11286,
-      "net_assets_before_claims": 88827,
-      "community_stake_after_claims": 77541
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 11759,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 13761,
-      "net_assets_before_claims": 91046,
-      "community_stake_after_claims": 77285
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 18883,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 15222,
-      "net_assets_before_claims": 94036,
-      "community_stake_after_claims": 78814
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 11477,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 16594,
-      "net_assets_before_claims": 96681,
-      "community_stake_after_claims": 80087
-     }
-    }
-   },
-   "5% leave a year": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
-    "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 74845,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 29,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 4061,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 8276,
-      "net_assets_before_claims": 83347,
-      "community_stake_after_claims": 75072
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 15561,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 14679,
-      "net_assets_before_claims": 90713,
-      "community_stake_after_claims": 76034
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 15560,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 19634,
-      "net_assets_before_claims": 94846,
-      "community_stake_after_claims": 75212
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 24489,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 23468,
-      "net_assets_before_claims": 99642,
-      "community_stake_after_claims": 76174
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 19840,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 28730,
-      "net_assets_before_claims": 105044,
-      "community_stake_after_claims": 76314
-     }
-    }
-   },
-   "20% leave a year": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
-    "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 75216,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 65,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 3665,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 5178,
-      "net_assets_before_claims": 82951,
-      "community_stake_after_claims": 77773
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 12769,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 6875,
-      "net_assets_before_claims": 87921,
-      "community_stake_after_claims": 81047
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 10681,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7431,
-      "net_assets_before_claims": 89967,
-      "community_stake_after_claims": 82536
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 18270,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7613,
-      "net_assets_before_claims": 93423,
-      "community_stake_after_claims": 85810
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 13061,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7692,
-      "net_assets_before_claims": 98265,
-      "community_stake_after_claims": 90573
-     }
-    }
-   },
-   "no waiting period": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
-    "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 73508,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 0,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 1923,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 81209,
-      "community_stake_after_claims": 74113
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 10991,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 11286,
-      "net_assets_before_claims": 86144,
-      "community_stake_after_claims": 74857
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 8292,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 13761,
-      "net_assets_before_claims": 87578,
-      "community_stake_after_claims": 73817
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 14631,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 15222,
-      "net_assets_before_claims": 89784,
-      "community_stake_after_claims": 74562
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 5657,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 16594,
-      "net_assets_before_claims": 90861,
-      "community_stake_after_claims": 74267
-     }
-    }
-   },
-   "5% of households draw a quarter of their credits each year": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
-    "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 75023,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 3751,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7025,
-      "net_assets_before_claims": 83037,
-      "community_stake_after_claims": 76012
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 13207,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 10818,
-      "net_assets_before_claims": 88359,
-      "community_stake_after_claims": 77541
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 10921,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 12922,
-      "net_assets_before_claims": 90207,
-      "community_stake_after_claims": 77285
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 17749,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 14088,
-      "net_assets_before_claims": 92902,
-      "community_stake_after_claims": 78814
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 9976,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 15094,
-      "net_assets_before_claims": 95181,
-      "community_stake_after_claims": 80087
-     }
-    }
-   },
-   "a third leave at once in year 8": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
-    "longest_wait_years": 1,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 75023,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 45,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 3822,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 83108,
-      "community_stake_after_claims": 76012
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 11351,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 8355,
-      "net_assets_before_claims": 86503,
-      "community_stake_after_claims": 78148
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 10955,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 12030,
-      "net_assets_before_claims": 90241,
-      "community_stake_after_claims": 78211
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 18787,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 14200,
-      "net_assets_before_claims": 93940,
-      "community_stake_after_claims": 79740
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 12047,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 16237,
-      "net_assets_before_claims": 97251,
-      "community_stake_after_claims": 81013
-     }
-    }
-   },
-   "no new households in years 8 and 9": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
-    "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 20118,
-    "lowest_stake_after_claims": 72909,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 3822,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 83108,
-      "community_stake_after_claims": 76012
-     },
-     "10": {
-      "year": 10,
-      "surplus": -2198,
-      "fund": 11893,
-      "reserve": 20118,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 10801,
-      "net_assets_before_claims": 84112,
-      "community_stake_after_claims": 73311
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 7271,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 13474,
-      "net_assets_before_claims": 86557,
-      "community_stake_after_claims": 73083
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 14512,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 15052,
-      "net_assets_before_claims": 89664,
-      "community_stake_after_claims": 74612
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 7216,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 16535,
-      "net_assets_before_claims": 92420,
-      "community_stake_after_claims": 75885
-     }
-    }
-   },
-   "vacancy and missed payments 10%": {
-    "break_even_surplus_year_1": 35,
-    "paid_of_asked_pct": 70,
-    "paid_within_1_year_pct": 0,
-    "longest_wait_years": 8,
-    "still_waiting_year_30": 10491,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 66421,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 35,
-      "fund": 87,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 544,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 79373,
-      "community_stake_after_claims": 71733
-     },
-     "10": {
-      "year": 10,
-      "surplus": 35,
-      "fund": 495,
-      "reserve": 23052,
-      "loan": 63764,
-      "home": 125000,
-      "waiting_to_be_paid": 4513,
-      "residents_claims": 11286,
-      "net_assets_before_claims": 84783,
-      "community_stake_after_claims": 68984
-     },
-     "15": {
-      "year": 15,
-      "surplus": 779,
-      "fund": 770,
-      "reserve": 23052,
-      "loan": 60149,
-      "home": 125000,
-      "waiting_to_be_paid": 7261,
-      "residents_claims": 13761,
-      "net_assets_before_claims": 88673,
-      "community_stake_after_claims": 67652
-     },
-     "20": {
-      "year": 20,
-      "surplus": 779,
-      "fund": 5175,
-      "reserve": 23052,
-      "loan": 63764,
-      "home": 125000,
-      "waiting_to_be_paid": 6360,
-      "residents_claims": 15222,
-      "net_assets_before_claims": 89463,
-      "community_stake_after_claims": 67881
-     },
-     "30": {
-      "year": 30,
-      "surplus": 779,
-      "fund": 783,
-      "reserve": 23052,
-      "loan": 54972,
-      "home": 125000,
-      "waiting_to_be_paid": 10491,
-      "residents_claims": 16594,
-      "net_assets_before_claims": 93863,
-      "community_stake_after_claims": 66778
-     }
-    }
-   },
-   "running costs 10% higher": {
-    "break_even_surplus_year_1": -4,
-    "paid_of_asked_pct": 68,
-    "paid_within_1_year_pct": 0,
-    "longest_wait_years": 8,
-    "still_waiting_year_30": 11458,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23009,
-    "lowest_stake_after_claims": 65847,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": -4,
-      "fund": 0,
-      "reserve": 23030,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 632,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 79265,
-      "community_stake_after_claims": 71537
-     },
-     "10": {
-      "year": 10,
-      "surplus": -4,
-      "fund": 248,
-      "reserve": 23009,
-      "loan": 63345,
-      "home": 125000,
-      "waiting_to_be_paid": 5036,
-      "residents_claims": 11286,
-      "net_assets_before_claims": 84913,
-      "community_stake_after_claims": 68591
-     },
-     "15": {
-      "year": 15,
-      "surplus": 774,
-      "fund": 756,
-      "reserve": 23052,
-      "loan": 59753,
-      "home": 125000,
-      "waiting_to_be_paid": 8085,
-      "residents_claims": 13761,
-      "net_assets_before_claims": 89055,
-      "community_stake_after_claims": 67210
-     },
-     "20": {
-      "year": 20,
-      "surplus": 774,
-      "fund": 5140,
-      "reserve": 23052,
-      "loan": 63345,
-      "home": 125000,
-      "waiting_to_be_paid": 7247,
-      "residents_claims": 15222,
-      "net_assets_before_claims": 89848,
-      "community_stake_after_claims": 67379
-     },
-     "30": {
-      "year": 30,
-      "surplus": 774,
-      "fund": 778,
-      "reserve": 23052,
-      "loan": 54611,
-      "home": 125000,
-      "waiting_to_be_paid": 11458,
-      "residents_claims": 16594,
-      "net_assets_before_claims": 94220,
-      "community_stake_after_claims": 66167
-     }
-    }
-   },
-   "a $10,000 repair in year 8": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
-    "longest_wait_years": 1,
-    "still_waiting_year_30": 105,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 13943,
-    "lowest_stake_after_claims": 66672,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 3822,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 83108,
-      "community_stake_after_claims": 76012
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 11002,
-      "reserve": 15724,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 11286,
-      "net_assets_before_claims": 78827,
-      "community_stake_after_claims": 67541
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 4634,
-      "reserve": 20178,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 13761,
-      "net_assets_before_claims": 81046,
-      "community_stake_after_claims": 67285
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 8883,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 15222,
-      "net_assets_before_claims": 84036,
-      "community_stake_after_claims": 68814
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 1582,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 105,
-      "residents_claims": 16594,
-      "net_assets_before_claims": 86786,
-      "community_stake_after_claims": 70087
-     }
-    }
-   },
-   "big repairs at the public housing rate ($3,155 a year)": {
-    "break_even_surplus_year_1": -1784,
-    "paid_of_asked_pct": 57,
-    "paid_within_1_year_pct": 19,
-    "longest_wait_years": 9,
-    "still_waiting_year_30": 15249,
-    "reserve_runs_out_year": 13,
-    "lowest_reserve": -30477,
-    "lowest_stake_after_claims": -163,
-    "claims_exceed_assets_year": 30,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": -1784,
-      "fund": 0,
-      "reserve": 14130,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 632,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 70365,
-      "community_stake_after_claims": 62637
-     },
-     "10": {
-      "year": 10,
-      "surplus": -1784,
-      "fund": 5026,
-      "reserve": 5209,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 258,
-      "residents_claims": 11286,
-      "net_assets_before_claims": 62335,
-      "community_stake_after_claims": 50791
-     },
-     "15": {
-      "year": 15,
-      "surplus": -1784,
-      "fund": 297,
-      "reserve": -3713,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 1898,
-      "residents_claims": 13761,
-      "net_assets_before_claims": 52819,
-      "community_stake_after_claims": 37160
-     },
-     "20": {
-      "year": 20,
-      "surplus": -1784,
-      "fund": 5035,
-      "reserve": -12634,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 3966,
-      "residents_claims": 15222,
-      "net_assets_before_claims": 44502,
-      "community_stake_after_claims": 25314
-     },
-     "30": {
-      "year": 30,
-      "surplus": -1784,
-      "fund": 5,
-      "reserve": -30477,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 15249,
-      "residents_claims": 16594,
-      "net_assets_before_claims": 31680,
-      "community_stake_after_claims": -163
-     }
-    }
-   },
-   "home values 20% lower from year 5": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
-    "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 51012,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 3822,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 100000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 58108,
-      "community_stake_after_claims": 51012
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 13674,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 100000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 11286,
-      "net_assets_before_claims": 63827,
-      "community_stake_after_claims": 52541
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 11759,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 100000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 13761,
-      "net_assets_before_claims": 66046,
-      "community_stake_after_claims": 52285
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 18883,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 100000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 15222,
-      "net_assets_before_claims": 69036,
-      "community_stake_after_claims": 53814
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 11477,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 100000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 16594,
-      "net_assets_before_claims": 71681,
-      "community_stake_after_claims": 55087
-     }
-    }
-   },
-   "all together: values down 20%, 10% vacancy, a third leave in year 8, none enter in years 8 and 9, no refinancing": {
-    "break_even_surplus_year_1": 35,
-    "paid_of_asked_pct": 1,
-    "paid_within_1_year_pct": 0,
-    "longest_wait_years": 25,
-    "still_waiting_year_30": 33060,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 8997,
-    "lowest_stake_after_claims": 31575,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 45,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 35,
-      "fund": 87,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 100000,
-      "waiting_to_be_paid": 544,
-      "residents_claims": 7096,
-      "net_assets_before_claims": 54373,
-      "community_stake_after_claims": 46733
-     },
-     "10": {
-      "year": 10,
-      "surplus": -7466,
-      "fund": 10,
-      "reserve": 8997,
-      "loan": 62848,
-      "home": 100000,
-      "waiting_to_be_paid": 7338,
-      "residents_claims": 6841,
-      "net_assets_before_claims": 46160,
-      "community_stake_after_claims": 31981
-     },
-     "15": {
-      "year": 15,
-      "surplus": 35,
-      "fund": 0,
-      "reserve": 9172,
-      "loan": 54374,
-      "home": 100000,
-      "waiting_to_be_paid": 11450,
-      "residents_claims": 11135,
-      "net_assets_before_claims": 54798,
-      "community_stake_after_claims": 32213
-     },
-     "20": {
-      "year": 20,
-      "surplus": 35,
-      "fund": 0,
-      "reserve": 9347,
-      "loan": 42242,
-      "home": 100000,
-      "waiting_to_be_paid": 17756,
-      "residents_claims": 13672,
-      "net_assets_before_claims": 67105,
-      "community_stake_after_claims": 35677
-     },
-     "30": {
-      "year": 30,
-      "surplus": 35,
-      "fund": 0,
-      "reserve": 9697,
-      "loan": 0,
-      "home": 100000,
-      "waiting_to_be_paid": 33060,
-      "residents_claims": 16053,
-      "net_assets_before_claims": 109697,
-      "community_stake_after_claims": 60584
-     }
-    }
-   },
-   "payments, costs and home values all rise 2.5% a year": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
-    "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 75023,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 1600,
-      "fund": 5540,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 137977,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7499,
-      "net_assets_before_claims": 97803,
-      "community_stake_after_claims": 90304
-     },
-     "10": {
-      "year": 10,
-      "surplus": 2590,
-      "fund": 39528,
-      "reserve": 23052,
-      "loan": 91041,
-      "home": 156108,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 12912,
-      "net_assets_before_claims": 127647,
-      "community_stake_after_claims": 114735
-     },
-     "15": {
-      "year": 15,
-      "surplus": 2233,
-      "fund": 40784,
-      "reserve": 23052,
-      "loan": 85879,
-      "home": 176622,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 17223,
-      "net_assets_before_claims": 154579,
-      "community_stake_after_claims": 137356
-     },
-     "20": {
-      "year": 20,
-      "surplus": 3501,
-      "fund": 84059,
-      "reserve": 23052,
-      "loan": 116540,
-      "home": 199831,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 21030,
-      "net_assets_before_claims": 190402,
-      "community_stake_after_claims": 169372
-     },
-     "30": {
-      "year": 30,
-      "surplus": 4482,
-      "fund": 89421,
-      "reserve": 23052,
-      "loan": 100472,
-      "home": 255801,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 28490,
-      "net_assets_before_claims": 267802,
-      "community_stake_after_claims": 239312
-     }
-    }
-   }
-  },
-  "at_40_cents": {
-   "base": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 49,
-    "paid_within_1_year_pct": 21,
-    "longest_wait_years": 11,
-    "still_waiting_year_30": 48331,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": -6481,
-    "claims_exceed_assets_year": 28,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 2769,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 82055,
-      "community_stake_after_claims": 63132
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 5975,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 1108,
-      "residents_claims": 30097,
-      "net_assets_before_claims": 81128,
-      "community_stake_after_claims": 49923
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 1050,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 8711,
-      "residents_claims": 36695,
-      "net_assets_before_claims": 80336,
-      "community_stake_after_claims": 34930
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 5921,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 18762,
-      "residents_claims": 40591,
-      "net_assets_before_claims": 81074,
-      "community_stake_after_claims": 21721
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 896,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 48331,
-      "residents_claims": 44250,
-      "net_assets_before_claims": 86100,
-      "community_stake_after_claims": -6481
-     }
-    }
-   },
-   "no refinancing": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 27,
-    "paid_within_1_year_pct": 7,
-    "longest_wait_years": 16,
-    "still_waiting_year_30": 68429,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 30355,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 2769,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 82055,
-      "community_stake_after_claims": 63132
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 949,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 6133,
-      "residents_claims": 30097,
-      "net_assets_before_claims": 86154,
-      "community_stake_after_claims": 49923
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 893,
-      "reserve": 23052,
-      "loan": 54374,
-      "home": 125000,
-      "waiting_to_be_paid": 18605,
-      "residents_claims": 36695,
-      "net_assets_before_claims": 94570,
-      "community_stake_after_claims": 39270
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 891,
-      "reserve": 23052,
-      "loan": 42242,
-      "home": 125000,
-      "waiting_to_be_paid": 33834,
-      "residents_claims": 40591,
-      "net_assets_before_claims": 106701,
-      "community_stake_after_claims": 32275
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 891,
-      "reserve": 23052,
-      "loan": 0,
-      "home": 125000,
-      "waiting_to_be_paid": 68429,
-      "residents_claims": 44250,
-      "net_assets_before_claims": 148943,
-      "community_stake_after_claims": 36264
-     }
-    }
-   },
-   "payout cap 25% of the fund a year": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 46,
-    "paid_within_1_year_pct": 4,
-    "longest_wait_years": 11,
-    "still_waiting_year_30": 50556,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": -6481,
-    "claims_exceed_assets_year": 28,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 3340,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 571,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 82626,
-      "community_stake_after_claims": 63132
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 10369,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 5502,
-      "residents_claims": 30097,
-      "net_assets_before_claims": 85522,
-      "community_stake_after_claims": 49923
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 4499,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 12160,
-      "residents_claims": 36695,
-      "net_assets_before_claims": 83785,
-      "community_stake_after_claims": 34930
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 10644,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 23485,
-      "residents_claims": 40591,
-      "net_assets_before_claims": 85797,
-      "community_stake_after_claims": 21721
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 3121,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 50556,
-      "residents_claims": 44250,
-      "net_assets_before_claims": 88325,
-      "community_stake_after_claims": -6481
-     }
-    }
-   },
-   "no payout cap": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 50,
-    "paid_within_1_year_pct": 23,
-    "longest_wait_years": 11,
-    "still_waiting_year_30": 47435,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": -6481,
-    "claims_exceed_assets_year": 28,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 2769,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 82055,
-      "community_stake_after_claims": 63132
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 4868,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 30097,
-      "net_assets_before_claims": 80020,
-      "community_stake_after_claims": 49923
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 0,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 7661,
-      "residents_claims": 36695,
-      "net_assets_before_claims": 79286,
-      "community_stake_after_claims": 34930
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 0,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 12841,
-      "residents_claims": 40591,
-      "net_assets_before_claims": 75153,
-      "community_stake_after_claims": 21721
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 0,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 47435,
-      "residents_claims": 44250,
-      "net_assets_before_claims": 85204,
-      "community_stake_after_claims": -6481
-     }
-    }
-   },
-   "5% leave a year": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 64,
-    "paid_within_1_year_pct": 44,
-    "longest_wait_years": 7,
-    "still_waiting_year_30": 26030,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": -16544,
-    "claims_exceed_assets_year": 25,
-    "left_before_wait_pct": 29,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 3408,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 22068,
-      "net_assets_before_claims": 82694,
-      "community_stake_after_claims": 60626
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 9897,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 39144,
-      "net_assets_before_claims": 85050,
-      "community_stake_after_claims": 45906
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 2556,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 84,
-      "residents_claims": 52357,
-      "net_assets_before_claims": 81842,
-      "community_stake_after_claims": 29401
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 5968,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 3859,
-      "residents_claims": 62581,
-      "net_assets_before_claims": 81121,
-      "community_stake_after_claims": 14681
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 896,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 26030,
-      "residents_claims": 76614,
-      "net_assets_before_claims": 86100,
-      "community_stake_after_claims": -16544
-     }
-    }
-   },
-   "20% leave a year": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 51,
-    "paid_within_1_year_pct": 16,
-    "longest_wait_years": 11,
-    "still_waiting_year_30": 44106,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 21482,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 65,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 2350,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 13808,
-      "net_assets_before_claims": 81637,
-      "community_stake_after_claims": 67829
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 5962,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 3509,
-      "residents_claims": 18332,
-      "net_assets_before_claims": 81115,
-      "community_stake_after_claims": 59273
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 1049,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 11588,
-      "residents_claims": 19815,
-      "net_assets_before_claims": 80335,
-      "community_stake_after_claims": 48933
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 5921,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 20396,
-      "residents_claims": 20301,
-      "net_assets_before_claims": 81074,
-      "community_stake_after_claims": 40377
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 896,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 44106,
-      "residents_claims": 20512,
-      "net_assets_before_claims": 86100,
-      "community_stake_after_claims": 21482
-     }
-    }
-   },
-   "no waiting period": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 42,
-    "paid_within_1_year_pct": 3,
-    "longest_wait_years": 13,
-    "still_waiting_year_30": 63851,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": -22002,
-    "claims_exceed_assets_year": 23,
-    "left_before_wait_pct": 0,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 863,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 3158,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 80149,
-      "community_stake_after_claims": 58068
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 5916,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 8203,
-      "residents_claims": 30097,
-      "net_assets_before_claims": 81068,
-      "community_stake_after_claims": 42768
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 1048,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 17956,
-      "residents_claims": 36695,
-      "net_assets_before_claims": 80334,
-      "community_stake_after_claims": 25683
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 5921,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 30100,
-      "residents_claims": 40591,
-      "net_assets_before_claims": 81074,
-      "community_stake_after_claims": 10383
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 896,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 63851,
-      "residents_claims": 44250,
-      "net_assets_before_claims": 86100,
-      "community_stake_after_claims": -22002
-     }
-    }
-   },
-   "5% of households draw a quarter of their credits each year": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 47,
-    "paid_within_1_year_pct": 18,
-    "longest_wait_years": 12,
-    "still_waiting_year_30": 52331,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": -6481,
-    "claims_exceed_assets_year": 28,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 2580,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 18734,
-      "net_assets_before_claims": 81866,
-      "community_stake_after_claims": 63132
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 5969,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 2349,
-      "residents_claims": 28849,
-      "net_assets_before_claims": 81122,
-      "community_stake_after_claims": 49923
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 1049,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 10947,
-      "residents_claims": 34458,
-      "net_assets_before_claims": 80335,
-      "community_stake_after_claims": 34930
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 5921,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 21784,
-      "residents_claims": 37569,
-      "net_assets_before_claims": 81074,
-      "community_stake_after_claims": 21721
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 896,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 52331,
-      "residents_claims": 40250,
-      "net_assets_before_claims": 86100,
-      "community_stake_after_claims": -6481
-     }
-    }
-   },
-   "a third leave at once in year 8": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 50,
-    "paid_within_1_year_pct": 8,
-    "longest_wait_years": 11,
-    "still_waiting_year_30": 46811,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": -4011,
-    "claims_exceed_assets_year": 29,
-    "left_before_wait_pct": 45,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 2769,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 82055,
-      "community_stake_after_claims": 63132
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 5975,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 7304,
-      "residents_claims": 22281,
-      "net_assets_before_claims": 81128,
-      "community_stake_after_claims": 51543
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 1050,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 10856,
-      "residents_claims": 32079,
-      "net_assets_before_claims": 80336,
-      "community_stake_after_claims": 37400
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 5921,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 19017,
-      "residents_claims": 37866,
-      "net_assets_before_claims": 81074,
-      "community_stake_after_claims": 24191
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 896,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 46811,
-      "residents_claims": 43300,
-      "net_assets_before_claims": 86100,
-      "community_stake_after_claims": -4011
-     }
-    }
-   },
-   "no new households in years 8 and 9": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 44,
-    "paid_within_1_year_pct": 15,
-    "longest_wait_years": 12,
-    "still_waiting_year_30": 51836,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 20118,
-    "lowest_stake_after_claims": -9829,
-    "claims_exceed_assets_year": 27,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 2769,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 82055,
-      "community_stake_after_claims": 63132
-     },
-     "10": {
-      "year": 10,
-      "surplus": -2198,
-      "fund": 5307,
-      "reserve": 20118,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 2221,
-      "residents_claims": 28803,
-      "net_assets_before_claims": 77526,
-      "community_stake_after_claims": 46502
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 768,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 12541,
-      "residents_claims": 35931,
-      "net_assets_before_claims": 80055,
-      "community_stake_after_claims": 31583
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 5913,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 22552,
-      "residents_claims": 40140,
-      "net_assets_before_claims": 81065,
-      "community_stake_after_claims": 18374
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 896,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 51836,
-      "residents_claims": 44093,
-      "net_assets_before_claims": 86100,
-      "community_stake_after_claims": -9829
-     }
-    }
-   },
-   "vacancy and missed payments 10%": {
-    "break_even_surplus_year_1": 35,
-    "paid_of_asked_pct": 26,
-    "paid_within_1_year_pct": 0,
-    "longest_wait_years": 16,
-    "still_waiting_year_30": 69403,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": -19790,
-    "claims_exceed_assets_year": 24,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 35,
-      "fund": 87,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 1597,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 79373,
-      "community_stake_after_claims": 58854
-     },
-     "10": {
-      "year": 10,
-      "surplus": 35,
-      "fund": 495,
-      "reserve": 23052,
-      "loan": 63764,
-      "home": 125000,
-      "waiting_to_be_paid": 13320,
-      "residents_claims": 30097,
-      "net_assets_before_claims": 84783,
-      "community_stake_after_claims": 41366
-     },
-     "15": {
-      "year": 15,
-      "surplus": 779,
-      "fund": 770,
-      "reserve": 23052,
-      "loan": 60149,
-      "home": 125000,
-      "waiting_to_be_paid": 26682,
-      "residents_claims": 36695,
-      "net_assets_before_claims": 88673,
-      "community_stake_after_claims": 25297
-     },
-     "20": {
-      "year": 20,
-      "surplus": 779,
-      "fund": 5175,
-      "reserve": 23052,
-      "loan": 63764,
-      "home": 125000,
-      "waiting_to_be_paid": 38084,
-      "residents_claims": 40591,
-      "net_assets_before_claims": 89463,
-      "community_stake_after_claims": 10788
-     },
-     "30": {
-      "year": 30,
-      "surplus": 779,
-      "fund": 783,
-      "reserve": 23052,
-      "loan": 54972,
-      "home": 125000,
-      "waiting_to_be_paid": 69403,
-      "residents_claims": 44250,
-      "net_assets_before_claims": 93863,
-      "community_stake_after_claims": -19790
-     }
-    }
-   },
-   "running costs 10% higher": {
-    "break_even_surplus_year_1": -4,
-    "paid_of_asked_pct": 25,
-    "paid_within_1_year_pct": 0,
-    "longest_wait_years": 17,
-    "still_waiting_year_30": 70370,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23009,
-    "lowest_stake_after_claims": -20401,
-    "claims_exceed_assets_year": 24,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": -4,
-      "fund": 0,
-      "reserve": 23030,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 1684,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 79265,
-      "community_stake_after_claims": 58657
-     },
-     "10": {
-      "year": 10,
-      "surplus": -4,
-      "fund": 248,
-      "reserve": 23009,
-      "loan": 63345,
-      "home": 125000,
-      "waiting_to_be_paid": 13842,
-      "residents_claims": 30097,
-      "net_assets_before_claims": 84913,
-      "community_stake_after_claims": 40973
-     },
-     "15": {
-      "year": 15,
-      "surplus": 774,
-      "fund": 756,
-      "reserve": 23052,
-      "loan": 59753,
-      "home": 125000,
-      "waiting_to_be_paid": 27506,
-      "residents_claims": 36695,
-      "net_assets_before_claims": 89055,
-      "community_stake_after_claims": 24854
-     },
-     "20": {
-      "year": 20,
-      "surplus": 774,
-      "fund": 5140,
-      "reserve": 23052,
-      "loan": 63345,
-      "home": 125000,
-      "waiting_to_be_paid": 38970,
-      "residents_claims": 40591,
-      "net_assets_before_claims": 89848,
-      "community_stake_after_claims": 10286
-     },
-     "30": {
-      "year": 30,
-      "surplus": 774,
-      "fund": 778,
-      "reserve": 23052,
-      "loan": 54611,
-      "home": 125000,
-      "waiting_to_be_paid": 70370,
-      "residents_claims": 44250,
-      "net_assets_before_claims": 94220,
-      "community_stake_after_claims": -20401
-     }
-    }
-   },
-   "a $10,000 repair in year 8": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 38,
-    "paid_within_1_year_pct": 12,
-    "longest_wait_years": 13,
-    "still_waiting_year_30": 58331,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 13943,
-    "lowest_stake_after_claims": -16481,
-    "claims_exceed_assets_year": 24,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 2769,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 82055,
-      "community_stake_after_claims": 63132
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 5196,
-      "reserve": 15724,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 3000,
-      "residents_claims": 30097,
-      "net_assets_before_claims": 73021,
-      "community_stake_after_claims": 39923
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 162,
-      "reserve": 20178,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 14949,
-      "residents_claims": 36695,
-      "net_assets_before_claims": 76574,
-      "community_stake_after_claims": 24930
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 5648,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 28489,
-      "residents_claims": 40591,
-      "net_assets_before_claims": 80801,
-      "community_stake_after_claims": 11721
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 895,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 58331,
-      "residents_claims": 44250,
-      "net_assets_before_claims": 86099,
-      "community_stake_after_claims": -16481
-     }
-    }
-   },
-   "big repairs at the public housing rate ($3,155 a year)": {
-    "break_even_surplus_year_1": -1784,
-    "paid_of_asked_pct": 21,
-    "paid_within_1_year_pct": 0,
-    "longest_wait_years": 18,
-    "still_waiting_year_30": 74161,
-    "reserve_runs_out_year": 13,
-    "lowest_reserve": -30477,
-    "lowest_stake_after_claims": -86731,
-    "claims_exceed_assets_year": 15,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": -1784,
-      "fund": 0,
-      "reserve": 14130,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 1684,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 70365,
-      "community_stake_after_claims": 49757
-     },
-     "10": {
-      "year": 10,
-      "surplus": -1784,
-      "fund": 5026,
-      "reserve": 5209,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 9065,
-      "residents_claims": 30097,
-      "net_assets_before_claims": 62335,
-      "community_stake_after_claims": 23173
-     },
-     "15": {
-      "year": 15,
-      "surplus": -1784,
-      "fund": 157,
-      "reserve": -3713,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 21179,
-      "residents_claims": 36695,
-      "net_assets_before_claims": 52679,
-      "community_stake_after_claims": -5195
-     },
-     "20": {
-      "year": 20,
-      "surplus": -1784,
-      "fund": 5031,
-      "reserve": -12634,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 35685,
-      "residents_claims": 40591,
-      "net_assets_before_claims": 44497,
-      "community_stake_after_claims": -31779
-     },
-     "30": {
-      "year": 30,
-      "surplus": -1784,
-      "fund": 5,
-      "reserve": -30477,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 74161,
-      "residents_claims": 44250,
-      "net_assets_before_claims": 31680,
-      "community_stake_after_claims": -86731
-     }
-    }
-   },
-   "home values 20% lower from year 5": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 49,
-    "paid_within_1_year_pct": 21,
-    "longest_wait_years": 11,
-    "still_waiting_year_30": 48331,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": -31481,
-    "claims_exceed_assets_year": 19,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 2769,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 100000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 57055,
-      "community_stake_after_claims": 38132
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 5975,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 100000,
-      "waiting_to_be_paid": 1108,
-      "residents_claims": 30097,
-      "net_assets_before_claims": 56128,
-      "community_stake_after_claims": 24923
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 1050,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 100000,
-      "waiting_to_be_paid": 8711,
-      "residents_claims": 36695,
-      "net_assets_before_claims": 55336,
-      "community_stake_after_claims": 9930
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 5921,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 100000,
-      "waiting_to_be_paid": 18762,
-      "residents_claims": 40591,
-      "net_assets_before_claims": 56074,
-      "community_stake_after_claims": -3279
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 896,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 100000,
-      "waiting_to_be_paid": 48331,
-      "residents_claims": 44250,
-      "net_assets_before_claims": 61100,
-      "community_stake_after_claims": -31481
-     }
-    }
-   },
-   "all together: values down 20%, 10% vacancy, a third leave in year 8, none enter in years 8 and 9, no refinancing": {
-    "break_even_surplus_year_1": 35,
-    "paid_of_asked_pct": 0,
-    "paid_within_1_year_pct": 0,
-    "longest_wait_years": 25,
-    "still_waiting_year_30": 88626,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 8997,
-    "lowest_stake_after_claims": -23673,
-    "claims_exceed_assets_year": 13,
-    "left_before_wait_pct": 45,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 35,
-      "fund": 87,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 100000,
-      "waiting_to_be_paid": 1597,
-      "residents_claims": 18923,
-      "net_assets_before_claims": 54373,
-      "community_stake_after_claims": 33854
-     },
-     "10": {
-      "year": 10,
-      "surplus": -7466,
-      "fund": 10,
-      "reserve": 8997,
-      "loan": 62848,
-      "home": 100000,
-      "waiting_to_be_paid": 20018,
-      "residents_claims": 18242,
-      "net_assets_before_claims": 46160,
-      "community_stake_after_claims": 7900
-     },
-     "15": {
-      "year": 15,
-      "surplus": 35,
-      "fund": 0,
-      "reserve": 9172,
-      "loan": 54374,
-      "home": 100000,
-      "waiting_to_be_paid": 30999,
-      "residents_claims": 29695,
-      "net_assets_before_claims": 54798,
-      "community_stake_after_claims": -5895
-     },
-     "20": {
-      "year": 20,
-      "surplus": 35,
-      "fund": 0,
-      "reserve": 9347,
-      "loan": 42242,
-      "home": 100000,
-      "waiting_to_be_paid": 47816,
-      "residents_claims": 36457,
-      "net_assets_before_claims": 67105,
-      "community_stake_after_claims": -17169
-     },
-     "30": {
-      "year": 30,
-      "surplus": 35,
-      "fund": 0,
-      "reserve": 9697,
-      "loan": 0,
-      "home": 100000,
-      "waiting_to_be_paid": 88626,
-      "residents_claims": 42809,
-      "net_assets_before_claims": 109697,
-      "community_stake_after_claims": -21738
-     }
-    }
-   },
-   "payments, costs and home values all rise 2.5% a year": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
-    "longest_wait_years": 1,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
-    "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 72135,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 1600,
-      "fund": 4433,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 137977,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 19996,
-      "net_assets_before_claims": 96696,
-      "community_stake_after_claims": 76700
-     },
-     "10": {
-      "year": 10,
-      "surplus": 2590,
-      "fund": 29879,
-      "reserve": 23052,
-      "loan": 91041,
-      "home": 156108,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 34431,
-      "net_assets_before_claims": 117998,
-      "community_stake_after_claims": 83566
-     },
-     "15": {
-      "year": 15,
-      "surplus": 2233,
-      "fund": 18448,
-      "reserve": 23052,
-      "loan": 85879,
-      "home": 176622,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 45928,
-      "net_assets_before_claims": 132242,
-      "community_stake_after_claims": 86314
-     },
-     "20": {
-      "year": 20,
-      "surplus": 3501,
-      "fund": 45584,
-      "reserve": 23052,
-      "loan": 116540,
-      "home": 199831,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 56081,
-      "net_assets_before_claims": 151926,
-      "community_stake_after_claims": 95846
-     },
-     "30": {
-      "year": 30,
-      "surplus": 4482,
-      "fund": 9158,
-      "reserve": 23052,
-      "loan": 100472,
-      "home": 255801,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 75974,
-      "net_assets_before_claims": 187539,
-      "community_stake_after_claims": 111565
-     }
-    }
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 15250,
+    "coverage_years_5_10_20_30": [
+     3.69,
+     9.71,
+     8.41,
+     3.45
+    ]
    }
   },
   "at_7_cents": {
    "base": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
+    "paid_within_12_months_pct": 100,
     "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
     "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 75947,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 4159,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 3312,
-      "net_assets_before_claims": 83445,
-      "community_stake_after_claims": 80133
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 16493,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 5267,
-      "net_assets_before_claims": 91645,
-      "community_stake_after_claims": 86378
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 17974,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 6422,
-      "net_assets_before_claims": 97260,
-      "community_stake_after_claims": 90839
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 29034,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7103,
-      "net_assets_before_claims": 104187,
-      "community_stake_after_claims": 97084
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 30329,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7744,
-      "net_assets_before_claims": 115533,
-      "community_stake_after_claims": 107789
-     }
-    }
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5224,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     16.47,
+     20.93,
+     20.3
+    ]
    },
    "no refinancing": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
+    "paid_within_12_months_pct": 100,
     "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
     "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 75947,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 43,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 4159,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 3312,
-      "net_assets_before_claims": 83445,
-      "community_stake_after_claims": 80133
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 6441,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 5267,
-      "net_assets_before_claims": 91645,
-      "community_stake_after_claims": 86378
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 7923,
-      "reserve": 23052,
-      "loan": 54374,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 6422,
-      "net_assets_before_claims": 101600,
-      "community_stake_after_claims": 95179
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 8931,
-      "reserve": 23052,
-      "loan": 42242,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7103,
-      "net_assets_before_claims": 114741,
-      "community_stake_after_claims": 107638
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 10226,
-      "reserve": 23052,
-      "loan": 0,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 7744,
-      "net_assets_before_claims": 158278,
-      "community_stake_after_claims": 150534
-     }
-    }
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5224,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     7.13,
+     7.39,
+     7.94
+    ]
+   },
+   "lender values the home at an 8% return": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5224,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     11.56,
+     19.9,
+     22.06
+    ]
+   },
+   "lender values the home at a 9% return": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5224,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     7.13,
+     20.97,
+     27.49
+    ]
    },
    "20% leave a year": {
-    "break_even_surplus_year_1": 891,
-    "paid_of_asked_pct": 100,
-    "paid_within_1_year_pct": 100,
+    "paid_within_12_months_pct": 100,
     "longest_wait_years": 0,
-    "still_waiting_year_30": 0,
-    "reserve_runs_out_year": null,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
     "lowest_reserve": 23052,
-    "lowest_stake_after_claims": 76037,
-    "claims_exceed_assets_year": null,
-    "left_before_wait_pct": 65,
-    "rows": {
-     "5": {
-      "year": 5,
-      "surplus": 891,
-      "fund": 4085,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 2416,
-      "net_assets_before_claims": 83371,
-      "community_stake_after_claims": 80955
-     },
-     "10": {
-      "year": 10,
-      "surplus": 891,
-      "fund": 16070,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 3208,
-      "net_assets_before_claims": 91223,
-      "community_stake_after_claims": 88015
-     },
-     "15": {
-      "year": 15,
-      "surplus": 891,
-      "fund": 17471,
-      "reserve": 23052,
-      "loan": 68766,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 3468,
-      "net_assets_before_claims": 96757,
-      "community_stake_after_claims": 93289
-     },
-     "20": {
-      "year": 20,
-      "surplus": 891,
-      "fund": 28748,
-      "reserve": 23052,
-      "loan": 72899,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 3553,
-      "net_assets_before_claims": 103901,
-      "community_stake_after_claims": 100348
-     },
-     "30": {
-      "year": 30,
-      "surplus": 891,
-      "fund": 31068,
-      "reserve": 23052,
-      "loan": 62848,
-      "home": 125000,
-      "waiting_to_be_paid": 0,
-      "residents_claims": 3590,
-      "net_assets_before_claims": 116272,
-      "community_stake_after_claims": 112682
-     }
-    }
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 65,
+    "average_cash_per_leaver": 2495,
+    "coverage_years_5_10_20_30": [
+     6.11,
+     15.18,
+     23.83,
+     25.91
+    ]
+   },
+   "21% leave a year in the first three years, then 8%": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 66,
+    "average_cash_per_leaver": 3384,
+    "coverage_years_5_10_20_30": [
+     12.76,
+     22.19,
+     25.7,
+     24.28
+    ]
+   },
+   "a third leave at once in year 8": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 45,
+    "average_cash_per_leaver": 4625,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     24.36,
+     22.52,
+     20.97
+    ]
+   },
+   "5% of households draw hardship cash each year": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5479,
+    "coverage_years_5_10_20_30": [
+     7.67,
+     17.17,
+     22.46,
+     22.06
+    ]
+   },
+   "vacancy and missed payments 10%": {
+    "paid_within_12_months_pct": 56,
+    "longest_wait_years": 13,
+    "target_missed": true,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 4949,
+    "coverage_years_5_10_20_30": [
+     0.1,
+     0.01,
+     10.77,
+     10.54
+    ]
+   },
+   "running costs 10% higher": {
+    "paid_within_12_months_pct": 0,
+    "longest_wait_years": 25,
+    "target_missed": true,
+    "unpaid_at_year_30": 15671,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 22923,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 0,
+    "coverage_years_5_10_20_30": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "repairs budgeted at $263 a month from the start": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23575,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5224,
+    "coverage_years_5_10_20_30": [
+     4.43,
+     9.02,
+     10.12,
+     7.94
+    ]
+   },
+   "the same, with no refinancing": {
+    "paid_within_12_months_pct": 99,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 82,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23575,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5196,
+    "coverage_years_5_10_20_30": [
+     4.43,
+     3.34,
+     1.89,
+     0.43
+    ]
+   },
+   "repairs cost $263 a month, budgeted at $40": {
+    "paid_within_12_months_pct": 0,
+    "longest_wait_years": 16,
+    "target_missed": true,
+    "unpaid_at_year_30": 6404,
+    "claims_cut": 2052,
+    "lowest_published_cents": 0.0,
+    "lowest_reserve": -30477,
+    "reserve_gone_year": 13,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 0,
+    "coverage_years_5_10_20_30": [
+     null,
+     null,
+     0.0,
+     0.0
+    ]
+   },
+   "linked downturn: incomes -10%, vacancy 10%, 15% leave in years 6-8, no refinancing in year 10": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 1,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 18536,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 44,
+    "average_cash_per_leaver": 4837,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     2.52,
+     25.93,
+     24.37
+    ]
+   },
+   "deep downturn: incomes -20%, vacancy 12%, 20% leave in years 6-9, none enter in years 6-7, no refinancing": {
+    "paid_within_12_months_pct": 30,
+    "longest_wait_years": 15,
+    "target_missed": true,
+    "unpaid_at_year_30": 9954,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 3027,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 45,
+    "average_cash_per_leaver": 1354,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     3.14,
+     0.0,
+     0.0
+    ]
+   },
+   "payments and costs rise 2.5% a year": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 7117,
+    "coverage_years_5_10_20_30": [
+     10.23,
+     39.13,
+     53.36,
+     47.41
+    ]
+   },
+   "payments rise 1.5%, costs 2.5%": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 6269,
+    "coverage_years_5_10_20_30": [
+     7.46,
+     15.04,
+     13.52,
+     8.43
+    ]
+   },
+   "payments rise 2.5%, costs 3.5%": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 7117,
+    "coverage_years_5_10_20_30": [
+     8.5,
+     23.61,
+     24.75,
+     17.71
+    ]
+   }
+  },
+  "at_40_cents": {
+   "base": {
+    "paid_within_12_months_pct": 44,
+    "longest_wait_years": 4,
+    "target_missed": true,
+    "unpaid_at_year_30": 4629,
+    "claims_cut": 21354,
+    "lowest_published_cents": 25.5,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 14338,
+    "coverage_years_5_10_20_30": [
+     0.91,
+     0.76,
+     0.57,
+     0.06
+    ]
+   },
+   "no refinancing": {
+    "paid_within_12_months_pct": 8,
+    "longest_wait_years": 13,
+    "target_missed": true,
+    "unpaid_at_year_30": 48149,
+    "claims_cut": 12451,
+    "lowest_published_cents": 35.7,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 8610,
+    "coverage_years_5_10_20_30": [
+     0.91,
+     0.06,
+     0.02,
+     0.01
+    ]
+   },
+   "lender values the home at an 8% return": {
+    "paid_within_12_months_pct": 69,
+    "longest_wait_years": 2,
+    "target_missed": true,
+    "unpaid_at_year_30": 2383,
+    "claims_cut": 13883,
+    "lowest_published_cents": 22.7,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 15028,
+    "coverage_years_5_10_20_30": [
+     0.91,
+     0.47,
+     1.14,
+     0.13
+    ]
+   },
+   "lender values the home at a 9% return": {
+    "paid_within_12_months_pct": 78,
+    "longest_wait_years": 3,
+    "target_missed": true,
+    "unpaid_at_year_30": 454,
+    "claims_cut": 8096,
+    "lowest_published_cents": 19.1,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 17182,
+    "coverage_years_5_10_20_30": [
+     1.45,
+     0.31,
+     2.24,
+     0.41
+    ]
+   },
+   "20% leave a year": {
+    "paid_within_12_months_pct": 16,
+    "longest_wait_years": 7,
+    "target_missed": true,
+    "unpaid_at_year_30": 16604,
+    "claims_cut": 21293,
+    "lowest_published_cents": 31.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 65,
+    "average_cash_per_leaver": 7169,
+    "coverage_years_5_10_20_30": [
+     0.64,
+     0.42,
+     0.18,
+     0.02
+    ]
+   },
+   "21% leave a year in the first three years, then 8%": {
+    "paid_within_12_months_pct": 65,
+    "longest_wait_years": 3,
+    "target_missed": true,
+    "unpaid_at_year_30": 2997,
+    "claims_cut": 11369,
+    "lowest_published_cents": 24.4,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 66,
+    "average_cash_per_leaver": 11153,
+    "coverage_years_5_10_20_30": [
+     1.85,
+     2.02,
+     0.95,
+     0.08
+    ]
+   },
+   "a third leave at once in year 8": {
+    "paid_within_12_months_pct": 21,
+    "longest_wait_years": 4,
+    "target_missed": true,
+    "unpaid_at_year_30": 4841,
+    "claims_cut": 23553,
+    "lowest_published_cents": 26.6,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 45,
+    "average_cash_per_leaver": 12904,
+    "coverage_years_5_10_20_30": [
+     0.91,
+     0.31,
+     0.49,
+     0.06
+    ]
+   },
+   "5% of households draw hardship cash each year": {
+    "paid_within_12_months_pct": 30,
+    "longest_wait_years": 4,
+    "target_missed": true,
+    "unpaid_at_year_30": 6104,
+    "claims_cut": 25917,
+    "lowest_published_cents": 26.8,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 14338,
+    "coverage_years_5_10_20_30": [
+     0.72,
+     0.54,
+     0.45,
+     0.05
+    ]
+   },
+   "vacancy and missed payments 10%": {
+    "paid_within_12_months_pct": 27,
+    "longest_wait_years": 12,
+    "target_missed": true,
+    "unpaid_at_year_30": 3600,
+    "claims_cut": 30438,
+    "lowest_published_cents": 24.4,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 9316,
+    "coverage_years_5_10_20_30": [
+     0.02,
+     0.0,
+     0.98,
+     0.07
+    ]
+   },
+   "running costs 10% higher": {
+    "paid_within_12_months_pct": 0,
+    "longest_wait_years": 25,
+    "target_missed": true,
+    "unpaid_at_year_30": 40754,
+    "claims_cut": 33275,
+    "lowest_published_cents": 23.0,
+    "lowest_reserve": 22923,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 0,
+    "coverage_years_5_10_20_30": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "repairs budgeted at $263 a month from the start": {
+    "paid_within_12_months_pct": 11,
+    "longest_wait_years": 5,
+    "target_missed": true,
+    "unpaid_at_year_30": 4717,
+    "claims_cut": 37144,
+    "lowest_published_cents": 13.0,
+    "lowest_reserve": 23575,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 8721,
+    "coverage_years_5_10_20_30": [
+     0.37,
+     0.39,
+     0.31,
+     0.04
+    ]
+   },
+   "the same, with no refinancing": {
+    "paid_within_12_months_pct": 4,
+    "longest_wait_years": 11,
+    "target_missed": true,
+    "unpaid_at_year_30": 26909,
+    "claims_cut": 38172,
+    "lowest_published_cents": 21.0,
+    "lowest_reserve": 23575,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5237,
+    "coverage_years_5_10_20_30": [
+     0.37,
+     0.05,
+     0.02,
+     0.01
+    ]
+   },
+   "repairs cost $263 a month, budgeted at $40": {
+    "paid_within_12_months_pct": 0,
+    "longest_wait_years": 16,
+    "target_missed": true,
+    "unpaid_at_year_30": 2841,
+    "claims_cut": 12451,
+    "lowest_published_cents": 0.0,
+    "lowest_reserve": -30477,
+    "reserve_gone_year": 13,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 0,
+    "coverage_years_5_10_20_30": [
+     null,
+     null,
+     0.0,
+     0.0
+    ]
+   },
+   "linked downturn: incomes -10%, vacancy 10%, 15% leave in years 6-8, no refinancing in year 10": {
+    "paid_within_12_months_pct": 28,
+    "longest_wait_years": 10,
+    "target_missed": true,
+    "unpaid_at_year_30": 4660,
+    "claims_cut": 21687,
+    "lowest_published_cents": 27.2,
+    "lowest_reserve": 18536,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 44,
+    "average_cash_per_leaver": 15183,
+    "coverage_years_5_10_20_30": [
+     0.91,
+     0.0,
+     0.82,
+     0.06
+    ]
+   },
+   "deep downturn: incomes -20%, vacancy 12%, 20% leave in years 6-9, none enter in years 6-7, no refinancing": {
+    "paid_within_12_months_pct": 5,
+    "longest_wait_years": 24,
+    "target_missed": true,
+    "unpaid_at_year_30": 54243,
+    "claims_cut": 20643,
+    "lowest_published_cents": 34.8,
+    "lowest_reserve": 3027,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 45,
+    "average_cash_per_leaver": 1354,
+    "coverage_years_5_10_20_30": [
+     0.91,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "payments and costs rise 2.5% a year": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 40.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 40667,
+    "coverage_years_5_10_20_30": [
+     1.37,
+     4.82,
+     4.48,
+     0.85
+    ]
+   },
+   "payments rise 1.5%, costs 2.5%": {
+    "paid_within_12_months_pct": 40,
+    "longest_wait_years": 3,
+    "target_missed": true,
+    "unpaid_at_year_30": 1413,
+    "claims_cut": 30063,
+    "lowest_published_cents": 12.9,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 11574,
+    "coverage_years_5_10_20_30": [
+     0.89,
+     0.66,
+     0.43,
+     0.03
+    ]
+   },
+   "payments rise 2.5%, costs 3.5%": {
+    "paid_within_12_months_pct": 60,
+    "longest_wait_years": 3,
+    "target_missed": true,
+    "unpaid_at_year_30": 3141,
+    "claims_cut": 23146,
+    "lowest_published_cents": 17.9,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 20773,
+    "coverage_years_5_10_20_30": [
+     1.07,
+     2.11,
+     0.93,
+     0.07
+    ]
    }
   }
+ },
+ "reverse_stress_room_a_month": {
+  "7 cents, refinancing": {
+   "no wave": 59,
+   "15% extra leave in year 8": 51,
+   "a third leave in year 8": 42
+  },
+  "7 cents, no refinancing": {
+   "no wave": 31,
+   "15% extra leave in year 8": 32,
+   "a third leave in year 8": 32
+  },
+  "15 cents, refinancing": {
+   "no wave": 36,
+   "15% extra leave in year 8": 25,
+   "a third leave in year 8": 4
+  },
+  "15 cents, no refinancing": {
+   "no wave": -18,
+   "15% extra leave in year 8": -17,
+   "a third leave in year 8": -16
+  }
+ },
+ "highest_rate": {
+  "refinancing": 20,
+  "no_refinancing": 12,
+  "no_refinancing_no_wait": 10,
+  "no_refinancing_two_year_wait": 10,
+  "no_refinancing_3_cents_protected": 10,
+  "no_refinancing_5_cents_protected": 8,
+  "full_repairs_refinancing": 12,
+  "full_repairs_no_refinancing": 7,
+  "growth_2.5pct_no_refinancing": 38,
+  "growth_2.5pct_costs_3.5pct_no_refinancing": 16,
+  "growth_2.5pct_costs_10pct_higher_no_refinancing": 19
+ },
+ "growth_case_20_years": {
+  "cents": 38,
+  "credits": 327886,
+  "cash_then": 124597,
+  "cash_in_todays_dollars": 76038
+ },
+ "vesting": {
+  "five-year wait": {
+   "cents": 12,
+   "year_2": 0,
+   "year_4": 0,
+   "year_6": 9242,
+   "year_10": 15403,
+   "year_20": 30806
+  },
+  "two-year wait": {
+   "cents": 10,
+   "year_2": 2567,
+   "year_4": 5134,
+   "year_6": 7701,
+   "year_10": 12836,
+   "year_20": 25672
+  },
+  "no wait": {
+   "cents": 10,
+   "year_2": 2567,
+   "year_4": 5134,
+   "year_6": 7701,
+   "year_10": 12836,
+   "year_20": 25672
+  },
+  "3 cents protected, five-year wait for the rest": {
+   "cents": 10,
+   "year_2": 770,
+   "year_4": 1540,
+   "year_6": 7701,
+   "year_10": 12836,
+   "year_20": 25672
+  }
+ },
+ "worked_residents": {
+  "A_leaves_after_4_years": {
+   "credits": 51343,
+   "recorded_at_15": 7701,
+   "cash_under_baseline": 0,
+   "cash_with_3_cents_protected": 1540,
+   "if_move_was_involuntary": 7701
+  },
+  "B_moves_trust_after_6_years": {
+   "credits": 77015,
+   "claim_at_15": 11552,
+   "after_value_falls_to_12": 9242
+  }
+ },
+ "by_income": {
+  "35000": {
+   "payment": 875,
+   "claim_after_10_years_at_15": 11812
+  },
+  "57048": {
+   "payment": 1426,
+   "claim_after_10_years_at_15": 19254
+  },
+  "80000": {
+   "payment": 2000,
+   "claim_after_10_years_at_15": 27000
+  }
+ },
+ "equal_public_cost": {
+  "rental_surplus_saved": {
+   "public_money_put_in": 75153,
+   "kept_at_year_30": 140376,
+   "net_cost_per_household_year": 608,
+   "average_cash_per_leaver": 6348,
+   "leavers_with_nothing_pct": 0,
+   "paid_within_12_months_pct": 100
+  },
+  "pth_7_cents": {
+   "public_money_put_in": 75153,
+   "kept_at_year_30": 151746,
+   "net_cost_per_household_year": 443,
+   "average_cash_per_leaver": 5224,
+   "leavers_with_nothing_pct": 43,
+   "paid_within_12_months_pct": 100
+  },
+  "pth_15_cents_refinancing": {
+   "public_money_put_in": 75153,
+   "kept_at_year_30": 79768,
+   "net_cost_per_household_year": 1484,
+   "average_cash_per_leaver": 11193,
+   "leavers_with_nothing_pct": 43,
+   "paid_within_12_months_pct": 100
+  },
+  "pth_15_cents_with_aid": {
+   "aid_a_month": 18,
+   "public_money_put_in": 79314,
+   "kept_at_year_30": 131798,
+   "net_cost_per_household_year": 878,
+   "average_cash_per_leaver": 10654,
+   "leavers_with_nothing_pct": 43,
+   "paid_within_12_months_pct": 95
+  },
+  "rental_saved_same_aid": {
+   "aid_a_month": 18,
+   "public_money_put_in": 79314,
+   "kept_at_year_30": 138546,
+   "net_cost_per_household_year": 780,
+   "average_cash_per_leaver": 7861,
+   "leavers_with_nothing_pct": 0,
+   "paid_within_12_months_pct": 100
+  },
+  "rental_saved_same_net_cost_as_15_with_aid": {
+   "aid_a_month": 28,
+   "public_money_put_in": 81662,
+   "kept_at_year_30": 137513,
+   "net_cost_per_household_year": 878,
+   "average_cash_per_leaver": 8715,
+   "leavers_with_nothing_pct": 0,
+   "paid_within_12_months_pct": 100
+  },
+  "surplus_cents": 7.3,
+  "voucher_cost_per_household_year": 15043,
+  "same_cost_by_years_stayed": {
+   "rental_cents_from_day_one": 10.0,
+   "rental_2": 2574,
+   "rental_4": 5149,
+   "rental_6": 7723,
+   "rental_10": 12872,
+   "rental_20": 25744,
+   "pth_15_2": 0,
+   "pth_15_4": 0,
+   "pth_15_6": 11552,
+   "pth_15_10": 19254,
+   "pth_15_20": 38507
+  }
+ },
+ "restricted_value": {
+  "at_7.2pct": 94843,
+  "at_8pct": 85358,
+  "at_9pct": 75874,
+  "sale_to_next_trust_loan_supported": 72899
+ },
+ "cleveland_break_even": {
+  "public_money_per_home_with_aid": 154731,
+  "homes_per_10_million_with_aid": 64,
+  "homes_per_10_million_with_aid_and_25000_rehab": 55,
+  "payment": 1031,
+  "running": 712,
+  "repairs": 263,
+  "by_grant_and_cents": {
+   "1.0": {
+    "0": 0,
+    "7": 26,
+    "15": 62
+   },
+   "0.75": {
+    "0": 235,
+    "7": 235,
+    "15": 270
+   },
+   "0.5": {
+    "0": 474,
+    "7": 474,
+    "15": 478
+   }
+  },
+  "at_90pct_of_3br_rent": {
+   "1.0": {
+    "0": 0,
+    "7": 0,
+    "15": 0
+   },
+   "0.75": {
+    "0": 106,
+    "7": 110,
+    "15": 150
+   },
+   "0.5": {
+    "0": 345,
+    "7": 345,
+    "15": 358
+   }
+  },
+  "by_income_full_grant": {
+   "0.5": {
+    "income": 20622,
+    "payment": 516,
+    "0": 485,
+    "7": 501,
+    "15": 518
+   },
+   "0.8": {
+    "income": 32994,
+    "payment": 825,
+    "0": 191,
+    "7": 216,
+    "15": 244
+   },
+   "1.0": {
+    "income": 41243,
+    "payment": 1031,
+    "0": 0,
+    "7": 26,
+    "15": 62
+   },
+   "1.25": {
+    "income": 51554,
+    "payment": 1289,
+    "0": 0,
+    "7": 0,
+    "15": 0
+   }
+  },
+  "by_repairs_full_grant_15": {
+   "40": 0,
+   "150": 0,
+   "263": 62
+  },
+  "by_price_grant_75_15": {
+   "77000": 193,
+   "122600": 270,
+   "145000": 308
+  },
+  "pv_30_years_of_100_a_month_at_3pct": 23521,
+  "opening_reserve": 17548,
+  "homes_per_10_million_full_grant": 71,
+  "vacant_homes_for_sale": 1452,
+  "lower_quartile_value": 77000
  },
  "left_before_five_years_pct": {
   "10pct_exits": 41,
@@ -3304,6 +2062,11 @@
    "gain": 41760
   }
  ],
+ "pilot_detectable_gap_points_adjusted": {
+  "50": 41,
+  "100": 29,
+  "400": 15
+ },
  "pilot_detectable_gap_points": {
   "50": 22,
   "100": 16,
