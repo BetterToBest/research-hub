@@ -11,41 +11,42 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 30547 of 30551; keyword fallbacks: 4.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 37763 of 37767; keyword fallbacks: 4.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **30551** on 81 pages and PDFs. 1099 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **37767** on 83 pages and PDFs. 1102 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
 | simulation | 10054 | 10054 | 0 | 0 | 0 |
-| derived | 4609 | 4460 | 129 | 20 | 0 |
-| external source | 7132 | 7019 | 113 | 0 | 0 |
+| derived | 6092 | 5943 | 129 | 20 | 0 |
+| external source | 12838 | 12725 | 113 | 0 | 0 |
 | design parameter | 1777 | 1684 | 46 | 47 | 0 |
 | illustrative projection | 1714 | 1647 | 12 | 55 | 0 |
-| corpus metadata | 2834 | 2830 | 0 | 0 | 4 |
+| corpus metadata | 2861 | 2857 | 0 | 0 | 4 |
 | no basis found | 2431 | 26 | 384 | 315 | 1706 |
-| **all** | 30551 | 27720 | 684 | 437 | 1710 |
+| **all** | 37767 | 34936 | 684 | 437 | 1710 |
 
-On the front page, research summary, paper index, wiki and parameters file (20509 figures): simulation 9866, derived 1712, external source 6201, design parameter 294, illustrative projection 1135, corpus metadata 1253, no basis found 48.
+On the front page, research summary, paper index, wiki and parameters file (27608 figures): simulation 9866, derived 3108, external source 11904, design parameter 294, illustrative projection 1135, corpus metadata 1253, no basis found 48.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 30551. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 37767. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
 - the policy eras (`us-policy-eras.html`, `data/s75-us-eras.json`): 1923 figures: the model's results are simulation results, the historical series external sources;
-- the corrections log (`corrections.html`): 510 figures, classed corpus metadata because the log quotes the earlier and the current wording of each entry; each figure is traced on the page it concerns;
+- the corrections log (`corrections.html`): 513 figures, classed corpus metadata because the log quotes the earlier and the current wording of each entry; each figure is traced on the page it concerns;
 - dated notes added to the papers since October (withdrawn figures, the WIR Bank note, the Pencavel note, the programme-inflation figures): reviewed one by one in `tools/claims_review.py` (rules marked S102).
 
 Some figures from papers whose PDF has not been rebuilt since the page was edited carry new ids (the ids change with the surrounding text) and keep the class they had; the PDFs are rebuilt when their pages change. The WIR Bank sentence (first paragraph of the literature section of the integrated framework paper) is marked relabel and carries a dated note in the paper (Nov 28, 2026).
 
 Simulation: the Hub's simulation figures are generated blocks from release v5.9.23 (`tools/build_figures.py`, `data/releases/`); the BLEI paper still cites v4.4 (Full Integration, N = 5,000) with no command, seeds or results file, so those rows are marked to be rerun on a release with a recorded command.
 
-External sources: opened 6478, named in the text, not opened 492, cited, not opened 154, a standard fact or definition, not cited 8. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
+External sources: opened 12181, named in the text, not opened 495, cited, not opened 154, a standard fact or definition, not cited 8. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
 
+- IRS Corporation Income Tax Returns tables 2.1, 5.1, 5.2, 5.4 and 12, tax year 2022; BEA make and use tables 2022 (Sep 2024); read by tools/company_tax_inputs.py: opened Jan 2, 2027
 - NLIHC FY24 budget chart; Public Law 118-42: opened Dec 24, 2026
 - National Alliance to End Homelessness (2017): opened Dec 24, 2026
 - Pencavel (2015), The Economic Journal, opened for the Nov 20, 2026 note: opened
@@ -73,8 +74,8 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | citizens-internet-portal.html | 0 | 10 | 7 | 35 | 0 | 18 | 26 |
 | comedy.md | 0 | 0 | 0 | 0 | 0 | 34 | 0 |
 | community-monetary-development.html | 0 | 38 | 2 | 6 | 19 | 24 | 17 |
-| corporate-transformation.html | 0 | 165 | 56 | 24 | 8 | 52 | 7 |
-| corrections.html | 0 | 14 | 0 | 10 | 0 | 475 | 11 |
+| corporate-transformation.html | 0 | 210 | 56 | 24 | 8 | 64 | 7 |
+| corrections.html | 0 | 14 | 0 | 10 | 0 | 478 | 11 |
 | cultural-value-integration.html | 0 | 0 | 5 | 9 | 16 | 9 | 5 |
 | data/cannabis-evidence/protocol.md | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
 | data/cannabis-evidence/search-results-amendment2.json | 0 | 0 | 0 | 0 | 0 | 235 | 0 |
@@ -83,6 +84,8 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | data/cannabis-evidence/study-source-check.md | 0 | 0 | 0 | 0 | 0 | 28 | 0 |
 | data/charter-credit-study.json | 0 | 0 | 0 | 0 | 915 | 0 | 0 |
 | data/charter-credit-study.md | 0 | 0 | 0 | 0 | 158 | 0 | 0 |
+| data/company-tax-inputs.json | 0 | 0 | 5703 | 0 | 0 | 0 | 0 |
+| data/company-tax.json | 0 | 1396 | 0 | 0 | 0 | 0 | 0 |
 | data/corporate-transformation.json | 0 | 0 | 128 | 0 | 0 | 0 | 0 |
 | data/drug-policy-costs.json | 0 | 42 | 0 | 0 | 0 | 0 | 0 |
 | data/government-integration.json | 0 | 308 | 0 | 0 | 0 | 0 | 0 |
@@ -115,7 +118,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | papers/pdfs/cco-ptf-integrated-framework.pdf | 5 | 0 | 16 | 21 | 7 | 14 | 52 |
 | papers/pdfs/citizens-internet-portal.pdf | 0 | 10 | 6 | 35 | 0 | 18 | 28 |
 | papers/pdfs/community-monetary-development.pdf | 0 | 42 | 2 | 4 | 19 | 16 | 18 |
-| papers/pdfs/corporate-transformation.pdf | 0 | 155 | 63 | 26 | 3 | 55 | 6 |
+| papers/pdfs/corporate-transformation.pdf | 0 | 197 | 66 | 26 | 3 | 67 | 6 |
 | papers/pdfs/cultural-value-integration.pdf | 0 | 0 | 5 | 7 | 16 | 8 | 6 |
 | papers/pdfs/democratic-governance-pth.pdf | 0 | 0 | 3 | 10 | 0 | 14 | 42 |
 | papers/pdfs/drug-policy-reform.pdf | 0 | 0 | 45 | 10 | 0 | 80 | 529 |
