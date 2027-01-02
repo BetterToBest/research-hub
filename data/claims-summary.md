@@ -11,28 +11,28 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 30005 of 30009; keyword fallbacks: 4.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 30107 of 30111; keyword fallbacks: 4.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **30009** on 80 pages and PDFs. 1122 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **30111** on 80 pages and PDFs. 1137 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
 | simulation | 10054 | 10054 | 0 | 0 | 0 |
-| derived | 4317 | 4166 | 131 | 20 | 0 |
+| derived | 4409 | 4260 | 129 | 20 | 0 |
 | external source | 6915 | 6802 | 113 | 0 | 0 |
-| design parameter | 1766 | 1662 | 57 | 47 | 0 |
-| illustrative projection | 1724 | 1649 | 20 | 55 | 0 |
-| corpus metadata | 2732 | 2728 | 0 | 0 | 4 |
+| design parameter | 1766 | 1673 | 46 | 47 | 0 |
+| illustrative projection | 1726 | 1651 | 20 | 55 | 0 |
+| corpus metadata | 2740 | 2736 | 0 | 0 | 4 |
 | no basis found | 2501 | 13 | 390 | 392 | 1706 |
-| **all** | 30009 | 27074 | 711 | 514 | 1710 |
+| **all** | 30111 | 27189 | 698 | 514 | 1710 |
 
 On the front page, research summary, paper index, wiki and parameters file (20382 figures): simulation 9866, derived 1712, external source 6073, design parameter 295, illustrative projection 1135, corpus metadata 1253, no basis found 48.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 30009. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 30111. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
@@ -57,7 +57,7 @@ External sources: opened 6469, named in the text, not opened 270, cited, not ope
 - data/s87/SOURCES.md: each series, statute and page opened, with SHA-256; calculations in tools/build_s87_money.py and build_s87_part2.py: opened
 - uncited; ONDCP critique (ojp.gov/pdffiles1/ondcp/Portugal.pdf) for the deaths series: opened: ONDCP critique
 
-Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07, S5-08, S5-09, S5-10, S5-11, S5-12, S5-13) are carried in `prior_id` (the original claims-ledger draft was not brought over). S29 refine.ink ids are in `s29_id`: 38 ids are linked to figure rows. Valid headline or derivation items with no figure row to attach to (they concern formulas or wording; see the S29 triage): A01, A02, A03, A04, A05, A06, A08, B001, B003, B006, B009, B011, B013, B014, B016, B017, B018, B019, B022, B023, B025, B027, B028, B031, B032, B033, B034, B037, B050, B052, B055, B058, B061, B066, B067, B070, B074, B076, B084, B088, B092, B094, B096, B098, B101, B103, B108, B127.
+Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07, S5-08, S5-09, S5-10, S5-11, S5-12, S5-13) are carried in `prior_id` (the original claims-ledger draft was not brought over). S29 refine.ink ids are in `s29_id`: 35 ids are linked to figure rows. Valid headline or derivation items with no figure row to attach to (they concern formulas or wording; see the S29 triage): A01, A02, A03, A04, A05, A06, A08, B001, B003, B006, B009, B011, B013, B014, B016, B017, B018, B019, B022, B023, B025, B027, B028, B031, B032, B033, B034, B037, B050, B055, B058, B061, B066, B067, B070, B074, B076, B084, B092, B094, B098, B103, B108, B127.
 
 ## By page
 
@@ -121,13 +121,13 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | papers/pdfs/integrated-digital-governance.pdf | 0 | 0 | 1 | 20 | 0 | 26 | 43 |
 | papers/pdfs/optimal-transfer-design.pdf | 15 | 1 | 4 | 25 | 0 | 31 | 1 |
 | papers/pdfs/pth-government-integration.pdf | 0 | 412 | 99 | 99 | 57 | 53 | 8 |
-| papers/pdfs/pth-independent-financing.pdf | 0 | 433 | 44 | 59 | 103 | 29 | 0 |
+| papers/pdfs/pth-independent-financing.pdf | 0 | 479 | 44 | 59 | 105 | 33 | 0 |
 | papers/pdfs/public-trust-financial.pdf | 0 | 9 | 0 | 43 | 13 | 3 | 54 |
 | papers/pdfs/risk-mitigation-framework.pdf | 0 | 0 | 0 | 29 | 0 | 18 | 0 |
 | papers/pdfs/universal-implementation-framework.pdf | 0 | 0 | 0 | 49 | 1 | 7 | 17 |
 | papers/pdfs/us-real-estate-transformation.pdf | 0 | 6 | 0 | 29 | 4 | 5 | 40 |
 | pth-government-integration.html | 0 | 458 | 84 | 100 | 45 | 51 | 6 |
-| pth-independent-financing.html | 0 | 508 | 41 | 64 | 143 | 27 | 0 |
+| pth-independent-financing.html | 0 | 554 | 41 | 64 | 143 | 31 | 0 |
 | public-trust-financial.html | 0 | 8 | 0 | 47 | 14 | 4 | 54 |
 | publications.html | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | referendum.html | 0 | 0 | 0 | 21 | 0 | 6 | 1 |
