@@ -20,6 +20,7 @@ RENTS = ROOT / "data" / "pay-in" / "acs-2025-matched-rents.csv"     # Census ACS
 
 SOURCED = {
     "rented_homes": 44_600_000,             # Census, ACS 2019-2023 5-year release
+    "cleveland_median_sale_price": 145_000,  # Redfin, Cleveland housing market page, three months to Nov 2026 ($144,895), all home types
     "cleveland_vacant_for_sale": 1452,      # Census ACS 2025 1-year, B25004 (margin of error 704)
     "cleveland_lower_quartile_value": 77_000, # Census ACS 2025 1-year, B25076
     "rhfs_operating_cost_one_unit_year": 8670, # Census, Rental Housing Finance Survey 2024 infographic, 2023 mean (margin 1,109)
@@ -162,7 +163,10 @@ def cleveland(c):
     grid = lambda f: {str(g): {str(round(100 * v)): f(g, v) for v in (0.0001, .07, .15)} for g in (1.0, .75, .5)}
     reserve = (run0 + full) * 18
     a15 = need(base, 1.0, .15); each = c["price"] + reserve + pv([a15 * 12] * 30, .03)
-    return {"public_money_per_home_with_aid": round(each), "homes_per_10_million_with_aid": int(10e6 // each), "homes_per_10_million_with_aid_and_25000_rehab": int(10e6 // (each + 25_000)),
+    sale = SOURCED["cleveland_median_sale_price"] + each - c["price"]
+    return {"at_recent_sale_price": {"public_money_per_home_with_aid": round(sale), "homes_per_10_million": int(10e6 // sale), "homes_per_10_million_with_25000_rehab": int(10e6 // (sale + 25_000)),
+                                     "above_census_value_pct": round(100 * (SOURCED["cleveland_median_sale_price"] / c["price"] - 1))},
+            "public_money_per_home_with_aid": round(each), "homes_per_10_million_with_aid": int(10e6 // each), "homes_per_10_million_with_aid_and_25000_rehab": int(10e6 // (each + 25_000)),
             "payment": round(base), "running": round(run0), "repairs": round(full), "by_grant_and_cents": grid(lambda g, v: need(base, g, v)), "at_90pct_of_3br_rent": grid(lambda g, v: need(.9 * c["rent_3br"], g, v)),
             "by_income_full_grant": {str(s): {"income": round(c["renter_income"] * s), "payment": round(base * s), **{str(round(100 * v)): need(base * s, 1.0, v) for v in (0.0001, .07, .15)}} for s in (.5, .8, 1.0, 1.25)},
             "by_repairs_full_grant_15": {str(r): need(base, 1.0, .15, repairs=r) for r in (40, 150, round(full))},

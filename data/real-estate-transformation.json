@@ -1,6 +1,7 @@
 {
  "sourced": {
   "rented_homes": 44600000,
+  "cleveland_median_sale_price": 145000,
   "cleveland_vacant_for_sale": 1452,
   "cleveland_lower_quartile_value": 77000,
   "rhfs_operating_cost_one_unit_year": 8670,
@@ -1530,6 +1531,12 @@
   "sale_to_next_trust_loan_supported": 72899
  },
  "cleveland_break_even": {
+  "at_recent_sale_price": {
+   "public_money_per_home_with_aid": 177131,
+   "homes_per_10_million": 56,
+   "homes_per_10_million_with_25000_rehab": 49,
+   "above_census_value_pct": 18
+  },
   "public_money_per_home_with_aid": 154731,
   "homes_per_10_million_with_aid": 64,
   "homes_per_10_million_with_aid_and_25000_rehab": 55,
