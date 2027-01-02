@@ -5,6 +5,8 @@ Order of events each year: payments in, running costs, loan payment, repair depo
 refilled before the payout fund gets anything; refinancing in its year if the lender's tests pass; credits recorded; households leave and
 claims are fixed at the last published value and join the queue; assets are compared with all claims, and if they fall short every claim, queued or
 current, is cut by the same share (one pool, each claim counted once); then the queue is paid from the payout fund and new households move in.
+Money rules of Jan 2, 2027: reserve_months of costs are raised; paydown_months of them cut the loan on day one (not raised where there is no loan to cut),
+repair_months start the repair fund, the rest is the operating reserve. All off = the first rules. Repairs are smooth here, so no repair money comes back.
 Each year's cash and queue are reconciled (assert). cut_first=False pays the queue before the comparison, the order used before Jan 2, 2027.
 """
 
@@ -18,7 +20,8 @@ def bal(p, k, r, n=360):
 
 BASE = dict(price=125_000, payment=1426.2, credit=.75, run=8950 / 12, repairs=40.0, vac=.05, rate=.072, cover=1.15, loan=None, reserve_months=18,
             cents=.15, protected=0.0, wait=5, exits=.10, early_exits=None, involuntary=0.0, cap=.5, hardship=0.0, ltv=.80, fee=.02, cap_rate=.072, refi_years=(10, 20), aid=0.0,
-            extra_cost=0.0, grow_pay=0.0, grow_cost=0.0, grow_price=0.0, shocks={}, value_factor=1.0, write_down=True, cut_first=True, graduated=False, savings_rate=0.0, savings_admin=0.0, fund_rate=0.0, years=30)
+            extra_cost=0.0, grow_pay=0.0, grow_cost=0.0, grow_price=0.0, shocks={}, value_factor=1.0, write_down=True, cut_first=True, graduated=False, savings_rate=0.0, savings_admin=0.0, fund_rate=0.0, years=30,
+            paydown_months=0, repair_months=0, target_grows=False)
 
 def net_income(c, y=1):
     return c["payment"] * (1 + c["grow_pay"]) ** (y - 1) * (1 - c["vac"]) + c["aid"] - (c["run"] + c["repairs"] + c["extra_cost"]) * (1 + c["grow_cost"]) ** (y - 1)
@@ -32,8 +35,13 @@ def run(**kw):
     loan0 = c["loan"] if c["loan"] is not None else min(c["price"], size_loan(net_income(planned), c))
     N = c["years"]
     debt = pmt(loan0, c["rate"]) if loan0 else 0.0
-    opening = (c["run"] + c["repairs"] + debt) * c["reserve_months"]
-    reserve, fund, repair, loan, age = opening, 0.0, 0.0, loan0, 0
+    month = c["run"] + c["repairs"] + debt
+    opening = month * (c["reserve_months"] - c["paydown_months"] - c["repair_months"]); start_repair = month * c["repair_months"]
+    paydown = min(loan0, month * c["paydown_months"])
+    if paydown: loan0 -= paydown; debt = pmt(loan0, c["rate"]) if loan0 else 0.0
+    def target_reserve(y): return opening + ((c["run"] + c["repairs"]) * (c["reserve_months"] - c["paydown_months"] - c["repair_months"]) * ((1 + c["grow_cost"]) ** (y - 1) - 1) if c["target_grows"] else 0.0)
+    raised, first_loan = opening + start_repair + paydown, loan0
+    reserve, fund, repair, loan, age = opening, 0.0, start_repair, loan0, 0
     homes = [1.0] + [0.0] * N                   # homes[t]: share of homes whose household has t full years
     cred = [0.0] * (N + 1)                      # credits recorded by that cohort
     acct = [0.0] * (N + 1)                      # protected accounts by cohort, owned by residents outright
@@ -58,13 +66,13 @@ def run(**kw):
         r0, f0 = reserve, fund
         if surplus < 0: reserve += surplus
         else:
-            top = min(surplus, max(0.0, opening - reserve)); reserve += top; fund += surplus - top
-        repair += deposit; spent = repair if y % 10 == 0 else 0.0; repair -= spent
+            top = min(surplus, max(0.0, target_reserve(y) - reserve)); reserve += top; fund += surplus - top
+        repair += deposit; spent = repair - start_repair if y % 10 == 0 else 0.0; repair -= spent
         age += 12; loan = max(0.0, bal(loan0, age, c["rate"])) if loan0 else 0.0
         trend = net_income(c, y)
         restricted = max(0.0, trend * 12 / c["cap_rate"]) * (c["value_factor"] if y >= 5 else 1)
         drawn = 0.0; fee = 0.0
-        if y in c["refi_years"] and not s.get("no_refi") and reserve >= opening - 1:
+        if y in c["refi_years"] and not s.get("no_refi") and reserve >= target_reserve(y) - 1:
             new = min(c["ltv"] * restricted, size_loan(trend * s.get("dscr", 1), c)); f = c["fee"] * new
             if new - loan - f > 0:
                 drawn, fee = new - loan - f, f; fund += drawn; loan0 = loan = new; age = 0; debt = pmt(new, c["rate"])
@@ -127,7 +135,7 @@ def run(**kw):
                          published_cents=100 * value, net_stake_restricted=restricted + fund + repair + reserve - loan - (vested + unvested) * top_value - owed,
                          coverage_12_months=(fund * c["cap"] / next_due) if next_due > 1 else None))
     worst = max([w for w, _ in waits] + [N - q[0] for q in queue] + [0])
-    return dict(rows=rows, opening_reserve=opening, loan_opening=rows and (c["loan"] if c["loan"] is not None else min(c["price"], size_loan(net_income(planned), c))),
+    return dict(rows=rows, opening_reserve=opening, opening_repair_fund=start_repair, paydown=paydown, raised=raised, loan_opening=first_loan,
                 breach=any(r["queued_over_12_months"] > .01 * max(1, r["new_claims"]) and r["queued_over_12_months"] > 5 for r in rows) , worst_wait=worst,
                 within_12_months_pct=round(100 * sum(k for w, k in waits if w <= 1) / asked) if asked else None,
                 paid_total=paid, asked=asked, cut=cut, arrears_end=rows[-1]["queued_claims"], lowest_reserve=min(r["operating_reserve"] for r in rows),
