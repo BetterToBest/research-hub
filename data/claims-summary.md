@@ -11,33 +11,33 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 41571 of 41583; keyword fallbacks: 12.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 41574 of 41586; keyword fallbacks: 12.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **41583** on 83 pages and PDFs. 1635 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **41586** on 83 pages and PDFs. 1635 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
 | simulation | 10054 | 10054 | 0 | 0 | 0 |
-| derived | 15202 | 15057 | 125 | 20 | 0 |
+| derived | 15204 | 15059 | 125 | 20 | 0 |
 | external source | 7168 | 7055 | 113 | 0 | 0 |
 | design parameter | 2094 | 2009 | 48 | 37 | 0 |
 | illustrative projection | 1690 | 1623 | 12 | 55 | 0 |
-| corpus metadata | 2975 | 2971 | 0 | 0 | 4 |
+| corpus metadata | 2976 | 2972 | 0 | 0 | 4 |
 | no basis found | 2400 | 13 | 383 | 298 | 1706 |
-| **all** | 41583 | 38782 | 681 | 410 | 1710 |
+| **all** | 41586 | 38785 | 681 | 410 | 1710 |
 
 On the front page, research summary, paper index, wiki and parameters file (28377 figures): simulation 9866, derived 9702, external source 6073, design parameter 293, illustrative projection 1140, corpus metadata 1257, no basis found 46.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 41583. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 41586. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
 - the policy eras (`us-policy-eras.html`, `data/s75-us-eras.json`): 1923 figures: the model's results are simulation results, the historical series external sources;
-- the corrections log (`corrections.html`): 575 figures, classed corpus metadata because the log quotes the earlier and the current wording of each entry; each figure is traced on the page it concerns;
+- the corrections log (`corrections.html`): 576 figures, classed corpus metadata because the log quotes the earlier and the current wording of each entry; each figure is traced on the page it concerns;
 - dated notes added to the papers since October (withdrawn figures, the WIR Bank note, the Pencavel note, the programme-inflation figures): reviewed one by one in `tools/claims_review.py` (rules marked S102).
 
 Some figures from papers whose PDF has not been rebuilt since the page was edited carry new ids (the ids change with the surrounding text) and keep the class they had; the PDFs are rebuilt when their pages change. The WIR Bank sentence (first paragraph of the literature section of the integrated framework paper) is marked relabel and carries a dated note in the paper (Nov 28, 2026).
@@ -79,7 +79,7 @@ Earlier records merged: the session-5 claims records (S5-05, S5-06, S5-07, S5-08
 | comedy.md | 0 | 0 | 0 | 0 | 0 | 34 | 0 |
 | community-monetary-development.html | 0 | 38 | 2 | 6 | 19 | 24 | 17 |
 | corporate-transformation.html | 0 | 15 | 15 | 19 | 10 | 17 | 42 |
-| corrections.html | 0 | 14 | 0 | 10 | 0 | 540 | 11 |
+| corrections.html | 0 | 14 | 0 | 10 | 0 | 541 | 11 |
 | cultural-value-integration.html | 0 | 0 | 5 | 9 | 16 | 9 | 5 |
 | data/cannabis-evidence/protocol.md | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
 | data/cannabis-evidence/search-results-amendment2.json | 0 | 0 | 0 | 0 | 0 | 235 | 0 |
@@ -135,7 +135,7 @@ Earlier records merged: the session-5 claims records (S5-05, S5-06, S5-07, S5-08
 | papers/pdfs/public-trust-financial.pdf | 0 | 28 | 0 | 44 | 13 | 3 | 47 |
 | papers/pdfs/risk-mitigation-framework.pdf | 0 | 0 | 0 | 29 | 0 | 18 | 0 |
 | papers/pdfs/universal-implementation-framework.pdf | 0 | 0 | 0 | 49 | 1 | 7 | 17 |
-| papers/pdfs/us-real-estate-transformation.pdf | 0 | 1186 | 130 | 201 | 0 | 74 | 0 |
+| papers/pdfs/us-real-estate-transformation.pdf | 0 | 1187 | 130 | 201 | 0 | 74 | 0 |
 | pth-government-integration.html | 0 | 515 | 90 | 100 | 46 | 50 | 6 |
 | pth-independent-financing.html | 0 | 596 | 41 | 63 | 123 | 29 | 0 |
 | public-trust-financial.html | 0 | 27 | 0 | 48 | 14 | 4 | 46 |
@@ -147,7 +147,7 @@ Earlier records merged: the session-5 claims records (S5-05, S5-06, S5-07, S5-08
 | universal-implementation-framework.html | 0 | 0 | 0 | 48 | 1 | 6 | 17 |
 | us-money-history.html | 0 | 0 | 207 | 0 | 0 | 2 | 0 |
 | us-policy-eras.html | 128 | 0 | 92 | 0 | 0 | 2 | 0 |
-| us-real-estate-transformation.html | 0 | 1419 | 108 | 178 | 0 | 80 | 0 |
+| us-real-estate-transformation.html | 0 | 1420 | 108 | 178 | 0 | 80 | 0 |
 | wiki/faq.html | 2 | 0 | 2 | 27 | 1 | 9 | 1 |
 | wiki/glossary.html | 0 | 0 | 2 | 23 | 15 | 6 | 1 |
 | wiki/implementation-roadmap.html | 0 | 0 | 0 | 42 | 0 | 3 | 7 |
