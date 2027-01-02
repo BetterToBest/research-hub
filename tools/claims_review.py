@@ -49,6 +49,7 @@ REVIEW = [
     (r"^data/pay-in-model\.json$", ALL, DER, "calculation", "keep", "tools/build_pay_in_model.py", "recomputed by the script", "each input is sourced or labelled an assumption in the script"),
     (r"^data/pay-in/", ALL, EXT, "fact", "keep", "Census ACS 2025 1-year, B25077, B25064, B25119, B01003, B25003", "downloaded Dec 28, 2026", ""),
     (r"^data/company-tax-inputs\.json$", ALL, EXT, "fact", "keep", "IRS Corporation Income Tax Returns tables 2.1, 5.1, 5.2, 5.4 and 12, tax year 2022; BEA make and use tables 2022 (Sep 2024); read by tools/company_tax_inputs.py", "opened Jan 2, 2027", ""),
+    (r"^data/company-tax-households\.json$", ALL, DER, "calculation", "keep", "tools/build_company_tax_households.py", "recomputed by the script", "the split between buyers, workers and owners is an assumption set in research-update prereg/2027-01-company-tax-households.md"),
     (r"^data/company-tax-years\.json$", ALL, DER, "calculation", "keep", "tools/build_company_tax_years.py", "recomputed by the script", "the plan and its amendments 2 and 3 are in research-update prereg/2027-01-company-tax.md"),
     (r"^data/company-tax\.json$", ALL, DER, "calculation", "keep", "tools/build_company_tax.py", "recomputed by the script", "response cases are set in the preregistration, amendment 1"),
     (r"^data/government-integration\.json$", ALL, DER, "calculation", "keep", "tools/build_government_integration.py", "recomputed by the script", "the inputs are the paper's assumptions, labelled in the text"),

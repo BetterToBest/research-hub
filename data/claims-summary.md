@@ -11,28 +11,28 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 38569 of 38573; keyword fallbacks: 4.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 38721 of 38725; keyword fallbacks: 4.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **38573** on 84 pages and PDFs. 1115 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **38725** on 85 pages and PDFs. 1115 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
 | simulation | 10054 | 10054 | 0 | 0 | 0 |
-| derived | 6813 | 6664 | 129 | 20 | 0 |
+| derived | 6965 | 6816 | 129 | 20 | 0 |
 | external source | 12877 | 12764 | 113 | 0 | 0 |
 | design parameter | 1785 | 1692 | 46 | 47 | 0 |
 | illustrative projection | 1714 | 1647 | 12 | 55 | 0 |
 | corpus metadata | 2898 | 2894 | 0 | 0 | 4 |
 | no basis found | 2432 | 27 | 384 | 315 | 1706 |
-| **all** | 38573 | 35742 | 684 | 437 | 1710 |
+| **all** | 38725 | 35894 | 684 | 437 | 1710 |
 
-On the front page, research summary, paper index, wiki and parameters file (28185 figures): simulation 9866, derived 3645, external source 11944, design parameter 294, illustrative projection 1135, corpus metadata 1253, no basis found 48.
+On the front page, research summary, paper index, wiki and parameters file (28337 figures): simulation 9866, derived 3797, external source 11944, design parameter 294, illustrative projection 1135, corpus metadata 1253, no basis found 48.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 38573. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 38725. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
@@ -84,6 +84,7 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | data/cannabis-evidence/study-source-check.md | 0 | 0 | 0 | 0 | 0 | 28 | 0 |
 | data/charter-credit-study.json | 0 | 0 | 0 | 0 | 915 | 0 | 0 |
 | data/charter-credit-study.md | 0 | 0 | 0 | 0 | 158 | 0 | 0 |
+| data/company-tax-households.json | 0 | 152 | 0 | 0 | 0 | 0 | 0 |
 | data/company-tax-inputs.json | 0 | 0 | 5703 | 0 | 0 | 0 | 0 |
 | data/company-tax-years.json | 0 | 537 | 0 | 0 | 0 | 0 | 0 |
 | data/company-tax.json | 0 | 1396 | 0 | 0 | 0 | 0 | 0 |
