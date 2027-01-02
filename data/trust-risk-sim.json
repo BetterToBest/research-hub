@@ -1,0 +1,5338 @@
+{
+ "prereg": "research-update prereg/2027-01-housing-trust-risk.md",
+ "command": "python3 tools/trust_risk_sim.py --part i/4 for i = 0 to 3, then --join",
+ "numpy": "2.5.3",
+ "networks": 200,
+ "seeds": [
+  1,
+  200
+ ],
+ "aid_a_month_from_the_yearly_ledger": {
+  "7 cents, five-year wait": 0.0,
+  "7 cents, a fifth a year": 1.9,
+  "15 cents, five-year wait": 46.8,
+  "15 cents, a fifth a year": 55.6
+ },
+ "Q1 yearly ledger": {
+  "paid_over_30_years": 15588,
+  "payout_fund_at_year_30": 665,
+  "paid_within_12_months_pct": 99
+ },
+ "Q1 monthly ledger, smooth": {
+  "paid_over_30_years": 14869,
+  "payout_fund_at_year_30": 1384,
+  "paid_within_12_months_pct": 100
+ },
+ "paired_differences_in_failing_trusts_points": {
+  "7 cents, downturns none: a fifth a year minus five-year wait": [
+   0.8,
+   -0.0,
+   1.7
+  ],
+  "7 cents, downturns local: a fifth a year minus five-year wait": [
+   0.7,
+   0.0,
+   1.3
+  ],
+  "7 cents, downturns shared: a fifth a year minus five-year wait": [
+   0.2,
+   -0.2,
+   0.5
+  ],
+  "7 cents, five-year wait: downturns local minus none": [
+   17.0,
+   13.9,
+   20.1
+  ],
+  "7 cents, five-year wait: downturns shared minus none": [
+   17.5,
+   14.4,
+   20.6
+  ],
+  "7 cents, a fifth a year: downturns local minus none": [
+   16.8,
+   13.8,
+   19.8
+  ],
+  "7 cents, a fifth a year: downturns shared minus none": [
+   16.8,
+   13.7,
+   19.9
+  ],
+  "15 cents, downturns none: a fifth a year minus five-year wait": [
+   -4.5,
+   -6.1,
+   -2.9
+  ],
+  "15 cents, downturns local: a fifth a year minus five-year wait": [
+   -1.8,
+   -2.9,
+   -0.8
+  ],
+  "15 cents, downturns shared: a fifth a year minus five-year wait": [
+   -2.5,
+   -3.7,
+   -1.3
+  ],
+  "15 cents, five-year wait: downturns local minus none": [
+   17.8,
+   14.5,
+   21.2
+  ],
+  "15 cents, five-year wait: downturns shared minus none": [
+   17.7,
+   14.3,
+   21.1
+  ],
+  "15 cents, a fifth a year: downturns local minus none": [
+   20.5,
+   17.0,
+   24.0
+  ],
+  "15 cents, a fifth a year: downturns shared minus none": [
+   19.7,
+   16.2,
+   23.1
+  ]
+ },
+ "support_needed_a_month": {
+  "7 cents, five-year wait, downturns none": 75,
+  "7 cents, five-year wait, downturns shared": 150,
+  "7 cents, a fifth a year, downturns none": 100,
+  "7 cents, a fifth a year, downturns shared": 150,
+  "15 cents, five-year wait, downturns none": 100,
+  "15 cents, five-year wait, downturns shared": 150,
+  "15 cents, a fifth a year, downturns none": 75,
+  "15 cents, a fifth a year, downturns shared": 150
+ },
+ "rows": {
+  "Q1: random departures only": {
+   "trusts_failing_pct": [
+    8.5,
+    4.6,
+    12.4
+   ],
+   "networks_with_a_failing_trust_pct": [
+    8.5,
+    4.6,
+    12.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.4,
+    0.2,
+    0.7
+   ],
+   "transfers_settled_12_months_pct": null,
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": 28.7,
+   "late_claims_delay_months_median_and_95th": [
+    16,
+    22
+   ],
+   "leavers_with_no_claim_pct": [
+    50.2,
+    49.7,
+    50.6
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": null,
+   "cash_per_leaver": [
+    4711,
+    52
+   ],
+   "income_lost_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "paid_per_home_30_years": 14710,
+   "payout_fund_per_home_year_30": 1543
+  },
+  "Q1: + empty homes": {
+   "trusts_failing_pct": [
+    23.5,
+    17.6,
+    29.4
+   ],
+   "networks_with_a_failing_trust_pct": [
+    23.5,
+    17.6,
+    29.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.4,
+    1.5,
+    3.3
+   ],
+   "transfers_settled_12_months_pct": null,
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": 28.3,
+   "late_claims_delay_months_median_and_95th": [
+    20,
+    43
+   ],
+   "leavers_with_no_claim_pct": [
+    50.1,
+    49.6,
+    50.6
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": null,
+   "cash_per_leaver": [
+    4789,
+    69
+   ],
+   "income_lost_pct": [
+    2.5,
+    2.5,
+    2.6
+   ],
+   "paid_per_home_30_years": 14555,
+   "payout_fund_per_home_year_30": 1824
+  },
+  "Q1: + missed payments": {
+   "trusts_failing_pct": [
+    17.5,
+    12.2,
+    22.8
+   ],
+   "networks_with_a_failing_trust_pct": [
+    17.5,
+    12.2,
+    22.8
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.2,
+    1.3,
+    3.1
+   ],
+   "transfers_settled_12_months_pct": null,
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": 27.8,
+   "late_claims_delay_months_median_and_95th": [
+    24,
+    49
+   ],
+   "leavers_with_no_claim_pct": [
+    51.3,
+    50.8,
+    51.8
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": null,
+   "cash_per_leaver": [
+    4624,
+    63
+   ],
+   "income_lost_pct": [
+    4.9,
+    4.8,
+    4.9
+   ],
+   "paid_per_home_30_years": 14666,
+   "payout_fund_per_home_year_30": 2310
+  },
+  "Q1: + lumpy repairs": {
+   "trusts_failing_pct": [
+    69.0,
+    62.6,
+    75.4
+   ],
+   "networks_with_a_failing_trust_pct": [
+    69.0,
+    62.6,
+    75.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    35.4,
+    30.6,
+    40.1
+   ],
+   "transfers_settled_12_months_pct": null,
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    19.5,
+    14.0,
+    25.0
+   ],
+   "year_of_first_failure_median": 15.7,
+   "late_claims_delay_months_median_and_95th": [
+    46,
+    144
+   ],
+   "leavers_with_no_claim_pct": [
+    51.3,
+    50.8,
+    51.8
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": null,
+   "cash_per_leaver": [
+    3708,
+    157
+   ],
+   "income_lost_pct": [
+    4.9,
+    4.8,
+    4.9
+   ],
+   "paid_per_home_30_years": 11697,
+   "payout_fund_per_home_year_30": 951
+  },
+  "Q1: + cost differences": {
+   "trusts_failing_pct": [
+    57.5,
+    50.6,
+    64.4
+   ],
+   "networks_with_a_failing_trust_pct": [
+    57.5,
+    50.6,
+    64.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    44.4,
+    38.3,
+    50.5
+   ],
+   "transfers_settled_12_months_pct": null,
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": [
+    0.7,
+    0,
+    1.4
+   ],
+   "trusts_failing_by_year_10_pct": [
+    36.5,
+    29.8,
+    43.2
+   ],
+   "year_of_first_failure_median": 7.6,
+   "late_claims_delay_months_median_and_95th": [
+    59,
+    184
+   ],
+   "leavers_with_no_claim_pct": [
+    51.3,
+    50.8,
+    51.8
+   ],
+   "reserve_gone_pct": [
+    1.5,
+    0,
+    3.2
+   ],
+   "moves_met_pct": null,
+   "cash_per_leaver": [
+    3010,
+    262
+   ],
+   "income_lost_pct": [
+    4.9,
+    4.8,
+    4.9
+   ],
+   "paid_per_home_30_years": 9500,
+   "payout_fund_per_home_year_30": 5139
+  },
+  "Q1: departures and missed payments only": {
+   "trusts_failing_pct": [
+    5.0,
+    2.0,
+    8.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    5.0,
+    2.0,
+    8.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.4,
+    0.0,
+    0.8
+   ],
+   "transfers_settled_12_months_pct": null,
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": 29.3,
+   "late_claims_delay_months_median_and_95th": [
+    17,
+    29
+   ],
+   "leavers_with_no_claim_pct": [
+    51.3,
+    50.8,
+    51.7
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": null,
+   "cash_per_leaver": [
+    4562,
+    52
+   ],
+   "income_lost_pct": [
+    2.3,
+    2.2,
+    2.3
+   ],
+   "paid_per_home_30_years": 14876,
+   "payout_fund_per_home_year_30": 2827
+  },
+  "Q1: departures and lumpy repairs only": {
+   "trusts_failing_pct": [
+    78.0,
+    72.2,
+    83.8
+   ],
+   "networks_with_a_failing_trust_pct": [
+    78.0,
+    72.2,
+    83.8
+   ],
+   "vested_leavers_late_or_short_pct": [
+    39.9,
+    34.9,
+    44.9
+   ],
+   "transfers_settled_12_months_pct": null,
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    22.0,
+    16.2,
+    27.8
+   ],
+   "year_of_first_failure_median": 16.3,
+   "late_claims_delay_months_median_and_95th": [
+    48,
+    135
+   ],
+   "leavers_with_no_claim_pct": [
+    50.2,
+    49.7,
+    50.6
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": null,
+   "cash_per_leaver": [
+    3632,
+    150
+   ],
+   "income_lost_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "paid_per_home_30_years": 11311,
+   "payout_fund_per_home_year_30": 592
+  },
+  "Q1: departures and cost differences only": {
+   "trusts_failing_pct": [
+    49.0,
+    42.1,
+    55.9
+   ],
+   "networks_with_a_failing_trust_pct": [
+    49.0,
+    42.1,
+    55.9
+   ],
+   "vested_leavers_late_or_short_pct": [
+    32.8,
+    27.2,
+    38.4
+   ],
+   "transfers_settled_12_months_pct": null,
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": [
+    0.6,
+    0.0,
+    1.2
+   ],
+   "trusts_failing_by_year_10_pct": [
+    21.0,
+    15.3,
+    26.7
+   ],
+   "year_of_first_failure_median": 11.7,
+   "late_claims_delay_months_median_and_95th": [
+    46,
+    163
+   ],
+   "leavers_with_no_claim_pct": [
+    50.2,
+    49.7,
+    50.6
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": null,
+   "cash_per_leaver": [
+    3436,
+    248
+   ],
+   "income_lost_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "paid_per_home_30_years": 10705,
+   "payout_fund_per_home_year_30": 6734
+  },
+  "Q2: first charter": {
+   "trusts_failing_pct": [
+    57.2,
+    53.0,
+    61.3
+   ],
+   "networks_with_a_failing_trust_pct": [
+    91.5,
+    87.6,
+    95.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    42.1,
+    38.5,
+    45.6
+   ],
+   "transfers_settled_12_months_pct": [
+    64.5,
+    61.4,
+    67.7
+   ],
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": [
+    0.5,
+    0.2,
+    0.8
+   ],
+   "trusts_failing_by_year_10_pct": [
+    35.0,
+    31.2,
+    38.8
+   ],
+   "year_of_first_failure_median": 8.6,
+   "late_claims_delay_months_median_and_95th": [
+    54,
+    162
+   ],
+   "leavers_with_no_claim_pct": [
+    44.4,
+    44.1,
+    44.7
+   ],
+   "reserve_gone_pct": [
+    0.8,
+    0.1,
+    1.6
+   ],
+   "moves_met_pct": [
+    78.4,
+    77.9,
+    78.9
+   ],
+   "cash_per_leaver": [
+    3983,
+    183
+   ],
+   "income_lost_pct": [
+    4.7,
+    4.7,
+    4.7
+   ],
+   "paid_per_home_30_years": 9699,
+   "payout_fund_per_home_year_30": 5222
+  },
+  "Q2: forced only": {
+   "trusts_failing_pct": [
+    60.7,
+    56.6,
+    64.7
+   ],
+   "networks_with_a_failing_trust_pct": [
+    94.5,
+    91.3,
+    97.7
+   ],
+   "vested_leavers_late_or_short_pct": [
+    43.3,
+    39.8,
+    46.8
+   ],
+   "transfers_settled_12_months_pct": [
+    59.6,
+    56.3,
+    62.9
+   ],
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": [
+    0.6,
+    0.2,
+    0.9
+   ],
+   "trusts_failing_by_year_10_pct": [
+    40.3,
+    36.4,
+    44.3
+   ],
+   "year_of_first_failure_median": 7.0,
+   "late_claims_delay_months_median_and_95th": [
+    56,
+    178
+   ],
+   "leavers_with_no_claim_pct": [
+    31.7,
+    31.4,
+    32.0
+   ],
+   "reserve_gone_pct": [
+    1.0,
+    0.2,
+    1.8
+   ],
+   "moves_met_pct": [
+    80.1,
+    79.5,
+    80.7
+   ],
+   "cash_per_leaver": [
+    3832,
+    183
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 10004,
+   "payout_fund_per_home_year_30": 4781
+  },
+  "Q2: deaths only": {
+   "trusts_failing_pct": [
+    58.8,
+    54.7,
+    62.9
+   ],
+   "networks_with_a_failing_trust_pct": [
+    93.0,
+    89.5,
+    96.5
+   ],
+   "vested_leavers_late_or_short_pct": [
+    42.1,
+    38.5,
+    45.6
+   ],
+   "transfers_settled_12_months_pct": [
+    63.0,
+    59.7,
+    66.3
+   ],
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": [
+    0.5,
+    0.2,
+    0.8
+   ],
+   "trusts_failing_by_year_10_pct": [
+    37.5,
+    33.6,
+    41.4
+   ],
+   "year_of_first_failure_median": 7.9,
+   "late_claims_delay_months_median_and_95th": [
+    56,
+    170
+   ],
+   "leavers_with_no_claim_pct": [
+    39.3,
+    39.0,
+    39.7
+   ],
+   "reserve_gone_pct": [
+    1.0,
+    0.2,
+    1.8
+   ],
+   "moves_met_pct": [
+    79.2,
+    78.6,
+    79.7
+   ],
+   "cash_per_leaver": [
+    3928,
+    182
+   ],
+   "income_lost_pct": [
+    4.7,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 9826,
+   "payout_fund_per_home_year_30": 5065
+  },
+  "Q2: hardship only": {
+   "trusts_failing_pct": [
+    61.0,
+    56.8,
+    65.2
+   ],
+   "networks_with_a_failing_trust_pct": [
+    93.5,
+    90.1,
+    96.9
+   ],
+   "vested_leavers_late_or_short_pct": [
+    45.5,
+    41.8,
+    49.2
+   ],
+   "transfers_settled_12_months_pct": [
+    60.7,
+    57.4,
+    63.9
+   ],
+   "hardship_draws_late_or_short_pct": [
+    12.5,
+    10.3,
+    14.8
+   ],
+   "claims_cut_pct": [
+    0.5,
+    0.2,
+    0.7
+   ],
+   "trusts_failing_by_year_10_pct": [
+    39.3,
+    35.3,
+    43.4
+   ],
+   "year_of_first_failure_median": 7.5,
+   "late_claims_delay_months_median_and_95th": [
+    46,
+    156
+   ],
+   "leavers_with_no_claim_pct": [
+    44.4,
+    44.1,
+    44.7
+   ],
+   "reserve_gone_pct": [
+    0.8,
+    0.1,
+    1.6
+   ],
+   "moves_met_pct": [
+    78.4,
+    77.9,
+    78.9
+   ],
+   "cash_per_leaver": [
+    4154,
+    196
+   ],
+   "income_lost_pct": [
+    4.7,
+    4.7,
+    4.7
+   ],
+   "paid_per_home_30_years": 10114,
+   "payout_fund_per_home_year_30": 4807
+  },
+  "Q2: returns only": {
+   "trusts_failing_pct": [
+    57.3,
+    53.2,
+    61.5
+   ],
+   "networks_with_a_failing_trust_pct": [
+    91.5,
+    87.6,
+    95.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    42.3,
+    38.7,
+    45.9
+   ],
+   "transfers_settled_12_months_pct": [
+    64.3,
+    61.2,
+    67.4
+   ],
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": [
+    0.5,
+    0.2,
+    0.8
+   ],
+   "trusts_failing_by_year_10_pct": [
+    35.7,
+    31.8,
+    39.5
+   ],
+   "year_of_first_failure_median": 8.5,
+   "late_claims_delay_months_median_and_95th": [
+    54,
+    163
+   ],
+   "leavers_with_no_claim_pct": [
+    43.9,
+    43.6,
+    44.2
+   ],
+   "reserve_gone_pct": [
+    0.8,
+    0.1,
+    1.6
+   ],
+   "moves_met_pct": [
+    78.4,
+    77.9,
+    78.9
+   ],
+   "cash_per_leaver": [
+    4009,
+    185
+   ],
+   "income_lost_pct": [
+    4.7,
+    4.7,
+    4.7
+   ],
+   "paid_per_home_30_years": 9763,
+   "payout_fund_per_home_year_30": 5156
+  },
+  "Q3-4: 7 cents, five-year wait, downturns none": {
+   "trusts_failing_pct": [
+    65.5,
+    61.5,
+    69.5
+   ],
+   "networks_with_a_failing_trust_pct": [
+    96.5,
+    93.9,
+    99.1
+   ],
+   "vested_leavers_late_or_short_pct": [
+    47.7,
+    44.1,
+    51.3
+   ],
+   "transfers_settled_12_months_pct": [
+    54.7,
+    51.3,
+    58.2
+   ],
+   "hardship_draws_late_or_short_pct": [
+    18.4,
+    15.8,
+    21.0
+   ],
+   "claims_cut_pct": [
+    0.6,
+    0.2,
+    1.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    46.8,
+    42.6,
+    51.1
+   ],
+   "year_of_first_failure_median": 6.2,
+   "late_claims_delay_months_median_and_95th": [
+    49,
+    158
+   ],
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    1.0,
+    0.2,
+    1.8
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    3892,
+    194
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 10463,
+   "payout_fund_per_home_year_30": 4264
+  },
+  "Q3-4: 7 cents, five-year wait, downturns local": {
+   "trusts_failing_pct": [
+    82.5,
+    79.2,
+    85.8
+   ],
+   "networks_with_a_failing_trust_pct": [
+    98.5,
+    96.8,
+    100
+   ],
+   "vested_leavers_late_or_short_pct": [
+    63.9,
+    60.6,
+    67.3
+   ],
+   "transfers_settled_12_months_pct": [
+    38.8,
+    35.6,
+    42.0
+   ],
+   "hardship_draws_late_or_short_pct": [
+    39.2,
+    35.8,
+    42.7
+   ],
+   "claims_cut_pct": [
+    0.7,
+    0.2,
+    1.2
+   ],
+   "trusts_failing_by_year_10_pct": [
+    63.7,
+    59.4,
+    68.0
+   ],
+   "year_of_first_failure_median": 5.8,
+   "late_claims_delay_months_median_and_95th": [
+    52,
+    180
+   ],
+   "leavers_with_no_claim_pct": [
+    28.2,
+    28.0,
+    28.5
+   ],
+   "reserve_gone_pct": [
+    2.2,
+    0.9,
+    3.4
+   ],
+   "moves_met_pct": [
+    84.6,
+    84.1,
+    85.1
+   ],
+   "cash_per_leaver": [
+    2593,
+    195
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.2,
+    6.3
+   ],
+   "paid_per_home_30_years": 7640,
+   "payout_fund_per_home_year_30": 1957
+  },
+  "Q3-4: 7 cents, five-year wait, downturns shared": {
+   "trusts_failing_pct": [
+    83.0,
+    79.7,
+    86.3
+   ],
+   "networks_with_a_failing_trust_pct": [
+    99.0,
+    97.6,
+    100
+   ],
+   "vested_leavers_late_or_short_pct": [
+    63.6,
+    60.3,
+    67.0
+   ],
+   "transfers_settled_12_months_pct": [
+    38.4,
+    35.2,
+    41.7
+   ],
+   "hardship_draws_late_or_short_pct": [
+    40.1,
+    36.6,
+    43.6
+   ],
+   "claims_cut_pct": [
+    0.6,
+    0.2,
+    0.9
+   ],
+   "trusts_failing_by_year_10_pct": [
+    62.2,
+    57.8,
+    66.6
+   ],
+   "year_of_first_failure_median": 6.0,
+   "late_claims_delay_months_median_and_95th": [
+    53,
+    183
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    2.0,
+    0.8,
+    3.2
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    2612,
+    204
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 7662,
+   "payout_fund_per_home_year_30": 2050
+  },
+  "Q5: 7 cents, five-year wait, downturns none, +$50": {
+   "trusts_failing_pct": [
+    19.5,
+    16.2,
+    22.8
+   ],
+   "networks_with_a_failing_trust_pct": [
+    46.0,
+    39.1,
+    52.9
+   ],
+   "vested_leavers_late_or_short_pct": [
+    9.4,
+    7.3,
+    11.5
+   ],
+   "transfers_settled_12_months_pct": [
+    91.1,
+    89.1,
+    93.1
+   ],
+   "hardship_draws_late_or_short_pct": [
+    1.7,
+    1.0,
+    2.4
+   ],
+   "claims_cut_pct": [
+    0.4,
+    0.1,
+    0.6
+   ],
+   "trusts_failing_by_year_10_pct": [
+    11.5,
+    8.8,
+    14.2
+   ],
+   "year_of_first_failure_median": 7.1,
+   "late_claims_delay_months_median_and_95th": [
+    43,
+    147
+   ],
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    5778,
+    97
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 15553,
+   "payout_fund_per_home_year_30": 15817
+  },
+  "Q5: 7 cents, five-year wait, downturns none, +$75": {
+   "trusts_failing_pct": [
+    7.5,
+    5.4,
+    9.6
+   ],
+   "networks_with_a_failing_trust_pct": [
+    20.5,
+    14.9,
+    26.1
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.8,
+    1.7,
+    3.9
+   ],
+   "transfers_settled_12_months_pct": [
+    97.3,
+    96.3,
+    98.4
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.5,
+    0.2,
+    0.9
+   ],
+   "claims_cut_pct": [
+    0.2,
+    0.0,
+    0.4
+   ],
+   "trusts_failing_by_year_10_pct": [
+    4.3,
+    2.7,
+    6.0
+   ],
+   "year_of_first_failure_median": 7.0,
+   "late_claims_delay_months_median_and_95th": [
+    31,
+    144
+   ],
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    6027,
+    60
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 16228,
+   "payout_fund_per_home_year_30": 24025
+  },
+  "Q5: 7 cents, five-year wait, downturns none, +$100": {
+   "trusts_failing_pct": [
+    3.2,
+    1.7,
+    4.6
+   ],
+   "networks_with_a_failing_trust_pct": [
+    9.0,
+    5.0,
+    13.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.8,
+    0.2,
+    1.3
+   ],
+   "transfers_settled_12_months_pct": [
+    99.2,
+    98.7,
+    99.7
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.3,
+    0.1,
+    0.5
+   ],
+   "claims_cut_pct": [
+    0.1,
+    0,
+    0.2
+   ],
+   "trusts_failing_by_year_10_pct": [
+    2.5,
+    1.3,
+    3.7
+   ],
+   "year_of_first_failure_median": 1.4,
+   "late_claims_delay_months_median_and_95th": [
+    30,
+    124
+   ],
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    6093,
+    43
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 16408,
+   "payout_fund_per_home_year_30": 32791
+  },
+  "Q5: 7 cents, five-year wait, downturns none, +$150": {
+   "trusts_failing_pct": [
+    1.7,
+    0.7,
+    2.7
+   ],
+   "networks_with_a_failing_trust_pct": [
+    5.0,
+    2.0,
+    8.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.1,
+    0.0,
+    0.2
+   ],
+   "transfers_settled_12_months_pct": [
+    99.9,
+    99.8,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.1
+   ],
+   "trusts_failing_by_year_10_pct": [
+    1.5,
+    0.5,
+    2.5
+   ],
+   "year_of_first_failure_median": 1.2,
+   "late_claims_delay_months_median_and_95th": [
+    17,
+    28
+   ],
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    6128,
+    35
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 16502,
+   "payout_fund_per_home_year_30": 50677
+  },
+  "Q5: 7 cents, five-year wait, downturns none, +$200": {
+   "trusts_failing_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.5,
+    0,
+    1.5
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "year_of_first_failure_median": 1.0,
+   "late_claims_delay_months_median_and_95th": null,
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    6127,
+    35
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 16499,
+   "payout_fund_per_home_year_30": 68671
+  },
+  "Q5: 7 cents, five-year wait, downturns none, +$300": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": null,
+   "late_claims_delay_months_median_and_95th": null,
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    6128,
+    35
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 16500,
+   "payout_fund_per_home_year_30": 104663
+  },
+  "Q5: 7 cents, five-year wait, downturns shared, +$50": {
+   "trusts_failing_pct": [
+    43.2,
+    38.8,
+    47.6
+   ],
+   "networks_with_a_failing_trust_pct": [
+    77.0,
+    71.2,
+    82.8
+   ],
+   "vested_leavers_late_or_short_pct": [
+    21.7,
+    18.9,
+    24.5
+   ],
+   "transfers_settled_12_months_pct": [
+    79.0,
+    76.2,
+    81.9
+   ],
+   "hardship_draws_late_or_short_pct": [
+    7.4,
+    5.7,
+    9.1
+   ],
+   "claims_cut_pct": [
+    0.4,
+    0.1,
+    0.6
+   ],
+   "trusts_failing_by_year_10_pct": [
+    22.5,
+    18.7,
+    26.3
+   ],
+   "year_of_first_failure_median": 9.3,
+   "late_claims_delay_months_median_and_95th": [
+    42,
+    165
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    4885,
+    143
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 14415,
+   "payout_fund_per_home_year_30": 9884
+  },
+  "Q5: 7 cents, five-year wait, downturns shared, +$75": {
+   "trusts_failing_pct": [
+    20.0,
+    16.5,
+    23.5
+   ],
+   "networks_with_a_failing_trust_pct": [
+    44.0,
+    37.1,
+    50.9
+   ],
+   "vested_leavers_late_or_short_pct": [
+    9.1,
+    7.0,
+    11.1
+   ],
+   "transfers_settled_12_months_pct": [
+    91.0,
+    88.9,
+    93.1
+   ],
+   "hardship_draws_late_or_short_pct": [
+    2.2,
+    1.5,
+    2.9
+   ],
+   "claims_cut_pct": [
+    0.2,
+    0.1,
+    0.4
+   ],
+   "trusts_failing_by_year_10_pct": [
+    11.3,
+    8.5,
+    14.2
+   ],
+   "year_of_first_failure_median": 8.6,
+   "late_claims_delay_months_median_and_95th": [
+    42,
+    148
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    5424,
+    97
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 16034,
+   "payout_fund_per_home_year_30": 16844
+  },
+  "Q5: 7 cents, five-year wait, downturns shared, +$100": {
+   "trusts_failing_pct": [
+    9.5,
+    6.9,
+    12.1
+   ],
+   "networks_with_a_failing_trust_pct": [
+    23.0,
+    17.2,
+    28.8
+   ],
+   "vested_leavers_late_or_short_pct": [
+    3.2,
+    2.1,
+    4.3
+   ],
+   "transfers_settled_12_months_pct": [
+    96.7,
+    95.6,
+    97.8
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.7,
+    0.3,
+    1.1
+   ],
+   "claims_cut_pct": [
+    0.2,
+    0.0,
+    0.4
+   ],
+   "trusts_failing_by_year_10_pct": [
+    5.7,
+    3.5,
+    7.8
+   ],
+   "year_of_first_failure_median": 4.9,
+   "late_claims_delay_months_median_and_95th": [
+    38,
+    114
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    5623,
+    64
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 16638,
+   "payout_fund_per_home_year_30": 25043
+  },
+  "Q5: 7 cents, five-year wait, downturns shared, +$150": {
+   "trusts_failing_pct": [
+    2.7,
+    1.3,
+    4.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    7.5,
+    3.8,
+    11.2
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.3,
+    0.1,
+    0.5
+   ],
+   "transfers_settled_12_months_pct": [
+    99.7,
+    99.4,
+    99.9
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.1,
+    0.0,
+    0.2
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.1
+   ],
+   "trusts_failing_by_year_10_pct": [
+    2.3,
+    1.1,
+    3.6
+   ],
+   "year_of_first_failure_median": 1.6,
+   "late_claims_delay_months_median_and_95th": [
+    23,
+    63
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    5703,
+    47
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 16879,
+   "payout_fund_per_home_year_30": 42602
+  },
+  "Q5: 7 cents, five-year wait, downturns shared, +$200": {
+   "trusts_failing_pct": [
+    1.0,
+    0.1,
+    1.9
+   ],
+   "networks_with_a_failing_trust_pct": [
+    2.5,
+    0.3,
+    4.7
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    99.9,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    1.0,
+    0.1,
+    1.9
+   ],
+   "year_of_first_failure_median": 1.5,
+   "late_claims_delay_months_median_and_95th": [
+    17,
+    22
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    5708,
+    46
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 16895,
+   "payout_fund_per_home_year_30": 60442
+  },
+  "Q5: 7 cents, five-year wait, downturns shared, +$300": {
+   "trusts_failing_pct": [
+    0.5,
+    0,
+    1.2
+   ],
+   "networks_with_a_failing_trust_pct": [
+    1.0,
+    0,
+    2.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    99.9,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.5,
+    0,
+    1.2
+   ],
+   "year_of_first_failure_median": 1.6,
+   "late_claims_delay_months_median_and_95th": [
+    17,
+    21
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    5709,
+    46
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 16897,
+   "payout_fund_per_home_year_30": 96162
+  },
+  "Q3-4: 7 cents, a fifth a year, downturns none": {
+   "trusts_failing_pct": [
+    66.3,
+    62.3,
+    70.4
+   ],
+   "networks_with_a_failing_trust_pct": [
+    96.5,
+    93.9,
+    99.1
+   ],
+   "vested_leavers_late_or_short_pct": [
+    46.6,
+    43.1,
+    50.1
+   ],
+   "transfers_settled_12_months_pct": [
+    53.8,
+    50.3,
+    57.3
+   ],
+   "hardship_draws_late_or_short_pct": [
+    17.8,
+    15.2,
+    20.4
+   ],
+   "claims_cut_pct": [
+    0.7,
+    0.3,
+    1.1
+   ],
+   "trusts_failing_by_year_10_pct": [
+    48.0,
+    43.7,
+    52.3
+   ],
+   "year_of_first_failure_median": 5.2,
+   "late_claims_delay_months_median_and_95th": [
+    51,
+    164
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.8,
+    0.1,
+    1.6
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    4097,
+    200
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 11016,
+   "payout_fund_per_home_year_30": 4267
+  },
+  "Q3-4: 7 cents, a fifth a year, downturns local": {
+   "trusts_failing_pct": [
+    83.2,
+    80.0,
+    86.4
+   ],
+   "networks_with_a_failing_trust_pct": [
+    98.5,
+    96.8,
+    100
+   ],
+   "vested_leavers_late_or_short_pct": [
+    62.9,
+    59.6,
+    66.1
+   ],
+   "transfers_settled_12_months_pct": [
+    37.6,
+    34.4,
+    40.8
+   ],
+   "hardship_draws_late_or_short_pct": [
+    39.2,
+    35.8,
+    42.6
+   ],
+   "claims_cut_pct": [
+    0.7,
+    0.3,
+    1.2
+   ],
+   "trusts_failing_by_year_10_pct": [
+    65.7,
+    61.5,
+    69.8
+   ],
+   "year_of_first_failure_median": 5.2,
+   "late_claims_delay_months_median_and_95th": [
+    53,
+    186
+   ],
+   "leavers_with_no_claim_pct": [
+    6.5,
+    6.3,
+    6.7
+   ],
+   "reserve_gone_pct": [
+    2.2,
+    0.9,
+    3.4
+   ],
+   "moves_met_pct": [
+    84.6,
+    84.1,
+    85.1
+   ],
+   "cash_per_leaver": [
+    2743,
+    202
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.2,
+    6.3
+   ],
+   "paid_per_home_30_years": 8083,
+   "payout_fund_per_home_year_30": 1949
+  },
+  "Q3-4: 7 cents, a fifth a year, downturns shared": {
+   "trusts_failing_pct": [
+    83.2,
+    79.9,
+    86.4
+   ],
+   "networks_with_a_failing_trust_pct": [
+    99.0,
+    97.6,
+    100
+   ],
+   "vested_leavers_late_or_short_pct": [
+    62.6,
+    59.4,
+    65.8
+   ],
+   "transfers_settled_12_months_pct": [
+    37.4,
+    34.1,
+    40.6
+   ],
+   "hardship_draws_late_or_short_pct": [
+    39.9,
+    36.4,
+    43.4
+   ],
+   "claims_cut_pct": [
+    0.7,
+    0.3,
+    1.1
+   ],
+   "trusts_failing_by_year_10_pct": [
+    63.5,
+    59.1,
+    67.9
+   ],
+   "year_of_first_failure_median": 5.2,
+   "late_claims_delay_months_median_and_95th": [
+    55,
+    187
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    2.0,
+    0.8,
+    3.2
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    2761,
+    211
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 8102,
+   "payout_fund_per_home_year_30": 2044
+  },
+  "Q5: 7 cents, a fifth a year, downturns none, +$50": {
+   "trusts_failing_pct": [
+    19.3,
+    16.0,
+    22.6
+   ],
+   "networks_with_a_failing_trust_pct": [
+    45.5,
+    38.6,
+    52.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    9.2,
+    7.2,
+    11.3
+   ],
+   "transfers_settled_12_months_pct": [
+    90.8,
+    88.8,
+    92.9
+   ],
+   "hardship_draws_late_or_short_pct": [
+    1.6,
+    0.9,
+    2.3
+   ],
+   "claims_cut_pct": [
+    0.4,
+    0.1,
+    0.6
+   ],
+   "trusts_failing_by_year_10_pct": [
+    11.5,
+    8.8,
+    14.2
+   ],
+   "year_of_first_failure_median": 7.0,
+   "late_claims_delay_months_median_and_95th": [
+    43,
+    146
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    6030,
+    98
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 16232,
+   "payout_fund_per_home_year_30": 15795
+  },
+  "Q5: 7 cents, a fifth a year, downturns none, +$75": {
+   "trusts_failing_pct": [
+    8.0,
+    5.8,
+    10.2
+   ],
+   "networks_with_a_failing_trust_pct": [
+    22.0,
+    16.2,
+    27.8
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.7,
+    1.7,
+    3.8
+   ],
+   "transfers_settled_12_months_pct": [
+    97.3,
+    96.2,
+    98.4
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.5,
+    0.2,
+    0.9
+   ],
+   "claims_cut_pct": [
+    0.2,
+    0.0,
+    0.4
+   ],
+   "trusts_failing_by_year_10_pct": [
+    5.0,
+    3.3,
+    6.7
+   ],
+   "year_of_first_failure_median": 6.5,
+   "late_claims_delay_months_median_and_95th": [
+    32,
+    138
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    6283,
+    60
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 16920,
+   "payout_fund_per_home_year_30": 23999
+  },
+  "Q5: 7 cents, a fifth a year, downturns none, +$100": {
+   "trusts_failing_pct": [
+    3.2,
+    1.7,
+    4.6
+   ],
+   "networks_with_a_failing_trust_pct": [
+    9.0,
+    5.0,
+    13.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.8,
+    0.2,
+    1.3
+   ],
+   "transfers_settled_12_months_pct": [
+    99.2,
+    98.7,
+    99.8
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.3,
+    0.0,
+    0.5
+   ],
+   "claims_cut_pct": [
+    0.1,
+    0,
+    0.3
+   ],
+   "trusts_failing_by_year_10_pct": [
+    2.5,
+    1.3,
+    3.7
+   ],
+   "year_of_first_failure_median": 1.6,
+   "late_claims_delay_months_median_and_95th": [
+    29,
+    126
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    6351,
+    42
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 17104,
+   "payout_fund_per_home_year_30": 32765
+  },
+  "Q5: 7 cents, a fifth a year, downturns none, +$150": {
+   "trusts_failing_pct": [
+    1.7,
+    0.7,
+    2.7
+   ],
+   "networks_with_a_failing_trust_pct": [
+    5.0,
+    2.0,
+    8.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.1,
+    0,
+    0.2
+   ],
+   "transfers_settled_12_months_pct": [
+    99.9,
+    99.8,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.1
+   ],
+   "trusts_failing_by_year_10_pct": [
+    1.5,
+    0.5,
+    2.5
+   ],
+   "year_of_first_failure_median": 1.2,
+   "late_claims_delay_months_median_and_95th": [
+    20,
+    38
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    6384,
+    33
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 17192,
+   "payout_fund_per_home_year_30": 50658
+  },
+  "Q5: 7 cents, a fifth a year, downturns none, +$200": {
+   "trusts_failing_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.5,
+    0,
+    1.5
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "year_of_first_failure_median": 1.0,
+   "late_claims_delay_months_median_and_95th": null,
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    6385,
+    34
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 17195,
+   "payout_fund_per_home_year_30": 68646
+  },
+  "Q5: 7 cents, a fifth a year, downturns none, +$300": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": null,
+   "late_claims_delay_months_median_and_95th": null,
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    6386,
+    34
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 17197,
+   "payout_fund_per_home_year_30": 104637
+  },
+  "Q5: 7 cents, a fifth a year, downturns shared, +$50": {
+   "trusts_failing_pct": [
+    43.5,
+    39.1,
+    47.9
+   ],
+   "networks_with_a_failing_trust_pct": [
+    77.0,
+    71.2,
+    82.8
+   ],
+   "vested_leavers_late_or_short_pct": [
+    21.7,
+    18.9,
+    24.5
+   ],
+   "transfers_settled_12_months_pct": [
+    78.0,
+    75.2,
+    80.9
+   ],
+   "hardship_draws_late_or_short_pct": [
+    7.5,
+    5.8,
+    9.2
+   ],
+   "claims_cut_pct": [
+    0.4,
+    0.1,
+    0.7
+   ],
+   "trusts_failing_by_year_10_pct": [
+    24.3,
+    20.4,
+    28.2
+   ],
+   "year_of_first_failure_median": 8.7,
+   "late_claims_delay_months_median_and_95th": [
+    41,
+    165
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    5116,
+    148
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 15098,
+   "payout_fund_per_home_year_30": 9825
+  },
+  "Q5: 7 cents, a fifth a year, downturns shared, +$75": {
+   "trusts_failing_pct": [
+    20.3,
+    16.7,
+    23.9
+   ],
+   "networks_with_a_failing_trust_pct": [
+    44.0,
+    37.1,
+    50.9
+   ],
+   "vested_leavers_late_or_short_pct": [
+    9.1,
+    7.1,
+    11.2
+   ],
+   "transfers_settled_12_months_pct": [
+    90.6,
+    88.5,
+    92.8
+   ],
+   "hardship_draws_late_or_short_pct": [
+    2.2,
+    1.4,
+    2.9
+   ],
+   "claims_cut_pct": [
+    0.3,
+    0.1,
+    0.5
+   ],
+   "trusts_failing_by_year_10_pct": [
+    12.2,
+    9.2,
+    15.2
+   ],
+   "year_of_first_failure_median": 8.0,
+   "late_claims_delay_months_median_and_95th": [
+    43,
+    148
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    5675,
+    99
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 16778,
+   "payout_fund_per_home_year_30": 16751
+  },
+  "Q5: 7 cents, a fifth a year, downturns shared, +$100": {
+   "trusts_failing_pct": [
+    9.3,
+    6.7,
+    11.9
+   ],
+   "networks_with_a_failing_trust_pct": [
+    22.5,
+    16.7,
+    28.3
+   ],
+   "vested_leavers_late_or_short_pct": [
+    3.3,
+    2.2,
+    4.5
+   ],
+   "transfers_settled_12_months_pct": [
+    96.5,
+    95.3,
+    97.7
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.7,
+    0.3,
+    1.1
+   ],
+   "claims_cut_pct": [
+    0.2,
+    0.0,
+    0.4
+   ],
+   "trusts_failing_by_year_10_pct": [
+    5.7,
+    3.5,
+    7.8
+   ],
+   "year_of_first_failure_median": 4.0,
+   "late_claims_delay_months_median_and_95th": [
+    40,
+    112
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    5881,
+    65
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 17403,
+   "payout_fund_per_home_year_30": 24940
+  },
+  "Q5: 7 cents, a fifth a year, downturns shared, +$150": {
+   "trusts_failing_pct": [
+    2.7,
+    1.3,
+    4.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    7.5,
+    3.8,
+    11.2
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.3,
+    0.1,
+    0.5
+   ],
+   "transfers_settled_12_months_pct": [
+    99.6,
+    99.4,
+    99.9
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.1,
+    0.0,
+    0.2
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.1
+   ],
+   "trusts_failing_by_year_10_pct": [
+    2.3,
+    1.1,
+    3.6
+   ],
+   "year_of_first_failure_median": 1.6,
+   "late_claims_delay_months_median_and_95th": [
+    24,
+    78
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    5964,
+    46
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 17655,
+   "payout_fund_per_home_year_30": 42493
+  },
+  "Q5: 7 cents, a fifth a year, downturns shared, +$200": {
+   "trusts_failing_pct": [
+    1.2,
+    0.2,
+    2.1
+   ],
+   "networks_with_a_failing_trust_pct": [
+    3.0,
+    0.6,
+    5.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    99.9,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    1.2,
+    0.2,
+    2.1
+   ],
+   "year_of_first_failure_median": 1.6,
+   "late_claims_delay_months_median_and_95th": [
+    15,
+    22
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    5970,
+    45
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 17672,
+   "payout_fund_per_home_year_30": 60332
+  },
+  "Q5: 7 cents, a fifth a year, downturns shared, +$300": {
+   "trusts_failing_pct": [
+    0.5,
+    0,
+    1.2
+   ],
+   "networks_with_a_failing_trust_pct": [
+    1.0,
+    0,
+    2.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    99.9,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.5,
+    0,
+    1.2
+   ],
+   "year_of_first_failure_median": 1.6,
+   "late_claims_delay_months_median_and_95th": [
+    15,
+    21
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    5970,
+    45
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 17674,
+   "payout_fund_per_home_year_30": 96052
+  },
+  "Q3-4: 15 cents, five-year wait, downturns none": {
+   "trusts_failing_pct": [
+    69.2,
+    65.1,
+    73.3
+   ],
+   "networks_with_a_failing_trust_pct": [
+    95.5,
+    92.6,
+    98.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    39.3,
+    36.2,
+    42.4
+   ],
+   "transfers_settled_12_months_pct": [
+    63.3,
+    60.4,
+    66.2
+   ],
+   "hardship_draws_late_or_short_pct": [
+    4.5,
+    3.4,
+    5.7
+   ],
+   "claims_cut_pct": [
+    2.0,
+    1.1,
+    2.8
+   ],
+   "trusts_failing_by_year_10_pct": [
+    27.2,
+    23.3,
+    31.0
+   ],
+   "year_of_first_failure_median": 13.0,
+   "late_claims_delay_months_median_and_95th": [
+    45,
+    148
+   ],
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    9780,
+    301
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 26305,
+   "payout_fund_per_home_year_30": 3925
+  },
+  "Q3-4: 15 cents, five-year wait, downturns local": {
+   "trusts_failing_pct": [
+    87.0,
+    84.0,
+    90.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    98.5,
+    96.8,
+    100
+   ],
+   "vested_leavers_late_or_short_pct": [
+    58.4,
+    55.5,
+    61.4
+   ],
+   "transfers_settled_12_months_pct": [
+    44.7,
+    41.9,
+    47.5
+   ],
+   "hardship_draws_late_or_short_pct": [
+    18.6,
+    16.2,
+    21.0
+   ],
+   "claims_cut_pct": [
+    2.7,
+    1.7,
+    3.7
+   ],
+   "trusts_failing_by_year_10_pct": [
+    46.2,
+    41.8,
+    50.6
+   ],
+   "year_of_first_failure_median": 9.0,
+   "late_claims_delay_months_median_and_95th": [
+    45,
+    161
+   ],
+   "leavers_with_no_claim_pct": [
+    28.2,
+    28.0,
+    28.5
+   ],
+   "reserve_gone_pct": [
+    0.3,
+    0,
+    0.8
+   ],
+   "moves_met_pct": [
+    84.6,
+    84.1,
+    85.1
+   ],
+   "cash_per_leaver": [
+    7203,
+    328
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.2,
+    6.3
+   ],
+   "paid_per_home_30_years": 21258,
+   "payout_fund_per_home_year_30": 1902
+  },
+  "Q3-4: 15 cents, five-year wait, downturns shared": {
+   "trusts_failing_pct": [
+    86.8,
+    83.9,
+    89.8
+   ],
+   "networks_with_a_failing_trust_pct": [
+    99.0,
+    97.6,
+    100
+   ],
+   "vested_leavers_late_or_short_pct": [
+    58.8,
+    55.7,
+    61.9
+   ],
+   "transfers_settled_12_months_pct": [
+    43.6,
+    40.6,
+    46.7
+   ],
+   "hardship_draws_late_or_short_pct": [
+    20.7,
+    18.1,
+    23.3
+   ],
+   "claims_cut_pct": [
+    2.5,
+    1.6,
+    3.5
+   ],
+   "trusts_failing_by_year_10_pct": [
+    46.7,
+    42.1,
+    51.2
+   ],
+   "year_of_first_failure_median": 9.6,
+   "late_claims_delay_months_median_and_95th": [
+    44,
+    161
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.5,
+    0,
+    1.1
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    7224,
+    349
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 21249,
+   "payout_fund_per_home_year_30": 1976
+  },
+  "Q5: 15 cents, five-year wait, downturns none, +$50": {
+   "trusts_failing_pct": [
+    21.0,
+    17.7,
+    24.3
+   ],
+   "networks_with_a_failing_trust_pct": [
+    50.0,
+    43.1,
+    56.9
+   ],
+   "vested_leavers_late_or_short_pct": [
+    8.1,
+    6.3,
+    9.8
+   ],
+   "transfers_settled_12_months_pct": [
+    92.6,
+    91.0,
+    94.2
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.6,
+    0.2,
+    0.9
+   ],
+   "claims_cut_pct": [
+    0.5,
+    0.2,
+    0.9
+   ],
+   "trusts_failing_by_year_10_pct": [
+    4.8,
+    3.2,
+    6.5
+   ],
+   "year_of_first_failure_median": 17.2,
+   "late_claims_delay_months_median_and_95th": [
+    35,
+    103
+   ],
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    12536,
+    152
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 33747,
+   "payout_fund_per_home_year_30": 14292
+  },
+  "Q5: 15 cents, five-year wait, downturns none, +$75": {
+   "trusts_failing_pct": [
+    8.0,
+    5.8,
+    10.2
+   ],
+   "networks_with_a_failing_trust_pct": [
+    21.5,
+    15.8,
+    27.2
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.4,
+    1.5,
+    3.4
+   ],
+   "transfers_settled_12_months_pct": [
+    97.7,
+    96.8,
+    98.7
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.2,
+    0.1,
+    0.4
+   ],
+   "claims_cut_pct": [
+    0.3,
+    0.0,
+    0.5
+   ],
+   "trusts_failing_by_year_10_pct": [
+    2.0,
+    0.9,
+    3.1
+   ],
+   "year_of_first_failure_median": 18.5,
+   "late_claims_delay_months_median_and_95th": [
+    34,
+    103
+   ],
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    12946,
+    103
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 34856,
+   "payout_fund_per_home_year_30": 22167
+  },
+  "Q5: 15 cents, five-year wait, downturns none, +$100": {
+   "trusts_failing_pct": [
+    3.0,
+    1.6,
+    4.4
+   ],
+   "networks_with_a_failing_trust_pct": [
+    8.5,
+    4.6,
+    12.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.7,
+    0.2,
+    1.3
+   ],
+   "transfers_settled_12_months_pct": [
+    99.3,
+    98.7,
+    99.8
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.1,
+    0.0,
+    0.1
+   ],
+   "claims_cut_pct": [
+    0.1,
+    0,
+    0.2
+   ],
+   "trusts_failing_by_year_10_pct": [
+    1.5,
+    0.5,
+    2.5
+   ],
+   "year_of_first_failure_median": 10.3,
+   "late_claims_delay_months_median_and_95th": [
+    35,
+    93
+   ],
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    13080,
+    81
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 35223,
+   "payout_fund_per_home_year_30": 30793
+  },
+  "Q5: 15 cents, five-year wait, downturns none, +$150": {
+   "trusts_failing_pct": [
+    0.5,
+    0,
+    1.1
+   ],
+   "networks_with_a_failing_trust_pct": [
+    1.5,
+    0,
+    3.2
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.1
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.5,
+    0,
+    1.1
+   ],
+   "year_of_first_failure_median": 1.4,
+   "late_claims_delay_months_median_and_95th": [
+    18,
+    30
+   ],
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    13130,
+    75
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 35355,
+   "payout_fund_per_home_year_30": 48652
+  },
+  "Q5: 15 cents, five-year wait, downturns none, +$200": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": null,
+   "late_claims_delay_months_median_and_95th": null,
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    13131,
+    75
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 35358,
+   "payout_fund_per_home_year_30": 66643
+  },
+  "Q5: 15 cents, five-year wait, downturns none, +$300": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": null,
+   "late_claims_delay_months_median_and_95th": null,
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    13131,
+    75
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 35358,
+   "payout_fund_per_home_year_30": 102639
+  },
+  "Q5: 15 cents, five-year wait, downturns shared, +$50": {
+   "trusts_failing_pct": [
+    48.2,
+    43.9,
+    52.5
+   ],
+   "networks_with_a_failing_trust_pct": [
+    84.0,
+    78.9,
+    89.1
+   ],
+   "vested_leavers_late_or_short_pct": [
+    20.9,
+    18.3,
+    23.4
+   ],
+   "transfers_settled_12_months_pct": [
+    79.7,
+    77.1,
+    82.2
+   ],
+   "hardship_draws_late_or_short_pct": [
+    2.8,
+    2.0,
+    3.6
+   ],
+   "claims_cut_pct": [
+    0.7,
+    0.2,
+    1.1
+   ],
+   "trusts_failing_by_year_10_pct": [
+    14.0,
+    10.8,
+    17.2
+   ],
+   "year_of_first_failure_median": 16.7,
+   "late_claims_delay_months_median_and_95th": [
+    39,
+    134
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    10822,
+    230
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 31957,
+   "payout_fund_per_home_year_30": 8579
+  },
+  "Q5: 15 cents, five-year wait, downturns shared, +$75": {
+   "trusts_failing_pct": [
+    23.3,
+    19.8,
+    26.9
+   ],
+   "networks_with_a_failing_trust_pct": [
+    52.0,
+    45.1,
+    58.9
+   ],
+   "vested_leavers_late_or_short_pct": [
+    9.0,
+    7.1,
+    10.8
+   ],
+   "transfers_settled_12_months_pct": [
+    91.2,
+    89.3,
+    93.0
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.9,
+    0.5,
+    1.3
+   ],
+   "claims_cut_pct": [
+    0.4,
+    0.1,
+    0.8
+   ],
+   "trusts_failing_by_year_10_pct": [
+    7.7,
+    5.4,
+    9.9
+   ],
+   "year_of_first_failure_median": 14.9,
+   "late_claims_delay_months_median_and_95th": [
+    36,
+    108
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    11709,
+    165
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 34621,
+   "payout_fund_per_home_year_30": 14792
+  },
+  "Q5: 15 cents, five-year wait, downturns shared, +$100": {
+   "trusts_failing_pct": [
+    11.0,
+    8.3,
+    13.7
+   ],
+   "networks_with_a_failing_trust_pct": [
+    27.0,
+    20.8,
+    33.2
+   ],
+   "vested_leavers_late_or_short_pct": [
+    3.2,
+    2.2,
+    4.3
+   ],
+   "transfers_settled_12_months_pct": [
+    96.8,
+    95.8,
+    97.8
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.3,
+    0.1,
+    0.5
+   ],
+   "claims_cut_pct": [
+    0.2,
+    0.0,
+    0.4
+   ],
+   "trusts_failing_by_year_10_pct": [
+    4.0,
+    2.3,
+    5.7
+   ],
+   "year_of_first_failure_median": 13.5,
+   "late_claims_delay_months_median_and_95th": [
+    30,
+    86
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    12068,
+    122
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 35706,
+   "payout_fund_per_home_year_30": 22621
+  },
+  "Q5: 15 cents, five-year wait, downturns shared, +$150": {
+   "trusts_failing_pct": [
+    2.3,
+    1.0,
+    3.7
+   ],
+   "networks_with_a_failing_trust_pct": [
+    6.0,
+    2.7,
+    9.3
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.2,
+    0.0,
+    0.5
+   ],
+   "transfers_settled_12_months_pct": [
+    99.7,
+    99.5,
+    100.0
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.1
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    1.8,
+    0.6,
+    3.1
+   ],
+   "year_of_first_failure_median": 1.9,
+   "late_claims_delay_months_median_and_95th": [
+    25,
+    71
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    12223,
+    100
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 36177,
+   "payout_fund_per_home_year_30": 40005
+  },
+  "Q5: 15 cents, five-year wait, downturns shared, +$200": {
+   "trusts_failing_pct": [
+    1.2,
+    0.2,
+    2.1
+   ],
+   "networks_with_a_failing_trust_pct": [
+    3.0,
+    0.6,
+    5.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    99.9,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    1.2,
+    0.2,
+    2.1
+   ],
+   "year_of_first_failure_median": 1.8,
+   "late_claims_delay_months_median_and_95th": [
+    17,
+    21
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    12234,
+    98
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 36210,
+   "payout_fund_per_home_year_30": 57832
+  },
+  "Q5: 15 cents, five-year wait, downturns shared, +$300": {
+   "trusts_failing_pct": [
+    0.8,
+    0,
+    1.7
+   ],
+   "networks_with_a_failing_trust_pct": [
+    2.0,
+    0.1,
+    3.9
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    99.9,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.8,
+    0,
+    1.7
+   ],
+   "year_of_first_failure_median": 1.8,
+   "late_claims_delay_months_median_and_95th": [
+    17,
+    21
+   ],
+   "leavers_with_no_claim_pct": [
+    28.1,
+    27.8,
+    28.4
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    12234,
+    98
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 36210,
+   "payout_fund_per_home_year_30": 93557
+  },
+  "Q3-4: 15 cents, a fifth a year, downturns none": {
+   "trusts_failing_pct": [
+    64.7,
+    60.5,
+    68.8
+   ],
+   "networks_with_a_failing_trust_pct": [
+    94.5,
+    91.3,
+    97.7
+   ],
+   "vested_leavers_late_or_short_pct": [
+    34.4,
+    31.5,
+    37.2
+   ],
+   "transfers_settled_12_months_pct": [
+    66.2,
+    63.4,
+    69.1
+   ],
+   "hardship_draws_late_or_short_pct": [
+    3.1,
+    2.1,
+    4.1
+   ],
+   "claims_cut_pct": [
+    1.4,
+    0.7,
+    2.1
+   ],
+   "trusts_failing_by_year_10_pct": [
+    25.2,
+    21.4,
+    28.9
+   ],
+   "year_of_first_failure_median": 13.5,
+   "late_claims_delay_months_median_and_95th": [
+    43,
+    143
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    10695,
+    290
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 28771,
+   "payout_fund_per_home_year_30": 4575
+  },
+  "Q3-4: 15 cents, a fifth a year, downturns local": {
+   "trusts_failing_pct": [
+    85.2,
+    82.1,
+    88.2
+   ],
+   "networks_with_a_failing_trust_pct": [
+    98.5,
+    96.8,
+    100
+   ],
+   "vested_leavers_late_or_short_pct": [
+    53.9,
+    51.0,
+    56.9
+   ],
+   "transfers_settled_12_months_pct": [
+    46.7,
+    43.8,
+    49.6
+   ],
+   "hardship_draws_late_or_short_pct": [
+    15.4,
+    13.2,
+    17.6
+   ],
+   "claims_cut_pct": [
+    2.3,
+    1.4,
+    3.3
+   ],
+   "trusts_failing_by_year_10_pct": [
+    46.2,
+    41.8,
+    50.5
+   ],
+   "year_of_first_failure_median": 8.9,
+   "late_claims_delay_months_median_and_95th": [
+    47,
+    160
+   ],
+   "leavers_with_no_claim_pct": [
+    6.5,
+    6.3,
+    6.7
+   ],
+   "reserve_gone_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "moves_met_pct": [
+    84.6,
+    84.1,
+    85.1
+   ],
+   "cash_per_leaver": [
+    8088,
+    330
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.2,
+    6.3
+   ],
+   "paid_per_home_30_years": 23875,
+   "payout_fund_per_home_year_30": 2236
+  },
+  "Q3-4: 15 cents, a fifth a year, downturns shared": {
+   "trusts_failing_pct": [
+    84.3,
+    81.2,
+    87.5
+   ],
+   "networks_with_a_failing_trust_pct": [
+    99.0,
+    97.6,
+    100
+   ],
+   "vested_leavers_late_or_short_pct": [
+    53.9,
+    50.8,
+    56.9
+   ],
+   "transfers_settled_12_months_pct": [
+    45.8,
+    42.7,
+    48.9
+   ],
+   "hardship_draws_late_or_short_pct": [
+    16.5,
+    14.2,
+    18.9
+   ],
+   "claims_cut_pct": [
+    2.2,
+    1.3,
+    3.1
+   ],
+   "trusts_failing_by_year_10_pct": [
+    46.0,
+    41.4,
+    50.6
+   ],
+   "year_of_first_failure_median": 9.2,
+   "late_claims_delay_months_median_and_95th": [
+    47,
+    157
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    8106,
+    352
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 23857,
+   "payout_fund_per_home_year_30": 2324
+  },
+  "Q5: 15 cents, a fifth a year, downturns none, +$50": {
+   "trusts_failing_pct": [
+    18.0,
+    14.8,
+    21.2
+   ],
+   "networks_with_a_failing_trust_pct": [
+    43.0,
+    36.1,
+    49.9
+   ],
+   "vested_leavers_late_or_short_pct": [
+    6.4,
+    4.8,
+    7.9
+   ],
+   "transfers_settled_12_months_pct": [
+    93.8,
+    92.3,
+    95.3
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.4,
+    0.1,
+    0.8
+   ],
+   "claims_cut_pct": [
+    0.4,
+    0.1,
+    0.7
+   ],
+   "trusts_failing_by_year_10_pct": [
+    4.3,
+    2.8,
+    5.9
+   ],
+   "year_of_first_failure_median": 17.8,
+   "late_claims_delay_months_median_and_95th": [
+    33,
+    99
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    13197,
+    140
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 35532,
+   "payout_fund_per_home_year_30": 15678
+  },
+  "Q5: 15 cents, a fifth a year, downturns none, +$75": {
+   "trusts_failing_pct": [
+    7.0,
+    4.9,
+    9.1
+   ],
+   "networks_with_a_failing_trust_pct": [
+    19.0,
+    13.5,
+    24.5
+   ],
+   "vested_leavers_late_or_short_pct": [
+    1.9,
+    1.1,
+    2.7
+   ],
+   "transfers_settled_12_months_pct": [
+    98.1,
+    97.3,
+    99.0
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.1,
+    0.0,
+    0.3
+   ],
+   "claims_cut_pct": [
+    0.2,
+    0,
+    0.4
+   ],
+   "trusts_failing_by_year_10_pct": [
+    1.8,
+    0.8,
+    2.9
+   ],
+   "year_of_first_failure_median": 17.1,
+   "late_claims_delay_months_median_and_95th": [
+    32,
+    104
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    13540,
+    95
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 36461,
+   "payout_fund_per_home_year_30": 23737
+  },
+  "Q5: 15 cents, a fifth a year, downturns none, +$100": {
+   "trusts_failing_pct": [
+    2.2,
+    1.0,
+    3.3
+   ],
+   "networks_with_a_failing_trust_pct": [
+    6.5,
+    3.1,
+    9.9
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.6,
+    0.1,
+    1.1
+   ],
+   "transfers_settled_12_months_pct": [
+    99.4,
+    98.8,
+    99.9
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.1
+   ],
+   "claims_cut_pct": [
+    0.1,
+    0,
+    0.2
+   ],
+   "trusts_failing_by_year_10_pct": [
+    1.2,
+    0.3,
+    2.0
+   ],
+   "year_of_first_failure_median": 4.3,
+   "late_claims_delay_months_median_and_95th": [
+    40,
+    91
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    13645,
+    76
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 36747,
+   "payout_fund_per_home_year_30": 32446
+  },
+  "Q5: 15 cents, a fifth a year, downturns none, +$150": {
+   "trusts_failing_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.5,
+    0,
+    1.5
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "year_of_first_failure_median": 4.0,
+   "late_claims_delay_months_median_and_95th": [
+    18,
+    19
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    13685,
+    72
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 36852,
+   "payout_fund_per_home_year_30": 50332
+  },
+  "Q5: 15 cents, a fifth a year, downturns none, +$200": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": null,
+   "late_claims_delay_months_median_and_95th": null,
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    13685,
+    72
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 36852,
+   "payout_fund_per_home_year_30": 68327
+  },
+  "Q5: 15 cents, a fifth a year, downturns none, +$300": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": null,
+   "late_claims_delay_months_median_and_95th": null,
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    13685,
+    72
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 36852,
+   "payout_fund_per_home_year_30": 104324
+  },
+  "Q5: 15 cents, a fifth a year, downturns shared, +$50": {
+   "trusts_failing_pct": [
+    44.3,
+    40.0,
+    48.7
+   ],
+   "networks_with_a_failing_trust_pct": [
+    79.0,
+    73.3,
+    84.7
+   ],
+   "vested_leavers_late_or_short_pct": [
+    18.1,
+    15.7,
+    20.5
+   ],
+   "transfers_settled_12_months_pct": [
+    81.6,
+    79.1,
+    84.1
+   ],
+   "hardship_draws_late_or_short_pct": [
+    2.0,
+    1.3,
+    2.6
+   ],
+   "claims_cut_pct": [
+    0.6,
+    0.2,
+    1.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    14.2,
+    10.9,
+    17.5
+   ],
+   "year_of_first_failure_median": 16.8,
+   "late_claims_delay_months_median_and_95th": [
+    40,
+    129
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    11560,
+    220
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 34150,
+   "payout_fund_per_home_year_30": 9517
+  },
+  "Q5: 15 cents, a fifth a year, downturns shared, +$75": {
+   "trusts_failing_pct": [
+    20.7,
+    17.3,
+    24.1
+   ],
+   "networks_with_a_failing_trust_pct": [
+    47.5,
+    40.6,
+    54.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    7.6,
+    5.9,
+    9.2
+   ],
+   "transfers_settled_12_months_pct": [
+    92.3,
+    90.5,
+    94.0
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.7,
+    0.3,
+    1.0
+   ],
+   "claims_cut_pct": [
+    0.4,
+    0.1,
+    0.7
+   ],
+   "trusts_failing_by_year_10_pct": [
+    7.3,
+    5.1,
+    9.6
+   ],
+   "year_of_first_failure_median": 13.9,
+   "late_claims_delay_months_median_and_95th": [
+    35,
+    101
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    12352,
+    157
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 36533,
+   "payout_fund_per_home_year_30": 16027
+  },
+  "Q5: 15 cents, a fifth a year, downturns shared, +$100": {
+   "trusts_failing_pct": [
+    9.8,
+    7.2,
+    12.4
+   ],
+   "networks_with_a_failing_trust_pct": [
+    24.5,
+    18.5,
+    30.5
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.7,
+    1.8,
+    3.7
+   ],
+   "transfers_settled_12_months_pct": [
+    97.2,
+    96.2,
+    98.1
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.2,
+    0.0,
+    0.4
+   ],
+   "claims_cut_pct": [
+    0.2,
+    0,
+    0.3
+   ],
+   "trusts_failing_by_year_10_pct": [
+    3.8,
+    2.2,
+    5.5
+   ],
+   "year_of_first_failure_median": 13.5,
+   "late_claims_delay_months_median_and_95th": [
+    31,
+    92
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    12656,
+    117
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 37453,
+   "payout_fund_per_home_year_30": 24027
+  },
+  "Q5: 15 cents, a fifth a year, downturns shared, +$150": {
+   "trusts_failing_pct": [
+    2.0,
+    0.7,
+    3.3
+   ],
+   "networks_with_a_failing_trust_pct": [
+    5.0,
+    2.0,
+    8.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.2,
+    0.0,
+    0.4
+   ],
+   "transfers_settled_12_months_pct": [
+    99.7,
+    99.5,
+    100.0
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    1.7,
+    0.5,
+    2.9
+   ],
+   "year_of_first_failure_median": 2.8,
+   "late_claims_delay_months_median_and_95th": [
+    28,
+    62
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    12787,
+    97
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 37851,
+   "payout_fund_per_home_year_30": 41485
+  },
+  "Q5: 15 cents, a fifth a year, downturns shared, +$200": {
+   "trusts_failing_pct": [
+    1.3,
+    0.2,
+    2.5
+   ],
+   "networks_with_a_failing_trust_pct": [
+    3.0,
+    0.6,
+    5.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "transfers_settled_12_months_pct": [
+    99.9,
+    99.9,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    1.3,
+    0.2,
+    2.5
+   ],
+   "year_of_first_failure_median": 1.8,
+   "late_claims_delay_months_median_and_95th": [
+    15,
+    20
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    12795,
+    96
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 37876,
+   "payout_fund_per_home_year_30": 59321
+  },
+  "Q5: 15 cents, a fifth a year, downturns shared, +$300": {
+   "trusts_failing_pct": [
+    0.8,
+    0,
+    1.7
+   ],
+   "networks_with_a_failing_trust_pct": [
+    2.0,
+    0.1,
+    3.9
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    99.9,
+    100
+   ],
+   "hardship_draws_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    0.8,
+    0,
+    1.7
+   ],
+   "year_of_first_failure_median": 1.8,
+   "late_claims_delay_months_median_and_95th": [
+    14,
+    20
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    12795,
+    96
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 37876,
+   "payout_fund_per_home_year_30": 95046
+  },
+  "one change: repairs half as often, twice as large": {
+   "trusts_failing_pct": [
+    71.0,
+    67.2,
+    74.8
+   ],
+   "networks_with_a_failing_trust_pct": [
+    96.5,
+    93.9,
+    99.1
+   ],
+   "vested_leavers_late_or_short_pct": [
+    53.0,
+    49.5,
+    56.5
+   ],
+   "transfers_settled_12_months_pct": [
+    49.0,
+    45.7,
+    52.4
+   ],
+   "hardship_draws_late_or_short_pct": [
+    24.5,
+    21.6,
+    27.4
+   ],
+   "claims_cut_pct": [
+    0.6,
+    0.2,
+    0.9
+   ],
+   "trusts_failing_by_year_10_pct": [
+    52.2,
+    48.1,
+    56.2
+   ],
+   "year_of_first_failure_median": 5.6,
+   "late_claims_delay_months_median_and_95th": [
+    50,
+    177
+   ],
+   "leavers_with_no_claim_pct": [
+    26.9,
+    26.6,
+    27.2
+   ],
+   "reserve_gone_pct": [
+    1.7,
+    0.7,
+    2.7
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    3584,
+    201
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 9634,
+   "payout_fund_per_home_year_30": 3654
+  },
+  "one change: 21% leave yearly at first, then 8%": {
+   "trusts_failing_pct": [
+    72.8,
+    69.0,
+    76.7
+   ],
+   "networks_with_a_failing_trust_pct": [
+    96.5,
+    93.9,
+    99.1
+   ],
+   "vested_leavers_late_or_short_pct": [
+    55.5,
+    51.9,
+    59.2
+   ],
+   "transfers_settled_12_months_pct": [
+    46.8,
+    43.2,
+    50.4
+   ],
+   "hardship_draws_late_or_short_pct": [
+    27.1,
+    23.9,
+    30.3
+   ],
+   "claims_cut_pct": [
+    0.7,
+    0.3,
+    1.1
+   ],
+   "trusts_failing_by_year_10_pct": [
+    65.3,
+    61.2,
+    69.4
+   ],
+   "year_of_first_failure_median": 3.0,
+   "late_claims_delay_months_median_and_95th": [
+    57,
+    189
+   ],
+   "leavers_with_no_claim_pct": [
+    36.7,
+    36.4,
+    37.0
+   ],
+   "reserve_gone_pct": [
+    1.3,
+    0.4,
+    2.2
+   ],
+   "moves_met_pct": [
+    86.2,
+    85.6,
+    86.7
+   ],
+   "cash_per_leaver": [
+    2698,
+    156
+   ],
+   "income_lost_pct": [
+    5.3,
+    5.2,
+    5.3
+   ],
+   "paid_per_home_30_years": 8760,
+   "payout_fund_per_home_year_30": 3824
+  },
+  "one change: departures double in the year after vesting": {
+   "trusts_failing_pct": [
+    67.2,
+    63.2,
+    71.2
+   ],
+   "networks_with_a_failing_trust_pct": [
+    96.5,
+    93.9,
+    99.1
+   ],
+   "vested_leavers_late_or_short_pct": [
+    50.0,
+    46.4,
+    53.7
+   ],
+   "transfers_settled_12_months_pct": [
+    52.2,
+    48.6,
+    55.7
+   ],
+   "hardship_draws_late_or_short_pct": [
+    19.6,
+    16.8,
+    22.4
+   ],
+   "claims_cut_pct": [
+    0.6,
+    0.2,
+    1.0
+   ],
+   "trusts_failing_by_year_10_pct": [
+    49.5,
+    45.2,
+    53.8
+   ],
+   "year_of_first_failure_median": 6.2,
+   "late_claims_delay_months_median_and_95th": [
+    52,
+    172
+   ],
+   "leavers_with_no_claim_pct": [
+    26.4,
+    26.1,
+    26.7
+   ],
+   "reserve_gone_pct": [
+    1.0,
+    0.2,
+    1.8
+   ],
+   "moves_met_pct": [
+    82.0,
+    81.5,
+    82.6
+   ],
+   "cash_per_leaver": [
+    3578,
+    187
+   ],
+   "income_lost_pct": [
+    4.9,
+    4.9,
+    4.9
+   ],
+   "paid_per_home_30_years": 10191,
+   "payout_fund_per_home_year_30": 3922
+  },
+  "Q6: rental network, aid as at 7 cents, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": null,
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": null,
+   "late_claims_delay_months_median_and_95th": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    6.7,
+    4.5,
+    8.8
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    4012,
+    20
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 10807,
+   "payout_fund_per_home_year_30": 4513
+  },
+  "Q6: rental network, aid as at 7 cents, downturns shared": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": null,
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": null,
+   "late_claims_delay_months_median_and_95th": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    16.5,
+    13.6,
+    19.4
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    3749,
+    27
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 11102,
+   "payout_fund_per_home_year_30": 2545
+  },
+  "Q6: rental network, aid as at 15 cents, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": null,
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": null,
+   "late_claims_delay_months_median_and_95th": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    6.7,
+    4.5,
+    8.8
+   ],
+   "moves_met_pct": [
+    80.3,
+    79.6,
+    80.9
+   ],
+   "cash_per_leaver": [
+    8168,
+    41
+   ],
+   "income_lost_pct": [
+    4.8,
+    4.7,
+    4.8
+   ],
+   "paid_per_home_30_years": 22001,
+   "payout_fund_per_home_year_30": 4484
+  },
+  "Q6: rental network, aid as at 15 cents, downturns shared": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "networks_with_a_failing_trust_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "hardship_draws_late_or_short_pct": null,
+   "claims_cut_pct": null,
+   "trusts_failing_by_year_10_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "year_of_first_failure_median": null,
+   "late_claims_delay_months_median_and_95th": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    16.7,
+    13.7,
+    19.6
+   ],
+   "moves_met_pct": [
+    85.1,
+    84.5,
+    85.7
+   ],
+   "cash_per_leaver": [
+    7633,
+    55
+   ],
+   "income_lost_pct": [
+    6.2,
+    6.1,
+    6.3
+   ],
+   "paid_per_home_30_years": 22602,
+   "payout_fund_per_home_year_30": 2547
+  }
+ }
+}

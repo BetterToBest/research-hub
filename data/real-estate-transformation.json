@@ -29,6 +29,7 @@
    0.03,
    0.07
   ],
+  "renter_net_worth": 10400,
   "routine_repairs_month": 75,
   "management_month": 100
  },
@@ -2008,108 +2009,110 @@
    "payment": 1031,
    "gap_to_recent_rent": 140,
    "gap_to_three_bedroom_rent": 265,
+   "home_at_restricted_value": 767,
    "pth_15": {
     "public_money_per_home": 154695,
     "homes_or_households": 64,
     "household_years": 1842,
-    "cost_per_household_year": 5428,
-    "cost_net_of_home": 3402
+    "cost_per_household_year": 8308,
+    "cost_net_of_home": 5207
    },
    "rental_trust_no_credits": {
     "public_money_per_home": 140148,
     "homes_or_households": 71,
     "household_years": 2034,
-    "cost_per_household_year": 4917,
-    "cost_net_of_home": 2892
+    "cost_per_household_year": 7527,
+    "cost_net_of_home": 4426
    },
    "rent_help": {
     "public_money_per_home": 36202,
     "homes_or_households": 276,
     "household_years": 8287,
-    "cost_per_household_year": 1207,
-    "cost_net_of_home": 1207
+    "cost_per_household_year": 1847,
+    "cost_net_of_home": 1847
    },
    "rent_help_three_bedroom": {
     "public_money_per_home": 68543,
     "homes_or_households": 145,
     "household_years": 4377,
-    "cost_per_household_year": 2285,
-    "cost_net_of_home": 2285
+    "cost_per_household_year": 3497,
+    "cost_net_of_home": 3497
    },
    "rent_help_rents_rise_1pct_faster": {
     "public_money_per_home": 76928,
     "homes_or_households": 129,
     "household_years": 3900,
-    "cost_per_household_year": 2564,
-    "cost_net_of_home": 2564
+    "cost_per_household_year": 3925,
+    "cost_net_of_home": 3925
    },
    "rent_help_and_100_saved": {
     "public_money_per_home": 59723,
     "homes_or_households": 167,
     "household_years": 5023,
-    "cost_per_household_year": 1991,
-    "cost_net_of_home": 1991
+    "cost_per_household_year": 3047,
+    "cost_net_of_home": 3047
    },
    "repair_grant_and_rent_cap": {
     "public_money_per_home": 41047,
     "homes_or_households": 243,
     "household_years": 7309,
-    "cost_per_household_year": 1368,
-    "cost_net_of_home": 1368
+    "cost_per_household_year": 2094,
+    "cost_net_of_home": 2094
    }
   },
   "half": {
    "payment": 516,
    "gap_to_recent_rent": 655,
    "gap_to_three_bedroom_rent": 780,
+   "home_at_restricted_value": 0,
    "pth_15": {
     "public_money_per_home": 262075,
     "homes_or_households": 38,
     "household_years": 1087,
-    "cost_per_household_year": 9196,
-    "cost_net_of_home": 7170
+    "cost_per_household_year": 14075,
+    "cost_net_of_home": 10974
    },
    "rental_trust_no_credits": {
     "public_money_per_home": 254262,
     "homes_or_households": 39,
     "household_years": 1121,
-    "cost_per_household_year": 8921,
-    "cost_net_of_home": 6896
+    "cost_per_household_year": 13655,
+    "cost_net_of_home": 10554
    },
    "rent_help": {
     "public_money_per_home": 169585,
     "homes_or_households": 58,
     "household_years": 1769,
-    "cost_per_household_year": 5653,
-    "cost_net_of_home": 5653
+    "cost_per_household_year": 8652,
+    "cost_net_of_home": 8652
    },
    "rent_help_three_bedroom": {
     "public_money_per_home": 201926,
     "homes_or_households": 49,
     "household_years": 1486,
-    "cost_per_household_year": 6731,
-    "cost_net_of_home": 6731
+    "cost_per_household_year": 10302,
+    "cost_net_of_home": 10302
    },
    "rent_help_rents_rise_1pct_faster": {
     "public_money_per_home": 210311,
     "homes_or_households": 47,
     "household_years": 1426,
-    "cost_per_household_year": 7010,
-    "cost_net_of_home": 7010
+    "cost_per_household_year": 10730,
+    "cost_net_of_home": 10730
    },
    "rent_help_and_100_saved": {
     "public_money_per_home": 193106,
     "homes_or_households": 51,
     "household_years": 1554,
-    "cost_per_household_year": 6437,
-    "cost_net_of_home": 6437
+    "cost_per_household_year": 9852,
+    "cost_net_of_home": 9852
    },
    "repair_grant_and_rent_cap": {
     "public_money_per_home": 174429,
     "homes_or_households": 57,
     "household_years": 1720,
-    "cost_per_household_year": 5814,
-    "cost_net_of_home": 5814
+    "cost_per_household_year": 8899,
+    "cost_net_of_home": 8899
    }
   }
  },
@@ -2134,7 +2137,10 @@
    "net_cost_per_household_year": 497,
    "average_cash_per_leaver": 6348,
    "leavers_with_nothing_pct": 0,
-   "paid_within_12_months_pct": 100
+   "paid_within_12_months_pct": 100,
+   "cost_per_household_year_restricted_discounted": 1428,
+   "gross_outlay_per_household_year_discounted": 4036,
+   "kept_at_year_30_restricted": 117895
   },
   "pth_7_cents": {
    "public_money_put_in": 75153,
@@ -2142,7 +2148,10 @@
    "net_cost_per_household_year": 443,
    "average_cash_per_leaver": 5224,
    "leavers_with_nothing_pct": 43,
-   "paid_within_12_months_pct": 100
+   "paid_within_12_months_pct": 100,
+   "cost_per_household_year_restricted_discounted": 1346,
+   "gross_outlay_per_household_year_discounted": 4036,
+   "kept_at_year_30_restricted": 121589
   },
   "pth_15_cents_refinancing": {
    "public_money_put_in": 75153,
@@ -2150,7 +2159,10 @@
    "net_cost_per_household_year": 1484,
    "average_cash_per_leaver": 11193,
    "leavers_with_nothing_pct": 43,
-   "paid_within_12_months_pct": 100
+   "paid_within_12_months_pct": 100,
+   "cost_per_household_year_restricted_discounted": 2938,
+   "gross_outlay_per_household_year_discounted": 4036,
+   "kept_at_year_30_restricted": 49611
   },
   "pth_15_cents_with_aid": {
    "aid_a_month": 18,
@@ -2159,7 +2171,10 @@
    "net_cost_per_household_year": 878,
    "average_cash_per_leaver": 10654,
    "leavers_with_nothing_pct": 43,
-   "paid_within_12_months_pct": 95
+   "paid_within_12_months_pct": 95,
+   "cost_per_household_year_restricted_discounted": 2011,
+   "gross_outlay_per_household_year_discounted": 4259,
+   "kept_at_year_30_restricted": 101641
   },
   "rental_saved_same_aid": {
    "aid_a_month": 18,
@@ -2177,7 +2192,10 @@
    "net_cost_per_household_year": 878,
    "average_cash_per_leaver": 10294,
    "leavers_with_nothing_pct": 0,
-   "paid_within_12_months_pct": 100
+   "paid_within_12_months_pct": 100,
+   "cost_per_household_year_restricted_discounted": 2010,
+   "gross_outlay_per_household_year_discounted": 4619,
+   "kept_at_year_30_restricted": 117895
   },
   "surplus_cents": 7.3,
   "voucher_cost_per_household_year": 15043,
@@ -2206,21 +2224,28 @@
   },
   "sensitivity": {
    "as published": {
-    "net_cost_per_household_year": 878,
+    "net_cost_per_household_year": 2011,
     "rental_aid_a_month": 46,
     "pth_cash_per_leaver": 10654,
     "rental_cash_per_leaver": 10296,
     "pth_advantage_pct": 3
    },
-   "home kept at restricted value": {
-    "net_cost_per_household_year": 1314,
+   "home kept at full price": {
+    "net_cost_per_household_year": 1343,
     "rental_aid_a_month": 46,
     "pth_cash_per_leaver": 10654,
     "rental_cash_per_leaver": 10296,
     "pth_advantage_pct": 3
    },
    "home kept counted as nothing": {
-    "net_cost_per_household_year": 2685,
+    "net_cost_per_household_year": 4109,
+    "rental_aid_a_month": 46,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 10296,
+    "pth_advantage_pct": 3
+   },
+   "years not discounted, home at full price (drafts before Jan 2, 2027)": {
+    "net_cost_per_household_year": 878,
     "rental_aid_a_month": 46,
     "pth_cash_per_leaver": 10654,
     "rental_cash_per_leaver": 10296,
@@ -2283,35 +2308,35 @@
     "pth_advantage_pct": 17
    },
    "savings earn 1% above inflation": {
-    "net_cost_per_household_year": 878,
+    "net_cost_per_household_year": 2011,
     "rental_aid_a_month": 46,
     "pth_cash_per_leaver": 10654,
     "rental_cash_per_leaver": 10891,
     "pth_advantage_pct": -2
    },
    "savings earn 2% above inflation": {
-    "net_cost_per_household_year": 878,
+    "net_cost_per_household_year": 2011,
     "rental_aid_a_month": 46,
     "pth_cash_per_leaver": 10654,
     "rental_cash_per_leaver": 11548,
     "pth_advantage_pct": -8
    },
    "savings earn 2%, $10 a month to run the accounts": {
-    "net_cost_per_household_year": 878,
+    "net_cost_per_household_year": 2011,
     "rental_aid_a_month": 46,
     "pth_cash_per_leaver": 10654,
     "rental_cash_per_leaver": 10589,
     "pth_advantage_pct": 1
    },
    "savings earn nothing, $10 a month to run the accounts": {
-    "net_cost_per_household_year": 878,
+    "net_cost_per_household_year": 2011,
     "rental_aid_a_month": 46,
     "pth_cash_per_leaver": 10654,
     "rental_cash_per_leaver": 9441,
     "pth_advantage_pct": 13
    },
    "savings and the trust's own funds both earn 2%": {
-    "net_cost_per_household_year": 537,
+    "net_cost_per_household_year": 1490,
     "rental_aid_a_month": 41,
     "pth_cash_per_leaver": 11193,
     "rental_cash_per_leaver": 11019,
@@ -2324,10 +2349,24 @@
    17
   ],
   "advantage_gone_if_savings_earn_pct": 0.5,
+  "if_pth_costs_more_to_run_a_month": {
+   "5": {
+    "rental_cash_per_leaver": 10724,
+    "pth_advantage_pct": -1
+   },
+   "10": {
+    "rental_cash_per_leaver": 11151,
+    "pth_advantage_pct": -4
+   },
+   "25": {
+    "rental_cash_per_leaver": 12434,
+    "pth_advantage_pct": -14
+   }
+  },
   "vesting_rules_same_aid": {
    "five-year wait": {
     "cents": 15.0,
-    "net_cost_per_household_year": 878,
+    "net_cost_per_household_year": 2011,
     "average_cash_per_leaver": 10654,
     "leavers_with_nothing_pct": 43,
     "year_2": 0,
@@ -2338,7 +2377,7 @@
    },
    "three-year wait": {
     "cents": 13.5,
-    "net_cost_per_household_year": 855,
+    "net_cost_per_household_year": 1975,
     "average_cash_per_leaver": 10657,
     "leavers_with_nothing_pct": 24,
     "year_2": 0,
@@ -2349,7 +2388,7 @@
    },
    "two-year wait": {
     "cents": 13.1,
-    "net_cost_per_household_year": 847,
+    "net_cost_per_household_year": 1964,
     "average_cash_per_leaver": 10658,
     "leavers_with_nothing_pct": 13,
     "year_2": 3360,
@@ -2360,7 +2399,7 @@
    },
    "a fifth vests each year": {
     "cents": 13.7,
-    "net_cost_per_household_year": 857,
+    "net_cost_per_household_year": 1979,
     "average_cash_per_leaver": 10656,
     "leavers_with_nothing_pct": 0,
     "year_2": 1405,
@@ -2371,7 +2410,7 @@
    },
    "3 cents protected, rest after five years": {
     "cents": 13.0,
-    "net_cost_per_household_year": 800,
+    "net_cost_per_household_year": 1891,
     "average_cash_per_leaver": 9728,
     "leavers_with_nothing_pct": 0,
     "year_2": 770,
@@ -2382,7 +2421,7 @@
    },
    "5 cents protected, rest after five years": {
     "cents": 11.7,
-    "net_cost_per_household_year": 748,
+    "net_cost_per_household_year": 1812,
     "average_cash_per_leaver": 9110,
     "leavers_with_nothing_pct": 0,
     "year_2": 1284,
@@ -2393,7 +2432,7 @@
    },
    "no wait": {
     "cents": 12.8,
-    "net_cost_per_household_year": 844,
+    "net_cost_per_household_year": 1959,
     "average_cash_per_leaver": 10658,
     "leavers_with_nothing_pct": 0,
     "year_2": 3297,
@@ -2401,6 +2440,33 @@
     "year_6": 9892,
     "year_10": 16487,
     "year_20": 32974
+   }
+  },
+  "worth_at_move_in": {
+   "rental savings": {
+    "expected_at_3pct": 9242,
+    "expected_at_7pct": 5627,
+    "risk_adjusted_at_3pct": 7731
+   },
+   "five-year wait, paid on time": {
+    "expected_at_3pct": 10263,
+    "expected_at_7pct": 5833,
+    "risk_adjusted_at_3pct": 6467
+   },
+   "five-year wait, late as in the monthly test": {
+    "expected_at_3pct": 9840,
+    "expected_at_7pct": 5320,
+    "risk_adjusted_at_3pct": 6284
+   },
+   "a fifth a year, paid on time": {
+    "expected_at_3pct": 10126,
+    "expected_at_7pct": 5993,
+    "risk_adjusted_at_3pct": 7655
+   },
+   "a fifth a year, late as in the monthly test": {
+    "expected_at_3pct": 9776,
+    "expected_at_7pct": 5550,
+    "risk_adjusted_at_3pct": 7432
    }
   }
  },

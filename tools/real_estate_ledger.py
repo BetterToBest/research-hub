@@ -94,7 +94,7 @@ def run(**kw):
             owed = sum(q[1] for q in queue)
             eligible = restricted + fund + repair - loan + min(0.0, reserve)
             want = sum(cred) * target + owed
-            f = 1.0 if eligible >= want or not c["write_down"] else max(0.0, eligible) / want
+            f = 1.0 if eligible >= want or want <= 0 or not c["write_down"] else max(0.0, eligible) / want
             if f < 1:
                 for q in queue: households[q[2]]["cut"] += q[1] * (1 - f); q[1] *= f; q[3] = True
             return f, owed * (1 - f)
