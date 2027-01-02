@@ -14,6 +14,19 @@ SOURCED = {
     "corporate_receipts_2022_trillion": 45.3, # IRS Publication 5655, tax year 2022; read in a search summary
     "corporate_net_income_2022_trillion": 4.8,# same
     "corporate_tax_after_credits_2022_billion": 448.7,  # same
+    # IRS, 22co01ccr.xlsx, tax year 2022, opened Jan 2, 2027: total receipts, net income, deficit ($ thousands)
+    "industry_2022": {
+        "All corporations": [45344721435, 5511487484, 717595111],
+        "Construction": [2673000640, 172418478, 28719908],
+        "Manufacturing": [10470235050, 1578250359, 78134051],
+        "Wholesale trade": [7337040504, 404236592, 27663750],
+        "Retail trade": [6247071570, 315503812, 31229835],
+        "Food and beverage stores": [912078606, 25432793, 2890744],
+        "Information": [2251537799, 515059418, 73335214],
+        "Finance and insurance": [5349885945, 1158399758, 123909783],
+        "Health care and social assistance": [1442604555, 116808627, 29684519],
+        "Hotels and food services": [771389786, 72251371, 16073981],
+    },
     "insurer_admin_share_2024": 0.112,        # NAIC, 2024 health insurance industry report; search summary
     "insurer_profit_share_2024": 0.008,       # same
     "uk_trial_hours": [38, 34],               # Autonomy (2023), average weekly hours before and during
@@ -75,6 +88,9 @@ def main():
             "current_tax_pct_of_receipts": r(S["corporate_tax_after_credits_2022_billion"] / rec / 10, 2),
             "receipts_rate_for_800_to_900_billion_pct": [r(x / rec / 10, 2) for x in (800, 900)],
             "share_of_profit_taken_at_5pct_of_revenue": r(100 * 0.05 / margin)},
+        "industry_margin": {k: {"margin_pct": r(100 * (n - f) / t),
+            "profit_taken_pct_at_2_and_10pct_of_revenue": [r(x * t / (n - f), 0) for x in (2, 10)]}
+            for k, (t, n, f) in S["industry_2022"].items()},
         "mutual_aid_fund": {"dues": dues, "saving_pct": r(100 * (1 - dues / P["fund_traditional"])),
             "traditional_per_member": P["fund_traditional"] / P["fund_members"],
             "claims_paid_by_fund": fund_claims, "claims_paid_from_traditional_premiums": r(trad_claims, 0),

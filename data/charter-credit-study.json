@@ -1,0 +1,1505 @@
+{
+ "note": "Illustrative model; see research-update prereg/housing-charter-credit-study.md",
+ "results": {
+  "buy_in": {
+   "marginal_equal_weight_mean": {
+    "M": {
+     "1200": 0.2983921460314442,
+     "1500": 0.25678798013554766,
+     "2000": 0.20615418842999847
+    },
+    "S": {
+     "10000": 0.17623819486874284,
+     "30000": 0.23312119669773235,
+     "60000": 0.3519749230305151
+    },
+    "med": {
+     "60000": 0.23998530809796986,
+     "75000": 0.25489090617465326,
+     "90000": 0.2664581003243672
+    },
+    "rho": {
+     "0.1": 0.28921535932849113,
+     "0.3": 0.24953042842883358,
+     "0.5": 0.22258852683966568
+    },
+    "sig": {
+     "0.6": 0.28060726995850443,
+     "0.8": 0.22694893977282243
+    }
+   },
+   "summary": {
+    "choices": [
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.5,
+       "payment_share": 0.6
+      },
+      "mean_access": 0.5971892965402456,
+      "mean_equal": 0.25778108385370235,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.03155006858710562,
+      "min_equal": 0.16498954622399656,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.34263313702533815,
+       "equal": 0.25778108385370235,
+       "fairness": 0.22948678449871573,
+       "solvency": 0.20122333003705317
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.7,
+       "payment_share": 0.6
+      },
+      "mean_access": 0.5971892965402456,
+      "mean_equal": 0.25477631541683515,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.022535763276504018,
+      "min_equal": 0.16498954622399656,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.34037956069768777,
+       "equal": 0.25477631541683515,
+       "fairness": 0.22723320817106532,
+       "solvency": 0.19671617738175237
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.8,
+       "payment_share": 0.6
+      },
+      "mean_access": 0.5971892965402456,
+      "mean_equal": 0.25383732528031416,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.019718792866941014,
+      "min_equal": 0.16498954622399656,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.339675318095297,
+       "equal": 0.2538373252803141,
+       "fairness": 0.22652896556867458,
+       "solvency": 0.19530769217697086
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.5,
+       "payment_share": 0.7
+      },
+      "mean_access": 0.4512523095729701,
+      "mean_equal": 0.24956915332303367,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.152851263962375,
+      "min_equal": 0.1254062128906632,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.29998994238551774,
+       "equal": 0.24956915332303364,
+       "fairness": 0.2233278366007142,
+       "solvency": 0.225389680982869
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.7,
+       "payment_share": 0.7
+      },
+      "mean_access": 0.4512523095729701,
+      "mean_equal": 0.23951904274382255,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.1227009322247417,
+      "min_equal": 0.1254062128906632,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.2924523594511094,
+       "equal": 0.23951904274382255,
+       "fairness": 0.2157902536663059,
+       "solvency": 0.21031451511405233
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.8,
+       "payment_share": 0.7
+      },
+      "mean_access": 0.4512523095729701,
+      "mean_equal": 0.23594971377766819,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.11199294532627861,
+      "min_equal": 0.1254062128906632,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.2897753627264937,
+       "equal": 0.23594971377766819,
+       "fairness": 0.21311325694169012,
+       "solvency": 0.2049605216648208
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.5,
+       "payment_share": 0.8
+      },
+      "mean_access": 0.2999892856803912,
+      "mean_equal": 0.2426764620353056,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.28343621399176966,
+      "min_equal": 0.09103121289066322,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.25700466794657695,
+       "equal": 0.24267646203530557,
+       "fairness": 0.21815831813491815,
+       "solvency": 0.2528664000244216
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.7,
+       "payment_share": 0.8
+      },
+      "mean_access": 0.2999892856803912,
+      "mean_equal": 0.23018381065376536,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.24595825984714886,
+      "min_equal": 0.09103121289066322,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.2476351794104218,
+       "equal": 0.2301838106537653,
+       "fairness": 0.20878882959876294,
+       "solvency": 0.2341274229521112
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.8,
+       "payment_share": 0.8
+      },
+      "mean_access": 0.2999892856803912,
+      "mean_equal": 0.22456517945643042,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.22910236625514413,
+      "min_equal": 0.09103121289066322,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.2434212060124206,
+       "equal": 0.2245651794564304,
+       "fairness": 0.20457485620076177,
+       "solvency": 0.22569947615610883
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.5,
+       "payment_share": 0.9
+      },
+      "mean_access": 0.14781336920397112,
+      "mean_equal": 0.2652822036396447,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.5034293552812072,
+      "min_equal": 0.06082287955732988,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.23591499503072633,
+       "equal": 0.2652822036396447,
+       "fairness": 0.23511262433817254,
+       "solvency": 0.32481899155003535
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.7,
+       "payment_share": 0.9
+      },
+      "mean_access": 0.14781336920397112,
+      "mean_equal": 0.24686166670058926,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.4481677444640408,
+      "min_equal": 0.06082287955732988,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.22209959232643472,
+       "equal": 0.24686166670058923,
+       "fairness": 0.2212972216338809,
+       "solvency": 0.29718818614145215
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.8,
+       "payment_share": 0.9
+      },
+      "mean_access": 0.14781336920397112,
+      "mean_equal": 0.23813314099675492,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.42198216735253774,
+      "min_equal": 0.06082287955732988,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.21555319804855896,
+       "equal": 0.2381331409967549,
+       "fairness": 0.21475082735600515,
+       "solvency": 0.2840953975857006
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.5,
+       "payment_share": 1.0
+      },
+      "mean_access": 0.0,
+      "mean_equal": 0.31294752318710933,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.794238683127572,
+      "min_equal": 0.09033676844621878,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.23471064239033196,
+       "equal": 0.3129475231871093,
+       "fairness": 0.27086161399877096,
+       "solvency": 0.433270313172225
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.7,
+       "payment_share": 1.0
+      },
+      "mean_access": 0.0,
+      "mean_equal": 0.2843369019838955,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.7084068195179306,
+      "min_equal": 0.0744637525732029,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.21325267648792162,
+       "equal": 0.2843369019838955,
+       "fairness": 0.2494036480963606,
+       "solvency": 0.3903543813674043
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "equity": 0.8,
+       "payment_share": 1.0
+      },
+      "mean_access": 0.0,
+      "mean_equal": 0.2702520499360805,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.6661522633744856,
+      "min_equal": 0.06950343511288544,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.20268903745206038,
+       "equal": 0.2702520499360805,
+       "fairness": 0.23884000906049935,
+       "solvency": 0.36922710329568176
+      }
+     }
+    ],
+    "top3": {
+     "access": [
+      "{\"payment_share\": 0.6, \"equity\": 0.5}",
+      "{\"payment_share\": 0.6, \"equity\": 0.7}",
+      "{\"payment_share\": 0.6, \"equity\": 0.8}"
+     ],
+     "equal": [
+      "{\"payment_share\": 1.0, \"equity\": 0.5}",
+      "{\"payment_share\": 1.0, \"equity\": 0.7}",
+      "{\"payment_share\": 1.0, \"equity\": 0.8}"
+     ],
+     "fairness": [
+      "{\"payment_share\": 1.0, \"equity\": 0.5}",
+      "{\"payment_share\": 1.0, \"equity\": 0.7}",
+      "{\"payment_share\": 1.0, \"equity\": 0.8}"
+     ],
+     "solvency": [
+      "{\"payment_share\": 1.0, \"equity\": 0.5}",
+      "{\"payment_share\": 1.0, \"equity\": 0.7}",
+      "{\"payment_share\": 1.0, \"equity\": 0.8}"
+     ]
+    }
+   }
+  },
+  "earn_in": {
+   "marginal_equal_weight_mean": {
+    "hours": {
+     "10": 0.7403583007348395,
+     "20": 0.7451687174015063,
+     "3": 0.681808995179284,
+     "40": 0.7458492729570617
+    },
+    "rho": {
+     "0.1": 0.7282963215681728,
+     "0.3": 0.7282963215681728,
+     "0.5": 0.7282963215681728
+    },
+    "sig_h": {
+     "0.5": 0.7307416340681728,
+     "0.8": 0.7258510090681729
+    }
+   },
+   "summary": {
+    "choices": [
+     {
+      "balanced": true,
+      "choice": {
+       "milestone": 100,
+       "scheme": "equal_per_hour_20"
+      },
+      "mean_access": 0.992375,
+      "mean_equal": 0.9974583333333333,
+      "mean_fairness": 1.0,
+      "mean_solvency": 1.0,
+      "min_equal": 0.9816666666666666,
+      "n_env": 24,
+      "share_below_025": 0.0,
+      "weighted": {
+       "access": 0.9961875,
+       "equal": 0.9974583333333333,
+       "fairness": 0.99809375,
+       "solvency": 0.99809375
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "milestone": 250,
+       "scheme": "equal_per_hour_20"
+      },
+      "mean_access": 0.926875,
+      "mean_equal": 0.975625,
+      "mean_fairness": 1.0,
+      "mean_solvency": 1.0,
+      "min_equal": 0.892,
+      "n_env": 24,
+      "share_below_025": 0.0,
+      "weighted": {
+       "access": 0.9634375,
+       "equal": 0.975625,
+       "fairness": 0.98171875,
+       "solvency": 0.98171875
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "milestone": 500,
+       "scheme": "equal_per_hour_20"
+      },
+      "mean_access": 0.7989999999999999,
+      "mean_equal": 0.9329999999999999,
+      "mean_fairness": 1.0,
+      "mean_solvency": 1.0,
+      "min_equal": 0.7520000000000001,
+      "n_env": 24,
+      "share_below_025": 0.0,
+      "weighted": {
+       "access": 0.8995,
+       "equal": 0.9329999999999999,
+       "fairness": 0.94975,
+       "solvency": 0.94975
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "milestone": 100,
+       "scheme": "wage_x1"
+      },
+      "mean_access": 0.99456875,
+      "mean_equal": 0.8362848214285714,
+      "mean_fairness": 0.5142857142857142,
+      "mean_solvency": 1.0,
+      "min_equal": 0.8249452380952381,
+      "n_env": 24,
+      "share_below_025": 0.0,
+      "weighted": {
+       "access": 0.8758558035714286,
+       "equal": 0.8362848214285714,
+       "fairness": 0.7557850446428571,
+       "solvency": 0.8772136160714286
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "milestone": 250,
+       "scheme": "wage_x1"
+      },
+      "mean_access": 0.9457125,
+      "mean_equal": 0.8199994047619047,
+      "mean_fairness": 0.5142857142857142,
+      "mean_solvency": 1.0,
+      "min_equal": 0.7535119047619047,
+      "n_env": 24,
+      "share_below_025": 0.0,
+      "weighted": {
+       "access": 0.8514276785714285,
+       "equal": 0.8199994047619047,
+       "fairness": 0.7435709821428571,
+       "solvency": 0.8649995535714285
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "milestone": 500,
+       "scheme": "wage_x1"
+      },
+      "mean_access": 0.836175,
+      "mean_equal": 0.7834869047619047,
+      "mean_fairness": 0.5142857142857142,
+      "mean_solvency": 1.0,
+      "min_equal": 0.6389785714285714,
+      "n_env": 24,
+      "share_below_025": 0.0,
+      "weighted": {
+       "access": 0.7966589285714285,
+       "equal": 0.7834869047619047,
+       "fairness": 0.7161866071428571,
+       "solvency": 0.8376151785714285
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "milestone": 100,
+       "scheme": "paper_multipliers"
+      },
+      "mean_access": 0.99885,
+      "mean_equal": 0.599849137607799,
+      "mean_fairness": 0.30857142857142855,
+      "mean_solvency": 0.4921259842519685,
+      "min_equal": 0.5972658042744657,
+      "n_env": 24,
+      "share_below_025": 0.0,
+      "weighted": {
+       "access": 0.6995993532058493,
+       "equal": 0.599849137607799,
+       "fairness": 0.5270297103487064,
+       "solvency": 0.5729183492688414
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "milestone": 250,
+       "scheme": "paper_multipliers"
+      },
+      "mean_access": 0.9842,
+      "mean_equal": 0.5949658042744657,
+      "mean_fairness": 0.30857142857142855,
+      "mean_solvency": 0.4921259842519685,
+      "min_equal": 0.5696824709411323,
+      "n_env": 24,
+      "share_below_025": 0.0,
+      "weighted": {
+       "access": 0.6922743532058493,
+       "equal": 0.5949658042744657,
+       "fairness": 0.5233672103487064,
+       "solvency": 0.5692558492688414
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "milestone": 500,
+       "scheme": "paper_multipliers"
+      },
+      "mean_access": 0.9319999999999999,
+      "mean_equal": 0.5775658042744657,
+      "mean_fairness": 0.30857142857142855,
+      "mean_solvency": 0.4921259842519685,
+      "min_equal": 0.504749137607799,
+      "n_env": 24,
+      "share_below_025": 0.0,
+      "weighted": {
+       "access": 0.6661743532058493,
+       "equal": 0.5775658042744657,
+       "fairness": 0.5103172103487064,
+       "solvency": 0.5562058492688414
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "milestone": 100,
+       "scheme": "high_multipliers"
+      },
+      "mean_access": 0.99958125,
+      "mean_equal": 0.5451520216807654,
+      "mean_fairness": 0.2938775510204082,
+      "mean_solvency": 0.34199726402188785,
+      "min_equal": 0.544174938347432,
+      "n_env": 24,
+      "share_below_025": 0.0,
+      "weighted": {
+       "access": 0.658759328760574,
+       "equal": 0.5451520216807653,
+       "fairness": 0.48233340401567604,
+       "solvency": 0.49436333226604595
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "milestone": 250,
+       "scheme": "high_multipliers"
+      },
+      "mean_access": 0.9931437500000001,
+      "mean_equal": 0.5430061883474321,
+      "mean_fairness": 0.2938775510204082,
+      "mean_solvency": 0.34199726402188785,
+      "min_equal": 0.5302582716807653,
+      "n_env": 24,
+      "share_below_025": 0.0,
+      "weighted": {
+       "access": 0.655540578760574,
+       "equal": 0.543006188347432,
+       "fairness": 0.48072402901567607,
+       "solvency": 0.492753957266046
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "milestone": 500,
+       "scheme": "high_multipliers"
+      },
+      "mean_access": 0.9636125,
+      "mean_equal": 0.533162438347432,
+      "mean_fairness": 0.2938775510204082,
+      "mean_solvency": 0.34199726402188785,
+      "min_equal": 0.4875082716807653,
+      "n_env": 24,
+      "share_below_025": 0.0,
+      "weighted": {
+       "access": 0.640774953760574,
+       "equal": 0.5331624383474319,
+       "fairness": 0.47334121651567607,
+       "solvency": 0.485371144766046
+      }
+     }
+    ],
+    "top3": {
+     "access": [
+      "{\"scheme\": \"equal_per_hour_20\", \"milestone\": 100}",
+      "{\"scheme\": \"equal_per_hour_20\", \"milestone\": 250}",
+      "{\"scheme\": \"equal_per_hour_20\", \"milestone\": 500}"
+     ],
+     "equal": [
+      "{\"scheme\": \"equal_per_hour_20\", \"milestone\": 100}",
+      "{\"scheme\": \"equal_per_hour_20\", \"milestone\": 250}",
+      "{\"scheme\": \"equal_per_hour_20\", \"milestone\": 500}"
+     ],
+     "fairness": [
+      "{\"scheme\": \"equal_per_hour_20\", \"milestone\": 100}",
+      "{\"scheme\": \"equal_per_hour_20\", \"milestone\": 250}",
+      "{\"scheme\": \"equal_per_hour_20\", \"milestone\": 500}"
+     ],
+     "solvency": [
+      "{\"scheme\": \"equal_per_hour_20\", \"milestone\": 100}",
+      "{\"scheme\": \"equal_per_hour_20\", \"milestone\": 250}",
+      "{\"scheme\": \"equal_per_hour_20\", \"milestone\": 500}"
+     ]
+    }
+   }
+  },
+  "pay_in": {
+   "marginal_equal_weight_mean": {
+    "R": {
+     "1500": 0.5760065006520446,
+     "1800": 0.5268075977154749,
+     "2200": 0.47659017833866313
+    },
+    "cf": {
+     "0.6": 0.5947708351870699,
+     "0.7": 0.5243700410764708,
+     "0.8": 0.4602634004426419
+    },
+    "med": {
+     "40000": 0.4729887177842932,
+     "50000": 0.5281511723286707,
+     "60000": 0.5782643865932188
+    },
+    "rho": {
+     "0.1": 0.5560164480489287,
+     "0.3": 0.5294836230526523,
+     "0.5": 0.49390420560460163
+    },
+    "sig": {
+     "0.6": 0.5224522243737665,
+     "0.8": 0.5304839600970218
+    }
+   },
+   "summary": {
+    "choices": [
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.5,
+       "value": 0.6
+      },
+      "mean_access": 0.5692222222222222,
+      "mean_equal": 0.23794203621865936,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.0,
+      "min_equal": 0.15611454622399656,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.3207620827195501,
+       "equal": 0.23794203621865934,
+       "fairness": 0.21460749877243349,
+       "solvency": 0.17845652716399452
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.7,
+       "value": 0.6
+      },
+      "mean_access": 0.5692222222222222,
+      "mean_equal": 0.23794203621865936,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.0,
+      "min_equal": 0.15611454622399656,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.3207620827195501,
+       "equal": 0.23794203621865934,
+       "fairness": 0.21460749877243349,
+       "solvency": 0.17845652716399452
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.8,
+       "value": 0.6
+      },
+      "mean_access": 0.5692222222222222,
+      "mean_equal": 0.23794203621865936,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.0,
+      "min_equal": 0.15611454622399656,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.3207620827195501,
+       "equal": 0.23794203621865934,
+       "fairness": 0.21460749877243349,
+       "solvency": 0.17845652716399452
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.5,
+       "value": 0.7
+      },
+      "mean_access": 0.4849444444444444,
+      "mean_equal": 0.3033238704338269,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.28042328042328046,
+      "min_equal": 0.13311454622399654,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.34872901393648126,
+       "equal": 0.3033238704338269,
+       "fairness": 0.26364387443380916,
+       "solvency": 0.2975987229311903
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.7,
+       "value": 0.7
+      },
+      "mean_access": 0.4849444444444444,
+      "mean_equal": 0.28719890192790604,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.23204837490551777,
+      "min_equal": 0.13311454622399654,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.33663528755704064,
+       "equal": 0.287198901927906,
+       "fairness": 0.2515501480543685,
+       "solvency": 0.27341127017230893
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.8,
+       "value": 0.7
+      },
+      "mean_access": 0.4849444444444444,
+      "mean_equal": 0.28215984926980575,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.21693121693121695,
+      "min_equal": 0.13311454622399654,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.3328559980634654,
+       "equal": 0.28215984926980575,
+       "fairness": 0.24777085856079328,
+       "solvency": 0.26585269118515853
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.5,
+       "value": 0.8
+      },
+      "mean_access": 0.4122222222222222,
+      "mean_equal": 0.3831395670828569,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.5925925925925926,
+      "min_equal": 0.11478121289066323,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.3904102308676982,
+       "equal": 0.3831395670828569,
+       "fairness": 0.32350564692058165,
+       "solvency": 0.4355028234602908
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.7,
+       "value": 0.8
+      },
+      "mean_access": 0.4122222222222222,
+      "mean_equal": 0.35844820905816555,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.5185185185185185,
+      "min_equal": 0.11478121289066323,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.3718917123491797,
+       "equal": 0.35844820905816555,
+       "fairness": 0.3049871284020631,
+       "solvency": 0.39846578642325375
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.8,
+       "value": 0.8
+      },
+      "mean_access": 0.4122222222222222,
+      "mean_equal": 0.35073215967544946,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.49537037037037035,
+      "min_equal": 0.11478121289066323,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.36610467531214264,
+       "equal": 0.35073215967544946,
+       "fairness": 0.29920009136502607,
+       "solvency": 0.3868917123491797
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.5,
+       "value": 0.9
+      },
+      "mean_access": 0.3506111111111111,
+      "mean_equal": 0.46411144636955104,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.897119341563786,
+      "min_equal": 0.24859602770547803,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.435736362554941,
+       "equal": 0.464111446369551,
+       "fairness": 0.3842345563856022,
+       "solvency": 0.5723634201681098
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.7,
+       "value": 0.9
+      },
+      "mean_access": 0.3506111111111111,
+      "mean_equal": 0.4403999041394902,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.8259847148736037,
+      "min_equal": 0.2062679853774357,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.4179527058823954,
+       "equal": 0.4403999041394902,
+       "fairness": 0.36645089971305667,
+       "solvency": 0.5367961068230186
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.8,
+       "value": 0.9
+      },
+      "mean_access": 0.3506111111111111,
+      "mean_equal": 0.42638853827627254,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.7839506172839507,
+      "min_equal": 0.19304047214992248,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.4074441814849822,
+       "equal": 0.4263885382762725,
+       "fairness": 0.3559423753156434,
+       "solvency": 0.515779058028192
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.5,
+       "value": 1.0
+      },
+      "mean_access": 0.2986666666666667,
+      "mean_equal": 0.4736827769594001,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.9777777777777779,
+      "min_equal": 0.3554478795573299,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.4299287493862168,
+       "equal": 0.47368277695940014,
+       "fairness": 0.39141305432798906,
+       "solvency": 0.5997065271639945
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.7,
+       "value": 1.0
+      },
+      "mean_access": 0.2986666666666667,
+      "mean_equal": 0.4581624947724513,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.9312169312169313,
+      "min_equal": 0.27925740336685373,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.41828853774600516,
+       "equal": 0.45816249477245125,
+       "fairness": 0.37977284268777745,
+       "solvency": 0.5764261038835713
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "basis": "flat",
+       "equity": 0.8,
+       "value": 1.0
+      },
+      "mean_access": 0.2986666666666667,
+      "mean_equal": 0.4471395670828569,
+      "mean_fairness": 0.14460388643375588,
+      "mean_solvency": 0.8981481481481481,
+      "min_equal": 0.2554478795573299,
+      "n_env": 162,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.41002134197880935,
+       "equal": 0.4471395670828569,
+       "fairness": 0.37150564692058163,
+       "solvency": 0.5598917123491797
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "basis": "income",
+       "equity": 0.5,
+       "value": 0.2
+      },
+      "mean_access": 1.0,
+      "mean_equal": 0.7297163258047965,
+      "mean_fairness": 1.0,
+      "mean_solvency": 0.18914897741438977,
+      "min_equal": 0.6666666666666666,
+      "n_env": 162,
+      "share_below_025": 0.7654320987654321,
+      "weighted": {
+       "access": 0.7972872443535974,
+       "equal": 0.7297163258047965,
+       "fairness": 0.7972872443535974,
+       "solvency": 0.5945744887071949
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "basis": "income",
+       "equity": 0.7,
+       "value": 0.2
+      },
+      "mean_access": 1.0,
+      "mean_equal": 0.7219064222485431,
+      "mean_fairness": 1.0,
+      "mean_solvency": 0.16571926674562926,
+      "min_equal": 0.6666666666666666,
+      "n_env": 162,
+      "share_below_025": 0.7839506172839507,
+      "weighted": {
+       "access": 0.7914298166864073,
+       "equal": 0.7219064222485431,
+       "fairness": 0.7914298166864073,
+       "solvency": 0.5828596333728147
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "basis": "income",
+       "equity": 0.8,
+       "value": 0.2
+      },
+      "mean_access": 1.0,
+      "mean_equal": 0.7186603074307797,
+      "mean_fairness": 1.0,
+      "mean_solvency": 0.15598092229233912,
+      "min_equal": 0.6666666666666666,
+      "n_env": 162,
+      "share_below_025": 0.808641975308642,
+      "weighted": {
+       "access": 0.7889952305730847,
+       "equal": 0.7186603074307797,
+       "fairness": 0.7889952305730847,
+       "solvency": 0.5779904611461696
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "basis": "income",
+       "equity": 0.5,
+       "value": 0.25
+      },
+      "mean_access": 1.0,
+      "mean_equal": 0.8187320402054759,
+      "mean_fairness": 1.0,
+      "mean_solvency": 0.45619612061642795,
+      "min_equal": 0.6666666666666666,
+      "n_env": 162,
+      "share_below_025": 0.49382716049382713,
+      "weighted": {
+       "access": 0.864049030154107,
+       "equal": 0.818732040205476,
+       "fairness": 0.864049030154107,
+       "solvency": 0.728098060308214
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "basis": "income",
+       "equity": 0.7,
+       "value": 0.25
+      },
+      "mean_access": 1.0,
+      "mean_equal": 0.8039651381917463,
+      "mean_fairness": 1.0,
+      "mean_solvency": 0.4118954145752393,
+      "min_equal": 0.6666666666666666,
+      "n_env": 162,
+      "share_below_025": 0.5061728395061729,
+      "weighted": {
+       "access": 0.8529738536438098,
+       "equal": 0.8039651381917464,
+       "fairness": 0.8529738536438098,
+       "solvency": 0.7059477072876197
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "basis": "income",
+       "equity": 0.8,
+       "value": 0.25
+      },
+      "mean_access": 1.0,
+      "mean_equal": 0.7977188467752505,
+      "mean_fairness": 1.0,
+      "mean_solvency": 0.39315654032575154,
+      "min_equal": 0.6666666666666666,
+      "n_env": 162,
+      "share_below_025": 0.5185185185185185,
+      "weighted": {
+       "access": 0.8482891350814379,
+       "equal": 0.7977188467752505,
+       "fairness": 0.8482891350814379,
+       "solvency": 0.6965782701628758
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "basis": "income",
+       "equity": 0.5,
+       "value": 0.3
+      },
+      "mean_access": 1.0,
+      "mean_equal": 0.8984475559973186,
+      "mean_fairness": 1.0,
+      "mean_solvency": 0.6953426679919559,
+      "min_equal": 0.6666666666666666,
+      "n_env": 162,
+      "share_below_025": 0.25308641975308643,
+      "weighted": {
+       "access": 0.923835666997989,
+       "equal": 0.8984475559973186,
+       "fairness": 0.923835666997989,
+       "solvency": 0.8476713339959779
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "basis": "income",
+       "equity": 0.7,
+       "value": 0.3
+      },
+      "mean_access": 1.0,
+      "mean_equal": 0.8824011961317505,
+      "mean_fairness": 1.0,
+      "mean_solvency": 0.6472035883952513,
+      "min_equal": 0.6666666666666666,
+      "n_env": 162,
+      "share_below_025": 0.2654320987654321,
+      "weighted": {
+       "access": 0.9118008970988128,
+       "equal": 0.8824011961317504,
+       "fairness": 0.9118008970988128,
+       "solvency": 0.8236017941976257
+      }
+     },
+     {
+      "balanced": true,
+      "choice": {
+       "basis": "income",
+       "equity": 0.8,
+       "value": 0.3
+      },
+      "mean_access": 1.0,
+      "mean_equal": 0.8749729871597888,
+      "mean_fairness": 1.0,
+      "mean_solvency": 0.6249189614793664,
+      "min_equal": 0.6666666666666666,
+      "n_env": 162,
+      "share_below_025": 0.2777777777777778,
+      "weighted": {
+       "access": 0.9062297403698416,
+       "equal": 0.8749729871597888,
+       "fairness": 0.9062297403698416,
+       "solvency": 0.8124594807396832
+      }
+     }
+    ],
+    "top3": {
+     "access": [
+      "{\"basis\": \"income\", \"value\": 0.3, \"equity\": 0.5}",
+      "{\"basis\": \"income\", \"value\": 0.3, \"equity\": 0.7}",
+      "{\"basis\": \"income\", \"value\": 0.3, \"equity\": 0.8}"
+     ],
+     "equal": [
+      "{\"basis\": \"income\", \"value\": 0.3, \"equity\": 0.5}",
+      "{\"basis\": \"income\", \"value\": 0.3, \"equity\": 0.7}",
+      "{\"basis\": \"income\", \"value\": 0.3, \"equity\": 0.8}"
+     ],
+     "fairness": [
+      "{\"basis\": \"income\", \"value\": 0.3, \"equity\": 0.5}",
+      "{\"basis\": \"income\", \"value\": 0.3, \"equity\": 0.7}",
+      "{\"basis\": \"income\", \"value\": 0.3, \"equity\": 0.8}"
+     ],
+     "solvency": [
+      "{\"basis\": \"income\", \"value\": 0.3, \"equity\": 0.5}",
+      "{\"basis\": \"income\", \"value\": 0.3, \"equity\": 0.7}",
+      "{\"basis\": \"income\", \"value\": 0.3, \"equity\": 0.8}"
+     ]
+    }
+   }
+  },
+  "sell_in": {
+   "marginal_equal_weight_mean": {
+    "V": {
+     "250000": 0.243571665848289,
+     "400000": 0.243571665848289,
+     "600000": 0.243571665848289
+    },
+    "med": {
+     "60000": 0.243571665848289,
+     "75000": 0.243571665848289,
+     "90000": 0.243571665848289
+    },
+    "o": {
+     "0.01": 0.23523833251495566,
+     "0.02": 0.25190499918162235
+    },
+    "q": {
+     "0": 0.06301611029273345,
+     "0.03": 0.2713494436260668,
+     "0.05": 0.3963494436260668
+    },
+    "r": {
+     "0.03": 0.27320129547791866,
+     "0.05": 0.22875685103347418,
+     "0.07": 0.22875685103347418
+    },
+    "rho": {
+     "0.1": 0.24727536955199272,
+     "0.3": 0.24264573992236307,
+     "0.5": 0.24079388807051122
+    },
+    "sig": {
+     "0.6": 0.2569917484355444,
+     "0.8": 0.23015158326103358
+    }
+   },
+   "summary": {
+    "choices": [
+     {
+      "balanced": false,
+      "choice": {
+       "credit_share": 0,
+       "leaseback": 0.02
+      },
+      "mean_access": 0.6666666666666666,
+      "mean_equal": 0.2704235177001409,
+      "mean_fairness": 0.1446038864337559,
+      "mean_solvency": 0.0,
+      "min_equal": 0.034781212890663216,
+      "n_env": 972,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.3694843049417723,
+       "equal": 0.27042351770014084,
+       "fairness": 0.23896860988354462,
+       "solvency": 0.20281763827510563
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "credit_share": 0.5,
+       "leaseback": 0.02
+      },
+      "mean_access": 0.6666666666666666,
+      "mean_equal": 0.2704235177001409,
+      "mean_fairness": 0.1446038864337559,
+      "mean_solvency": 0.0,
+      "min_equal": 0.034781212890663216,
+      "n_env": 972,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.3694843049417723,
+       "equal": 0.27042351770014084,
+       "fairness": 0.23896860988354462,
+       "solvency": 0.20281763827510563
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "credit_share": 1.0,
+       "leaseback": 0.02
+      },
+      "mean_access": 0.6666666666666666,
+      "mean_equal": 0.2704235177001409,
+      "mean_fairness": 0.1446038864337559,
+      "mean_solvency": 0.0,
+      "min_equal": 0.034781212890663216,
+      "n_env": 972,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.3694843049417723,
+       "equal": 0.27042351770014084,
+       "fairness": 0.23896860988354462,
+       "solvency": 0.20281763827510563
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "credit_share": 0,
+       "leaseback": 0.03
+      },
+      "mean_access": 0.6666666666666666,
+      "mean_equal": 0.2704235177001409,
+      "mean_fairness": 0.1446038864337559,
+      "mean_solvency": 0.0,
+      "min_equal": 0.034781212890663216,
+      "n_env": 972,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.3694843049417723,
+       "equal": 0.27042351770014084,
+       "fairness": 0.23896860988354462,
+       "solvency": 0.20281763827510563
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "credit_share": 0.5,
+       "leaseback": 0.03
+      },
+      "mean_access": 0.6666666666666666,
+      "mean_equal": 0.2704235177001409,
+      "mean_fairness": 0.1446038864337559,
+      "mean_solvency": 0.0,
+      "min_equal": 0.034781212890663216,
+      "n_env": 972,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.3694843049417723,
+       "equal": 0.27042351770014084,
+       "fairness": 0.23896860988354462,
+       "solvency": 0.20281763827510563
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "credit_share": 1.0,
+       "leaseback": 0.03
+      },
+      "mean_access": 0.6666666666666666,
+      "mean_equal": 0.2704235177001409,
+      "mean_fairness": 0.1446038864337559,
+      "mean_solvency": 0.0,
+      "min_equal": 0.034781212890663216,
+      "n_env": 972,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.3694843049417723,
+       "equal": 0.27042351770014084,
+       "fairness": 0.23896860988354462,
+       "solvency": 0.20281763827510563
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "credit_share": 0,
+       "leaseback": 0.04
+      },
+      "mean_access": 0.5,
+      "mean_equal": 0.21486796214458528,
+      "mean_fairness": 0.1446038864337559,
+      "mean_solvency": 0.0,
+      "min_equal": 0.034781212890663216,
+      "n_env": 972,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.286150971608439,
+       "equal": 0.21486796214458528,
+       "fairness": 0.19730194321687794,
+       "solvency": 0.16115097160843897
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "credit_share": 0.5,
+       "leaseback": 0.04
+      },
+      "mean_access": 0.5,
+      "mean_equal": 0.21486796214458528,
+      "mean_fairness": 0.1446038864337559,
+      "mean_solvency": 0.0,
+      "min_equal": 0.034781212890663216,
+      "n_env": 972,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.286150971608439,
+       "equal": 0.21486796214458528,
+       "fairness": 0.19730194321687794,
+       "solvency": 0.16115097160843897
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "credit_share": 1.0,
+       "leaseback": 0.04
+      },
+      "mean_access": 0.5,
+      "mean_equal": 0.21486796214458528,
+      "mean_fairness": 0.1446038864337559,
+      "mean_solvency": 0.0,
+      "min_equal": 0.034781212890663216,
+      "n_env": 972,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.286150971608439,
+       "equal": 0.21486796214458528,
+       "fairness": 0.19730194321687794,
+       "solvency": 0.16115097160843897
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "credit_share": 0,
+       "leaseback": 0.05
+      },
+      "mean_access": 0.3333333333333333,
+      "mean_equal": 0.2704235177001409,
+      "mean_fairness": 0.1446038864337559,
+      "mean_solvency": 0.3333333333333333,
+      "min_equal": 0.034781212890663216,
+      "n_env": 972,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.28615097160843894,
+       "equal": 0.27042351770014084,
+       "fairness": 0.23896860988354462,
+       "solvency": 0.28615097160843894
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "credit_share": 0.5,
+       "leaseback": 0.05
+      },
+      "mean_access": 0.3333333333333333,
+      "mean_equal": 0.19758401152730137,
+      "mean_fairness": 0.1446038864337559,
+      "mean_solvency": 0.11481481481481488,
+      "min_equal": 0.034781212890663216,
+      "n_env": 972,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.23152134197880936,
+       "equal": 0.19758401152730137,
+       "fairness": 0.184338980253915,
+       "solvency": 0.17689171234917975
+      }
+     },
+     {
+      "balanced": false,
+      "choice": {
+       "credit_share": 1.0,
+       "leaseback": 0.05
+      },
+      "mean_access": 0.3333333333333333,
+      "mean_equal": 0.18770746831742482,
+      "mean_fairness": 0.1446038864337559,
+      "mean_solvency": 0.08518518518518522,
+      "min_equal": 0.034781212890663216,
+      "n_env": 972,
+      "share_below_025": 1.0,
+      "weighted": {
+       "access": 0.22411393457140194,
+       "equal": 0.1877074683174248,
+       "fairness": 0.1769315728465076,
+       "solvency": 0.1620768975343649
+      }
+     }
+    ],
+    "top3": {
+     "access": [
+      "{\"leaseback\": 0.02, \"credit_share\": 0}",
+      "{\"leaseback\": 0.02, \"credit_share\": 0.5}",
+      "{\"leaseback\": 0.02, \"credit_share\": 1.0}"
+     ],
+     "equal": [
+      "{\"leaseback\": 0.02, \"credit_share\": 0}",
+      "{\"leaseback\": 0.02, \"credit_share\": 0.5}",
+      "{\"leaseback\": 0.02, \"credit_share\": 1.0}"
+     ],
+     "fairness": [
+      "{\"leaseback\": 0.02, \"credit_share\": 0}",
+      "{\"leaseback\": 0.02, \"credit_share\": 0.5}",
+      "{\"leaseback\": 0.02, \"credit_share\": 1.0}"
+     ],
+     "solvency": [
+      "{\"leaseback\": 0.05, \"credit_share\": 0}",
+      "{\"leaseback\": 0.02, \"credit_share\": 0}",
+      "{\"leaseback\": 0.02, \"credit_share\": 0.5}"
+     ]
+    }
+   }
+  }
+ }
+}

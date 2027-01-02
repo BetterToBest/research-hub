@@ -1,0 +1,722 @@
+{
+ "growth": {
+  "$1 billion": {
+   "10% a year": [
+    85.0,
+    85.5
+   ],
+   "25% a year": [
+    36.3,
+    36.5
+   ],
+   "3.6% a year": [
+    229.1,
+    230.3
+   ],
+   "doubling every year": [
+    11.7,
+    11.8
+   ],
+   "households_at_start": 20000
+  },
+  "$10 million": {
+   "10% a year": [
+    133.3,
+    133.8
+   ],
+   "25% a year": [
+    56.9,
+    57.1
+   ],
+   "3.6% a year": [
+    359.3,
+    360.5
+   ],
+   "doubling every year": [
+    18.3,
+    18.4
+   ],
+   "households_at_start": 200
+  },
+  "$100 billion": {
+   "10% a year": [
+    36.7,
+    37.2
+   ],
+   "25% a year": [
+    15.7,
+    15.9
+   ],
+   "3.6% a year": [
+    98.9,
+    100.1
+   ],
+   "doubling every year": [
+    5.0,
+    5.1
+   ],
+   "households_at_start": 2000000
+  },
+  "passive_rate_check": {
+   "cost_per_household": 50000,
+   "rate": 0.036,
+   "reinvested_share": 0.3,
+   "yearly_savings": 6000
+  }
+ },
+ "household_ledger": {
+  "gain_per_household_per_month_if_spent_on_administration": 20.75,
+  "households": {
+   "A": {
+    "cash_difference_pooled_minus_independent": -2136,
+    "cash_independent": 245454,
+    "cash_pooled": 243318,
+    "months_independent": 121,
+    "months_pooled": 120,
+    "pv4_difference_pooled_minus_independent": -1431,
+    "pv4_independent": 201928,
+    "pv4_pooled": 200497
+   },
+   "B": {
+    "cash_difference_pooled_minus_independent": -23346,
+    "cash_independent": 296482,
+    "cash_pooled": 273136,
+    "months_independent": 130,
+    "months_pooled": 120,
+    "pv4_difference_pooled_minus_independent": -15408,
+    "pv4_independent": 240476,
+    "pv4_pooled": 225068
+   },
+   "C": {
+    "cash_difference_pooled_minus_independent": 12875,
+    "cash_independent": 206588,
+    "cash_pooled": 219463,
+    "months_independent": 113,
+    "months_pooled": 120,
+    "pv4_difference_pooled_minus_independent": 8744,
+    "pv4_independent": 172096,
+    "pv4_pooled": 180840
+   },
+   "D": {
+    "cash_difference_pooled_minus_independent": -14974,
+    "cash_independent": 270219,
+    "cash_pooled": 255245,
+    "months_independent": 127,
+    "months_pooled": 120,
+    "pv4_difference_pooled_minus_independent": -9936,
+    "pv4_independent": 220261,
+    "pv4_pooled": 210325
+   },
+   "E": {
+    "cash_difference_pooled_minus_independent": 15131,
+    "cash_independent": 216259,
+    "cash_pooled": 231390,
+    "months_independent": 112,
+    "months_pooled": 120,
+    "pv4_difference_pooled_minus_independent": 10291,
+    "pv4_independent": 180378,
+    "pv4_pooled": 190669
+   }
+  },
+  "interest_independent": 325002,
+  "interest_pooled": 312553,
+  "last_month_independent": 130,
+  "last_month_pooled": 120,
+  "pooling_gain": 12450
+ },
+ "instruments": {
+  "price $125,000": {
+   "endowment_4pct_spending_homes_per_year": 3.2,
+   "endowment_cumulative_20y": 64,
+   "grant_homes_cumulative_20y": 80,
+   "grant_homes_year1": 80,
+   "guarantee_15pct_first_loss_homes_year1": 400,
+   "guarantee_note": "needs lenders to accept the guarantee; loans must still be repaid by rents",
+   "recycled_homes_cumulative_20y": 156,
+   "zero_interest_loan_repaid_over_20y_homes_year1": 80
+  },
+  "price $204,000": {
+   "endowment_4pct_spending_homes_per_year": 2.0,
+   "endowment_cumulative_20y": 39,
+   "grant_homes_cumulative_20y": 49,
+   "grant_homes_year1": 49,
+   "guarantee_15pct_first_loss_homes_year1": 245,
+   "guarantee_note": "needs lenders to accept the guarantee; loans must still be repaid by rents",
+   "recycled_homes_cumulative_20y": 96,
+   "zero_interest_loan_repaid_over_20y_homes_year1": 49
+  }
+ },
+ "note": "Illustrative arithmetic for pth-independent-financing.html; see tools/build_housing_review_examples.py",
+ "pay_in_ledger": {
+  "assumed_equity_share": 0.8,
+  "best_surplus_month": 740,
+  "cases": 48,
+  "cases_where_960_is_covered_by_cash": 0,
+  "equity_per_month_assumed": 960,
+  "payment": 1200,
+  "rows": [
+   {
+    "cash_equity_share_max": 0.617,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 400,
+    "price": 125000,
+    "rate": 0.04,
+    "surplus_month": 740,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.567,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 400,
+    "price": 125000,
+    "rate": 0.04,
+    "surplus_month": 680,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.367,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 700,
+    "price": 125000,
+    "rate": 0.04,
+    "surplus_month": 440,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.317,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 700,
+    "price": 125000,
+    "rate": 0.04,
+    "surplus_month": 380,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.617,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 400,
+    "price": 125000,
+    "rate": 0.06,
+    "surplus_month": 740,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.567,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 400,
+    "price": 125000,
+    "rate": 0.06,
+    "surplus_month": 680,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.367,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 700,
+    "price": 125000,
+    "rate": 0.06,
+    "surplus_month": 440,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.317,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 700,
+    "price": 125000,
+    "rate": 0.06,
+    "surplus_month": 380,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.368,
+    "debt_service_month": 298,
+    "debt_share": 0.5,
+    "opex_month": 400,
+    "price": 125000,
+    "rate": 0.04,
+    "surplus_month": 442,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.318,
+    "debt_service_month": 298,
+    "debt_share": 0.5,
+    "opex_month": 400,
+    "price": 125000,
+    "rate": 0.04,
+    "surplus_month": 382,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.118,
+    "debt_service_month": 298,
+    "debt_share": 0.5,
+    "opex_month": 700,
+    "price": 125000,
+    "rate": 0.04,
+    "surplus_month": 142,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.068,
+    "debt_service_month": 298,
+    "debt_share": 0.5,
+    "opex_month": 700,
+    "price": 125000,
+    "rate": 0.04,
+    "surplus_month": 82,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.304,
+    "debt_service_month": 375,
+    "debt_share": 0.5,
+    "opex_month": 400,
+    "price": 125000,
+    "rate": 0.06,
+    "surplus_month": 365,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.254,
+    "debt_service_month": 375,
+    "debt_share": 0.5,
+    "opex_month": 400,
+    "price": 125000,
+    "rate": 0.06,
+    "surplus_month": 305,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.054,
+    "debt_service_month": 375,
+    "debt_share": 0.5,
+    "opex_month": 700,
+    "price": 125000,
+    "rate": 0.06,
+    "surplus_month": 65,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.004,
+    "debt_service_month": 375,
+    "debt_share": 0.5,
+    "opex_month": 700,
+    "price": 125000,
+    "rate": 0.06,
+    "surplus_month": 5,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.119,
+    "debt_service_month": 597,
+    "debt_share": 1.0,
+    "opex_month": 400,
+    "price": 125000,
+    "rate": 0.04,
+    "surplus_month": 143,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.069,
+    "debt_service_month": 597,
+    "debt_share": 1.0,
+    "opex_month": 400,
+    "price": 125000,
+    "rate": 0.04,
+    "surplus_month": 83,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 597,
+    "debt_share": 1.0,
+    "opex_month": 700,
+    "price": 125000,
+    "rate": 0.04,
+    "surplus_month": -157,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 597,
+    "debt_share": 1.0,
+    "opex_month": 700,
+    "price": 125000,
+    "rate": 0.04,
+    "surplus_month": -217,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 749,
+    "debt_share": 1.0,
+    "opex_month": 400,
+    "price": 125000,
+    "rate": 0.06,
+    "surplus_month": -9,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 749,
+    "debt_share": 1.0,
+    "opex_month": 400,
+    "price": 125000,
+    "rate": 0.06,
+    "surplus_month": -69,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 749,
+    "debt_share": 1.0,
+    "opex_month": 700,
+    "price": 125000,
+    "rate": 0.06,
+    "surplus_month": -309,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 749,
+    "debt_share": 1.0,
+    "opex_month": 700,
+    "price": 125000,
+    "rate": 0.06,
+    "surplus_month": -369,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.617,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 400,
+    "price": 204000,
+    "rate": 0.04,
+    "surplus_month": 740,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.567,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 400,
+    "price": 204000,
+    "rate": 0.04,
+    "surplus_month": 680,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.367,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 700,
+    "price": 204000,
+    "rate": 0.04,
+    "surplus_month": 440,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.317,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 700,
+    "price": 204000,
+    "rate": 0.04,
+    "surplus_month": 380,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.617,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 400,
+    "price": 204000,
+    "rate": 0.06,
+    "surplus_month": 740,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.567,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 400,
+    "price": 204000,
+    "rate": 0.06,
+    "surplus_month": 680,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.367,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 700,
+    "price": 204000,
+    "rate": 0.06,
+    "surplus_month": 440,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.317,
+    "debt_service_month": 0,
+    "debt_share": 0,
+    "opex_month": 700,
+    "price": 204000,
+    "rate": 0.06,
+    "surplus_month": 380,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.211,
+    "debt_service_month": 487,
+    "debt_share": 0.5,
+    "opex_month": 400,
+    "price": 204000,
+    "rate": 0.04,
+    "surplus_month": 253,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.161,
+    "debt_service_month": 487,
+    "debt_share": 0.5,
+    "opex_month": 400,
+    "price": 204000,
+    "rate": 0.04,
+    "surplus_month": 193,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 487,
+    "debt_share": 0.5,
+    "opex_month": 700,
+    "price": 204000,
+    "rate": 0.04,
+    "surplus_month": -47,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 487,
+    "debt_share": 0.5,
+    "opex_month": 700,
+    "price": 204000,
+    "rate": 0.04,
+    "surplus_month": -107,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.107,
+    "debt_service_month": 612,
+    "debt_share": 0.5,
+    "opex_month": 400,
+    "price": 204000,
+    "rate": 0.06,
+    "surplus_month": 128,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.057,
+    "debt_service_month": 612,
+    "debt_share": 0.5,
+    "opex_month": 400,
+    "price": 204000,
+    "rate": 0.06,
+    "surplus_month": 68,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 612,
+    "debt_share": 0.5,
+    "opex_month": 700,
+    "price": 204000,
+    "rate": 0.06,
+    "surplus_month": -172,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 612,
+    "debt_share": 0.5,
+    "opex_month": 700,
+    "price": 204000,
+    "rate": 0.06,
+    "surplus_month": -232,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 974,
+    "debt_share": 1.0,
+    "opex_month": 400,
+    "price": 204000,
+    "rate": 0.04,
+    "surplus_month": -234,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 974,
+    "debt_share": 1.0,
+    "opex_month": 400,
+    "price": 204000,
+    "rate": 0.04,
+    "surplus_month": -294,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 974,
+    "debt_share": 1.0,
+    "opex_month": 700,
+    "price": 204000,
+    "rate": 0.04,
+    "surplus_month": -534,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 974,
+    "debt_share": 1.0,
+    "opex_month": 700,
+    "price": 204000,
+    "rate": 0.04,
+    "surplus_month": -594,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 1223,
+    "debt_share": 1.0,
+    "opex_month": 400,
+    "price": 204000,
+    "rate": 0.06,
+    "surplus_month": -483,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 1223,
+    "debt_share": 1.0,
+    "opex_month": 400,
+    "price": 204000,
+    "rate": 0.06,
+    "surplus_month": -543,
+    "vacancy": 0.1
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 1223,
+    "debt_share": 1.0,
+    "opex_month": 700,
+    "price": 204000,
+    "rate": 0.06,
+    "surplus_month": -783,
+    "vacancy": 0.05
+   },
+   {
+    "cash_equity_share_max": 0.0,
+    "debt_service_month": 1223,
+    "debt_share": 1.0,
+    "opex_month": 700,
+    "price": 204000,
+    "rate": 0.06,
+    "surplus_month": -843,
+    "vacancy": 0.1
+   }
+  ]
+ },
+ "pay_in_pr55_inputs": [
+  {
+   "cash_equity_share_max": 0.399,
+   "debt_service_month": 0,
+   "debt_share": 0,
+   "price": 125000,
+   "surplus_month": 569
+  },
+  {
+   "cash_equity_share_max": 0.101,
+   "debt_service_month": 424,
+   "debt_share": 0.5,
+   "price": 125000,
+   "surplus_month": 144
+  },
+  {
+   "cash_equity_share_max": 0.0,
+   "debt_service_month": 848,
+   "debt_share": 1.0,
+   "price": 125000,
+   "surplus_month": -280
+  },
+  {
+   "cash_equity_share_max": 0.399,
+   "debt_service_month": 0,
+   "debt_share": 0,
+   "price": 204000,
+   "surplus_month": 569
+  },
+  {
+   "cash_equity_share_max": 0.0,
+   "debt_service_month": 692,
+   "debt_share": 0.5,
+   "price": 204000,
+   "surplus_month": -124
+  },
+  {
+   "cash_equity_share_max": 0.0,
+   "debt_service_month": 1385,
+   "debt_share": 1.0,
+   "price": 204000,
+   "surplus_month": -816
+  }
+ ],
+ "sensitivity": {
+  "base (rates 5.8%-7.2%)": {
+   "interest_independent": 325002,
+   "interest_pooled": 312553,
+   "last_month_pooled": 120,
+   "pooling_gain": 12450
+  },
+  "dispersed rates (4%, 5%, 6.5%, 8%, 9%)": {
+   "interest_independent": 348037,
+   "interest_pooled": 291786,
+   "last_month_pooled": 118,
+   "pooling_gain": 56251
+  },
+  "household B stops its $640 from month 37 (both paths)": {
+   "interest_independent": 350578,
+   "interest_pooled": 327014,
+   "last_month_pooled": 127,
+   "pooling_gain": 23563
+  },
+  "household E stops its $640 from month 37 (both paths)": {
+   "interest_independent": 346542,
+   "interest_pooled": 327014,
+   "last_month_pooled": 127,
+   "pooling_gain": 19527
+  },
+  "similar rates (all 6.5%)": {
+   "interest_independent": 337510,
+   "interest_pooled": 334051,
+   "last_month_pooled": 122,
+   "pooling_gain": 3459
+  },
+  "staggered balances (half-paid loans A, B)": {
+   "interest_independent": 211666,
+   "interest_pooled": 176324,
+   "last_month_pooled": 87,
+   "pooling_gain": 35342
+  }
+ }
+}

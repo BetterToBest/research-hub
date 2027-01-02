@@ -203,7 +203,7 @@
         ² Anthropic, San Francisco, CA</p>
         <p><strong>Corresponding Author:</strong> Duke Johnson<br>
         <strong>Email:</strong> <a href="mailto:Duke.T.James@gmail.com">Duke.T.James@gmail.com</a><br>
-        <strong>Date:</strong> November 22, 2025 (updated January 8, 2026; revised December 24, 2026)<br>
+        <strong>Date:</strong> November 22, 2025 (updated January 8, 2026; revised January 2, 2027)<br>
         <strong>License:</strong> Creative Commons Attribution 4.0 International License (CC BY 4.0)</p>
         <p><strong>JEL Classification:</strong> J81, M14, O33, E52, E58, L21, H25</p>
         <p><a href="https://bettertobest.github.io/research-hub/papers/pdfs/corporate-transformation.pdf">PDF version</a> (same text as this page)</p>
@@ -213,7 +213,7 @@
     <section>
         <h2>Abstract</h2>
         <p>This paper asks how companies might change if two proposals were in place: Creative Currency Octaves (CCO), which pays everyone a monthly basic income, and Public Trust Foundations (PTF), which provide essentials such as housing at lower cost. It also proposes a new mandate for the Federal Reserve, oriented toward human wellbeing, and looks at the effect of A.I. and quantum computing on work. It covers a 25-hour standard week, a move from shareholder to stakeholder companies, a simpler company tax, and mutual aid in place of commercial insurance. These are proposals and design targets. No simulation or trial has measured them.</p>
-        <p>Three results come from checking the arithmetic. A worker who moves from 40 to 25 hours at the same hourly wage could keep about 90% to 106% of the original $1,000 a week once Basic Units and lower housing costs are counted, so the shorter week does not have to depend on a large pay rise. A tax of 10-15% on gross revenue would take about all of the average company's profit, or more, so the rate or the base needs to change. A mutual aid fund that costs members 25% less has to come mostly from lower claims, because insurers' overhead is about 12% of premiums.</p>
+        <p>Three results come from checking the arithmetic. A worker who moves from 40 to 25 hours at the same hourly wage could keep about 90% to 106% of the original $1,000 a week once Basic Units and lower housing costs are counted, so the shorter week does not have to depend on a large pay rise. The company tax is a policy lever: its rate and its base are for whoever adopts it to decide, and the research is meant to test the options and then suggest a rate. One result is already clear. A tax of 10-15% on gross revenue would take about all of the average company's profit, or more, so that version is unlikely to be the one suggested. A mutual aid fund that costs members 25% less has to come mostly from lower claims, because insurers' overhead is about 12% of premiums.</p>
         <p><em>How to read the figures (revised Dec 24, 2026).</em> A figure with a named source was checked against that source, or against a summary of it where the reference list says so. <strong>Unverified</strong> means that no source was found; the figure is kept so that it can still be confirmed. Calculated figures come from <code>tools/build_corporate.py</code> in the Hub's repository. The <a href="https://bettertobest.github.io/research-hub/v1/papers/pdfs/corporate-transformation.pdf">first version of this paper (November 2025)</a> is archived with its longer tables. Its figures have not been corrected.</p>
 
         <p><strong>Keywords:</strong> Corporate Transformation, Federal Reserve Reform, Work Structure Evolution, Automation Impact, Creator Collective Economics, Monetary Policy</p>
@@ -333,7 +333,8 @@
         <h2>5. Taxation Structure</h2>
 
         <h3>5.1 The Proposed Framework</h3>
-        <p>Company taxes on profit are complex and reward moving profit on paper. The proposal is a base rate of 10-15% on gross revenue, adjusted for behavior:</p>
+        <p>Company taxes on profit are complex and reward moving profit on paper. The proposal is a simpler tax that rewards community benefit and charges for harm.</p>
+        <p><strong>The rate is a policy lever</strong> <em>(added Jan 2, 2027)</em>. What is taxed, at what rate, and with which adjustments depends on who decides and what they decide. This paper does not fix them. Its part is to test the options, and then report a suggested rate based on what the tests find. No rate is suggested yet. The figures below are the framework's starting point for testing: a base rate of 10-15% on gross revenue, adjusted for behavior.</p>
         <p><strong>Reductions for community benefit:</strong> environmental stewardship (-2%), worker wellbeing with reduced hours (-1%), creator collective service (-2%), open source contribution (-1%), local production (-1%).</p>
         <p><strong>Additions for extractive behavior:</strong> environmental damage (+5%), speculation (+3%), market concentration (+2%), waste (+2%), labor exploitation (+3%).</p>
         <p>These add up to a range of 3% to 30%. Earlier versions said 2% to 25%, which the adjustments do not produce. At a 12% base, a technology company with every reduction pays 5% of revenue, and a high-frequency trading firm with two additions pays 17%.</p>
@@ -346,7 +347,35 @@
             <li>At 10-15% the tax would raise about $4.5-6.8 trillion before any response from companies. The first version of the paper expected $800-900 billion. That needs a rate of about 1.8-2.0%.</li>
             <li>Taxing revenue taxes the same product again at each sale between companies. This favors large companies that do everything in-house, which works against the paper's own aim on market concentration.</li>
         </ul>
-        <p>Three changes would keep the idea and avoid the problem: (a) keep the revenue base and lower it to about 2%, with smaller adjustments; (b) keep 10-15% and tax value added, meaning sales minus purchases from other companies, which removes the repeated tax; or (c) keep a tax on profit and simplify it. Option (b) keeps the original rates and most of the simplicity, and is the version recommended for study. The 80% cut in compliance costs claimed earlier is unverified.</p>
+        <p>Three versions would keep the idea and avoid the problem: (a) keep the revenue base and lower it to about 2%, with smaller adjustments; (b) keep 10-15% and tax value added, meaning sales minus purchases from other companies, which removes the repeated tax; or (c) keep a tax on profit and simplify it. All three go into the test below, and none is preferred in advance. The 80% cut in compliance costs claimed earlier is unverified.</p>
+
+        <h3>5.3 Finding a Suggested Rate</h3>
+        <p><em>Added Jan 2, 2027.</em> Profit margins differ widely between industries, so one rate on revenue weighs very differently on each. The table uses net income less losses as a share of total receipts, from the IRS industry table for 2022.</p>
+        <table>
+            <thead>
+                <tr><th>Industry</th><th>Average margin</th><th>Share of profit taken by 2% of revenue</th><th>Share of profit taken by 10% of revenue</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Food and beverage stores</td><td>2.5%</td><td>81%</td><td>405%</td></tr>
+                <tr><td>Retail trade</td><td>4.6%</td><td>44%</td><td>220%</td></tr>
+                <tr><td>Wholesale trade</td><td>5.1%</td><td>39%</td><td>195%</td></tr>
+                <tr><td>Construction</td><td>5.4%</td><td>37%</td><td>186%</td></tr>
+                <tr><td>Health care and social assistance</td><td>6.0%</td><td>33%</td><td>166%</td></tr>
+                <tr><td>Hotels and food services</td><td>7.3%</td><td>27%</td><td>137%</td></tr>
+                <tr><td>All corporations</td><td>10.6%</td><td>19%</td><td>95%</td></tr>
+                <tr><td>Manufacturing</td><td>14.3%</td><td>14%</td><td>70%</td></tr>
+                <tr><td>Finance and insurance</td><td>19.3%</td><td>10%</td><td>52%</td></tr>
+                <tr><td>Information</td><td>19.6%</td><td>10%</td><td>51%</td></tr>
+            </tbody>
+        </table>
+        <p>These are industry averages before any change in prices, and they ignore the present income tax. Companies that lose money would pay a revenue tax as well. The table shows why the rate cannot be chosen from the all-company average alone. It does not show which option is best.</p>
+        <p>The test would have three stages:</p>
+        <ol>
+            <li><strong>Industry accounts.</strong> Each base (revenue, value added and profit) is run over a range of rates, with and without the behavior adjustments. For each, the test reports money raised, the share of profit taken in each industry, the price rise if the tax is passed on, and how much is taxed more than once.</li>
+            <li><strong>Company response.</strong> Published studies of how companies change prices, pay and investment when taxed give a low, middle and high case.</li>
+            <li><strong>Households.</strong> The price and pay effects are run in the Compassionism Simulation to see what reaches people in poverty. The simulation has no companies in it today, so this part has to be built first.</li>
+        </ol>
+        <p>The measures of a good outcome are written down before the first run: enough money for the stated uses, little or no added cost for low-income households, no industry taxed beyond what it can bear, and no advantage for size alone. The report would give a suggested rate or range for each base, with its trade-offs, and every result would be published, including those that go against the proposal. The choice stays with whoever adopts the policy.</p>
     </section>
 
     <section>
@@ -395,7 +424,7 @@
             <li><strong>Hours.</strong> Volunteer companies move some teams, chosen at random, to 30 and then 25 hours. They measure output per hour, staffing, pay, health and turnover. Care and retail teams should be included, since that is where shorter hours cost most.</li>
             <li><strong>Income and housing together.</strong> A CCO and PTH pilot tests whether workers offered version B or C of Section 4.2 choose it.</li>
             <li><strong>Marketing.</strong> Matched regions with and without paid advertising show how far recommendations can replace it.</li>
-            <li><strong>Tax.</strong> The three options in Section 5.2 are run on published industry accounts before any rate is proposed.</li>
+            <li><strong>Tax.</strong> The three options are tested in the stages set out in Section 5.3, and a suggested rate is reported from the results.</li>
             <li><strong>Mutual aid.</strong> One regional fund with outside reinsurance publishes its claims, denials and overhead for three years.</li>
         </ol>
         <p>A target is dropped or changed if its test fails.</p>
@@ -408,7 +437,7 @@
             <li><strong>A shorter week is plausible, and affordable for the worker.</strong> With Basic Units and lower housing costs, 25 hours at an unchanged wage gives about 90-106% of the original standard of living. We found no trial of a 25-hour week.</li>
             <li><strong>Companies could move people from overhead to making things.</strong> In the worked example overhead departments shrink by 69% and total positions by 11%. It is an assumption to test.</li>
             <li><strong>Shared ownership performs at least as well as conventional ownership</strong> on average, by a small margin.</li>
-            <li><strong>A simpler tax is possible, at a different rate or on a different base.</strong> 10-15% of gross revenue is too high for most companies.</li>
+            <li><strong>The company tax is a policy lever.</strong> Its rate and base are for those who adopt it to decide. 10-15% of gross revenue looks too high for most companies, and a suggested rate will follow from the tests in Section 5.3.</li>
             <li><strong>Mutual aid could save money if it lowers claims.</strong> Removing profit alone saves little.</li>
             <li><strong>Mandate reform would help, but not everything has to wait for it.</strong> Shorter hours, employee ownership and mutual funds already exist under the present mandate. Nationwide CCO would need new law.</li>
         </ul>
@@ -429,7 +458,7 @@
         <p>Georgetown Center on Health Insurance Reforms. (2023). Commentaries on health care sharing ministries, the federal auditors' study and Colorado's data. https://chir.georgetown.edu/ †</p>
         <p>Haraldsson, G. D., &amp; Kellam, J. (2021). <em>Going Public: Iceland's Journey to a Shorter Working Week</em>. Alda &amp; Autonomy. (Summary page read.)</p>
         <p>Hoefler, T., Häner, T., &amp; Troyer, M. (2023). Disentangling hype from practicality: On realistically achieving quantum advantage. <em>Communications of the ACM</em>, 66(5). arXiv:2307.00523.</p>
-        <p>Internal Revenue Service. (2025). <em>Corporate Income Tax Returns, Tax Year 2022</em>. Publication 5655.</p>
+        <p>Internal Revenue Service. (2025). <em>Corporate Income Tax Returns, Tax Year 2022</em>. Publication 5655. Industry margins: <em>Table 1.1, Corporation Income Tax Returns</em>, file 22co01ccr.xlsx.</p>
         <p>Johnson, D. (2017). <em>Better To Best: Novel Ideas to Improve Governments, Economies, and Societies</em>. Self-published.</p>
         <p>Johnson, D., &amp; Claude (Anthropic). (2026). <a href="https://bettertobest.github.io/research-hub/us-real-estate-transformation.html">United States real estate transformation</a>. Better To Best Research Hub.</p>
         <p>Keynes, J. M. (1930). Economic possibilities for our grandchildren. In <em>Essays in Persuasion</em> (1931). (Cited from general knowledge, not opened.)</p>
