@@ -541,6 +541,7 @@ REVIEW = [
     (r"^data/pay-in/acs-2025-matched-rents\.csv$", r".", EXT, "fact", "keep", "Census ACS 2025 1-year, B25031, B25113, B25088", "extracted from the Census table files Jan 1, 2027", ""),
     (r"^data/real-estate-ledger\.csv$", r".", DER, "calculation", "keep", "tools/real_estate_ledger.py, written by tools/build_real_estate.py", "recomputed Jan 2, 2027", "yearly rows of the base case"),
     (r"^data/trust-risk-sim\.json$", r".", DER, "calculation", "keep", "tools/trust_risk_sim.py, preregistered in research-update prereg/2027-01-housing-trust-risk.md", "run Jan 2, 2027", "behaviour and shocks are assumed"),
+    (r"us-real-estate-transformation", r"rising 2\.2% a year and costs 3\.0%|ran out about as rarely", DER, "calculation", "keep", "BetterToBest/research-update audits/s172/results.json (trust_engine.py)", "run Jan 2, 2027", "exploratory rows: plan amended after the first results"),
     (r"us-real-estate-transformation", r"^4\.9 |75-100|household-level tests|two thirds of 50-home", DER, "calculation", "keep", "tools/trust_risk_sim.py (data/trust-risk-sim.json)", "run Jan 2, 2027", "preregistered"),
     (r"us-real-estate-transformation", r"324 residents", EXT, "fact", "keep", "arXiv:2607.25447 (abstract)", "opened Jan 2, 2027", ""),
     (r"^data/portability-sim\.json$", r".", DER, "calculation", "keep", "tools/portability_sim.py, preregistered in research-update prereg/2027-01-housing-portability.md", "run Jan 2, 2027", "moving behaviour and shocks are assumed"),
