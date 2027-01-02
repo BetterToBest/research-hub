@@ -1,0 +1,3232 @@
+{
+ "sourced": {
+  "rented_homes": 44600000,
+  "cleveland_median_sale_price": 145000,
+  "cleveland_vacant_for_sale": 1452,
+  "cleveland_lower_quartile_value": 77000,
+  "rhfs_operating_cost_one_unit_year": 8670,
+  "capital_needs_year": 3155,
+  "renters_moved_last_year_pct": 21.1
+ },
+ "assumed": {
+  "payment": [
+   800,
+   1400
+  ],
+  "credit_share": [
+   0.7,
+   0.8
+  ],
+  "months": 240,
+  "exit_rate": 0.1,
+  "wait_years": 5,
+  "payout_cap_share_of_fund": 0.5,
+  "buffer_months": 18,
+  "homes": 50,
+  "cash_per_credit": 0.15,
+  "old_cash_per_credit": 0.4,
+  "discount": [
+   0.03,
+   0.07
+  ],
+  "renter_net_worth": 10400,
+  "routine_repairs_month": 75,
+  "management_month": 100
+ },
+ "shared_budget": {
+  "payment": 1426,
+  "credited": 1070,
+  "loan": 72899,
+  "loan_payment": 495,
+  "grant": 52101,
+  "grant_pct": 42,
+  "left_over": 74,
+  "left_over_year": 891,
+  "start_reserve": 23052,
+  "start_reserve_50_homes": 1152599,
+  "public_money_with_start_reserve": 75153,
+  "surplus_cents_per_credit": 7.3,
+  "credits_10_20": [
+   128358,
+   256716
+  ],
+  "value_10_at_7_15_40": [
+   8985,
+   19254,
+   51343
+  ],
+  "value_20_at_7_15_40": [
+   17970,
+   38507,
+   102686
+  ]
+ },
+ "credits": {
+  "per_month": [
+   560.0,
+   1120.0
+  ],
+  "per_year": [
+   6720.0,
+   13440.0
+  ],
+  "twenty_years": [
+   134400.0,
+   268800.0
+  ],
+  "cash_at_7": [
+   9408,
+   18816
+  ],
+  "cash_at_15": [
+   20160,
+   40320
+  ],
+  "cash_at_40_old": [
+   53760,
+   107520
+  ],
+  "tenure_bonus_multiplier": 1.625,
+  "twenty_years_with_tenure_bonus": [
+   218400.0,
+   436800.0
+  ],
+  "bonus_cents_per_credit_if_money_unchanged": 9.2
+ },
+ "seventy_thousand": {
+  "payment_at_40_cents": 972,
+  "payment_at_15_cents": 2593
+ },
+ "old_draft_example": {
+  "payment_1121_75pct_20y_at_40": 80712
+ },
+ "ledger_at_15_cents": {
+  "1": {
+   "year": 1,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 0.0,
+   "paid_to_leavers": 0.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 891.0,
+   "repair_reserve": 480.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 72187.0,
+   "current_vested_claims": 0.0,
+   "current_unvested_claims": 1646.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 45432.0,
+   "coverage_12_months": null
+  },
+  "5": {
+   "year": 5,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 600.0,
+   "paid_to_leavers": 600.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 3853.0,
+   "repair_reserve": 2400.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 68766.0,
+   "current_vested_claims": 5400.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 48641.0,
+   "coverage_12_months": 3.28
+  },
+  "10": {
+   "year": 10,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 8593.0,
+   "refinancing_fee": 1458.0,
+   "new_claims": 1042.0,
+   "paid_to_leavers": 1042.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 12481.0,
+   "repair_reserve": 0.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 72899.0,
+   "current_vested_claims": 9381.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 46754.0,
+   "coverage_12_months": 6.33
+  },
+  "20": {
+   "year": 20,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 8593.0,
+   "refinancing_fee": 1458.0,
+   "new_claims": 1458.0,
+   "paid_to_leavers": 1458.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 16919.0,
+   "repair_reserve": 0.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 72899.0,
+   "current_vested_claims": 13120.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 47453.0,
+   "coverage_12_months": 6.22
+  },
+  "30": {
+   "year": 30,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 1603.0,
+   "paid_to_leavers": 1603.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 10328.0,
+   "repair_reserve": 0.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 62848.0,
+   "current_vested_claims": 14423.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 49611.0,
+   "coverage_12_months": 3.47
+  }
+ },
+ "ledger_no_refinancing": {
+  "1": {
+   "year": 1,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 0.0,
+   "paid_to_leavers": 0.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 891.0,
+   "repair_reserve": 480.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 72187.0,
+   "current_vested_claims": 0.0,
+   "current_unvested_claims": 1646.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 45432.0,
+   "coverage_12_months": null
+  },
+  "5": {
+   "year": 5,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 600.0,
+   "paid_to_leavers": 600.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 3853.0,
+   "repair_reserve": 2400.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 68766.0,
+   "current_vested_claims": 5400.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 48641.0,
+   "coverage_12_months": 3.28
+  },
+  "10": {
+   "year": 10,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 1042.0,
+   "paid_to_leavers": 1042.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 3887.0,
+   "repair_reserve": 0.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 62848.0,
+   "current_vested_claims": 9381.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 48212.0,
+   "coverage_12_months": 1.97
+  },
+  "20": {
+   "year": 20,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 1458.0,
+   "paid_to_leavers": 950.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 950.0,
+   "repair_reserve": 0.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 42242.0,
+   "current_vested_claims": 13120.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 1218.0,
+   "queued_over_12_months": 0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 60924.0,
+   "coverage_12_months": 0.18
+  },
+  "30": {
+   "year": 30,
+   "payments_received": 16259.0,
+   "outside_aid": 0.0,
+   "running_costs": 8950.0,
+   "repair_deposit": 480.0,
+   "loan_payment": 5938.0,
+   "surplus": 891.0,
+   "refinancing_cash": 0.0,
+   "refinancing_fee": 0.0,
+   "new_claims": 1603.0,
+   "paid_to_leavers": 891.0,
+   "operating_reserve": 23052.0,
+   "payout_fund": 891.0,
+   "repair_reserve": 0.0,
+   "home_restricted_value": 94843.0,
+   "home_market_value": 125000.0,
+   "loan": 0.0,
+   "current_vested_claims": 14423.0,
+   "current_unvested_claims": 1341.0,
+   "queued_claims": 7750.0,
+   "queued_over_12_months": 6147.0,
+   "protected_savings": 0.0,
+   "published_cents": 15.0,
+   "net_stake_restricted": 95272.0,
+   "coverage_12_months": 0.05
+  }
+ },
+ "stress": {
+  "at_15_cents": {
+   "base": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 11193,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     6.33,
+     6.22,
+     3.47
+    ]
+   },
+   "no refinancing": {
+    "paid_within_12_months_pct": 55,
+    "longest_wait_years": 5,
+    "target_missed": true,
+    "unpaid_at_year_30": 7750,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 8610,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     1.97,
+     0.18,
+     0.05
+    ]
+   },
+   "lender values the home at an 8% return": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 11193,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     4.04,
+     5.74,
+     4.29
+    ]
+   },
+   "lender values the home at a 9% return": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 1,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 11193,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     1.97,
+     6.24,
+     6.82
+    ]
+   },
+   "20% leave a year": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 65,
+    "average_cash_per_leaver": 5346,
+    "coverage_years_5_10_20_30": [
+     2.58,
+     5.58,
+     6.91,
+     4.94
+    ]
+   },
+   "21% leave a year in the first three years, then 8%": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 66,
+    "average_cash_per_leaver": 7252,
+    "coverage_years_5_10_20_30": [
+     5.71,
+     9.15,
+     8.78,
+     5.85
+    ]
+   },
+   "a third leave at once in year 8": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 1,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 45,
+    "average_cash_per_leaver": 9910,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     8.25,
+     6.67,
+     3.73
+    ]
+   },
+   "5% of households draw hardship cash each year": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 11740,
+    "coverage_years_5_10_20_30": [
+     3.18,
+     6.39,
+     6.31,
+     3.26
+    ]
+   },
+   "vacancy and missed payments 10%": {
+    "paid_within_12_months_pct": 30,
+    "longest_wait_years": 14,
+    "target_missed": true,
+    "unpaid_at_year_30": 3864,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 9316,
+    "coverage_years_5_10_20_30": [
+     0.04,
+     0.0,
+     0.67,
+     0.07
+    ]
+   },
+   "running costs 10% higher": {
+    "paid_within_12_months_pct": 0,
+    "longest_wait_years": 25,
+    "target_missed": true,
+    "unpaid_at_year_30": 33580,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 22923,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 0,
+    "coverage_years_5_10_20_30": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "repairs budgeted at $263 a month from the start": {
+    "paid_within_12_months_pct": 69,
+    "longest_wait_years": 5,
+    "target_missed": true,
+    "unpaid_at_year_30": 6352,
+    "claims_cut": 1065,
+    "lowest_published_cents": 13.0,
+    "lowest_reserve": 23575,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 8721,
+    "coverage_years_5_10_20_30": [
+     1.79,
+     2.85,
+     1.18,
+     0.04
+    ]
+   },
+   "the same, with no refinancing": {
+    "paid_within_12_months_pct": 19,
+    "longest_wait_years": 12,
+    "target_missed": true,
+    "unpaid_at_year_30": 17868,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23575,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5237,
+    "coverage_years_5_10_20_30": [
+     1.79,
+     0.28,
+     0.03,
+     0.01
+    ]
+   },
+   "repairs cost $263 a month, budgeted at $40": {
+    "paid_within_12_months_pct": 0,
+    "longest_wait_years": 16,
+    "target_missed": true,
+    "unpaid_at_year_30": 8749,
+    "claims_cut": 4096,
+    "lowest_published_cents": 0.0,
+    "lowest_reserve": -30477,
+    "reserve_gone_year": 13,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 0,
+    "coverage_years_5_10_20_30": [
+     null,
+     null,
+     0.0,
+     0.0
+    ]
+   },
+   "linked downturn: incomes -10%, vacancy 10%, 15% leave in years 6-8, no refinancing in year 10": {
+    "paid_within_12_months_pct": 68,
+    "longest_wait_years": 6,
+    "target_missed": true,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 18536,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 44,
+    "average_cash_per_leaver": 10365,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     0.05,
+     8.54,
+     5.46
+    ]
+   },
+   "deep downturn: incomes -20%, vacancy 12%, 20% leave in years 6-9, none enter in years 6-7, no refinancing": {
+    "paid_within_12_months_pct": 13,
+    "longest_wait_years": 22,
+    "target_missed": true,
+    "unpaid_at_year_30": 26421,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 3027,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 45,
+    "average_cash_per_leaver": 1354,
+    "coverage_years_5_10_20_30": [
+     3.28,
+     0.03,
+     0.0,
+     0.0
+    ]
+   },
+   "payments and costs rise 2.5% a year": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 15250,
+    "coverage_years_5_10_20_30": [
+     4.5,
+     16.95,
+     21.76,
+     17.31
+    ]
+   },
+   "payments rise 1.5%, costs 2.5%": {
+    "paid_within_12_months_pct": 85,
+    "longest_wait_years": 2,
+    "target_missed": true,
+    "unpaid_at_year_30": 4120,
+    "claims_cut": 1559,
+    "lowest_published_cents": 11.1,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 11540,
+    "coverage_years_5_10_20_30": [
+     3.21,
+     5.69,
+     3.01,
+     0.03
+    ]
+   },
+   "payments rise 2.5%, costs 3.5%": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 15.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 15250,
+    "coverage_years_5_10_20_30": [
+     3.69,
+     9.71,
+     8.41,
+     3.45
+    ]
+   }
+  },
+  "at_7_cents": {
+   "base": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5224,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     16.47,
+     20.93,
+     20.3
+    ]
+   },
+   "no refinancing": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5224,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     7.13,
+     7.39,
+     7.94
+    ]
+   },
+   "lender values the home at an 8% return": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5224,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     11.56,
+     19.9,
+     22.06
+    ]
+   },
+   "lender values the home at a 9% return": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5224,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     7.13,
+     20.97,
+     27.49
+    ]
+   },
+   "20% leave a year": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 65,
+    "average_cash_per_leaver": 2495,
+    "coverage_years_5_10_20_30": [
+     6.11,
+     15.18,
+     23.83,
+     25.91
+    ]
+   },
+   "21% leave a year in the first three years, then 8%": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 66,
+    "average_cash_per_leaver": 3384,
+    "coverage_years_5_10_20_30": [
+     12.76,
+     22.19,
+     25.7,
+     24.28
+    ]
+   },
+   "a third leave at once in year 8": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 45,
+    "average_cash_per_leaver": 4625,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     24.36,
+     22.52,
+     20.97
+    ]
+   },
+   "5% of households draw hardship cash each year": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5479,
+    "coverage_years_5_10_20_30": [
+     7.67,
+     17.17,
+     22.46,
+     22.06
+    ]
+   },
+   "vacancy and missed payments 10%": {
+    "paid_within_12_months_pct": 56,
+    "longest_wait_years": 13,
+    "target_missed": true,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 4949,
+    "coverage_years_5_10_20_30": [
+     0.1,
+     0.01,
+     10.77,
+     10.54
+    ]
+   },
+   "running costs 10% higher": {
+    "paid_within_12_months_pct": 0,
+    "longest_wait_years": 25,
+    "target_missed": true,
+    "unpaid_at_year_30": 15671,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 22923,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 0,
+    "coverage_years_5_10_20_30": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "repairs budgeted at $263 a month from the start": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23575,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5224,
+    "coverage_years_5_10_20_30": [
+     4.43,
+     9.02,
+     10.12,
+     7.94
+    ]
+   },
+   "the same, with no refinancing": {
+    "paid_within_12_months_pct": 99,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 82,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23575,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5196,
+    "coverage_years_5_10_20_30": [
+     4.43,
+     3.34,
+     1.89,
+     0.43
+    ]
+   },
+   "repairs cost $263 a month, budgeted at $40": {
+    "paid_within_12_months_pct": 0,
+    "longest_wait_years": 16,
+    "target_missed": true,
+    "unpaid_at_year_30": 6404,
+    "claims_cut": 2052,
+    "lowest_published_cents": 0.0,
+    "lowest_reserve": -30477,
+    "reserve_gone_year": 13,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 0,
+    "coverage_years_5_10_20_30": [
+     null,
+     null,
+     0.0,
+     0.0
+    ]
+   },
+   "linked downturn: incomes -10%, vacancy 10%, 15% leave in years 6-8, no refinancing in year 10": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 1,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 18536,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 44,
+    "average_cash_per_leaver": 4837,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     2.52,
+     25.93,
+     24.37
+    ]
+   },
+   "deep downturn: incomes -20%, vacancy 12%, 20% leave in years 6-9, none enter in years 6-7, no refinancing": {
+    "paid_within_12_months_pct": 30,
+    "longest_wait_years": 15,
+    "target_missed": true,
+    "unpaid_at_year_30": 9954,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 3027,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 45,
+    "average_cash_per_leaver": 1354,
+    "coverage_years_5_10_20_30": [
+     7.6,
+     3.14,
+     0.0,
+     0.0
+    ]
+   },
+   "payments and costs rise 2.5% a year": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 7117,
+    "coverage_years_5_10_20_30": [
+     10.23,
+     39.13,
+     53.36,
+     47.41
+    ]
+   },
+   "payments rise 1.5%, costs 2.5%": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 6269,
+    "coverage_years_5_10_20_30": [
+     7.46,
+     15.04,
+     13.52,
+     8.43
+    ]
+   },
+   "payments rise 2.5%, costs 3.5%": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 7.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 7117,
+    "coverage_years_5_10_20_30": [
+     8.5,
+     23.61,
+     24.75,
+     17.71
+    ]
+   }
+  },
+  "at_40_cents": {
+   "base": {
+    "paid_within_12_months_pct": 50,
+    "longest_wait_years": 3,
+    "target_missed": true,
+    "unpaid_at_year_30": 4069,
+    "claims_cut": 23914,
+    "lowest_published_cents": 27.4,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 14337,
+    "coverage_years_5_10_20_30": [
+     0.91,
+     0.84,
+     0.86,
+     0.07
+    ]
+   },
+   "no refinancing": {
+    "paid_within_12_months_pct": 8,
+    "longest_wait_years": 13,
+    "target_missed": true,
+    "unpaid_at_year_30": 48111,
+    "claims_cut": 12616,
+    "lowest_published_cents": 35.8,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 8610,
+    "coverage_years_5_10_20_30": [
+     0.91,
+     0.06,
+     0.02,
+     0.01
+    ]
+   },
+   "lender values the home at an 8% return": {
+    "paid_within_12_months_pct": 67,
+    "longest_wait_years": 2,
+    "target_missed": true,
+    "unpaid_at_year_30": 818,
+    "claims_cut": 20402,
+    "lowest_published_cents": 25.4,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 14942,
+    "coverage_years_5_10_20_30": [
+     0.91,
+     0.65,
+     1.61,
+     0.23
+    ]
+   },
+   "lender values the home at a 9% return": {
+    "paid_within_12_months_pct": 68,
+    "longest_wait_years": 2,
+    "target_missed": true,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 19306,
+    "lowest_published_cents": 21.8,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 15629,
+    "coverage_years_5_10_20_30": [
+     1.56,
+     0.89,
+     2.5,
+     1.21
+    ]
+   },
+   "20% leave a year": {
+    "paid_within_12_months_pct": 16,
+    "longest_wait_years": 7,
+    "target_missed": true,
+    "unpaid_at_year_30": 16517,
+    "claims_cut": 21836,
+    "lowest_published_cents": 32.2,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 65,
+    "average_cash_per_leaver": 7169,
+    "coverage_years_5_10_20_30": [
+     0.64,
+     0.42,
+     0.18,
+     0.02
+    ]
+   },
+   "21% leave a year in the first three years, then 8%": {
+    "paid_within_12_months_pct": 70,
+    "longest_wait_years": 2,
+    "target_missed": true,
+    "unpaid_at_year_30": 2069,
+    "claims_cut": 14743,
+    "lowest_published_cents": 26.1,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 66,
+    "average_cash_per_leaver": 11140,
+    "coverage_years_5_10_20_30": [
+     1.85,
+     2.02,
+     1.49,
+     0.11
+    ]
+   },
+   "a third leave at once in year 8": {
+    "paid_within_12_months_pct": 27,
+    "longest_wait_years": 4,
+    "target_missed": true,
+    "unpaid_at_year_30": 4321,
+    "claims_cut": 25547,
+    "lowest_published_cents": 27.8,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 45,
+    "average_cash_per_leaver": 12904,
+    "coverage_years_5_10_20_30": [
+     0.91,
+     0.32,
+     0.66,
+     0.06
+    ]
+   },
+   "5% of households draw hardship cash each year": {
+    "paid_within_12_months_pct": 39,
+    "longest_wait_years": 4,
+    "target_missed": true,
+    "unpaid_at_year_30": 5667,
+    "claims_cut": 28100,
+    "lowest_published_cents": 28.5,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 14338,
+    "coverage_years_5_10_20_30": [
+     0.72,
+     0.58,
+     0.59,
+     0.05
+    ]
+   },
+   "vacancy and missed payments 10%": {
+    "paid_within_12_months_pct": 32,
+    "longest_wait_years": 11,
+    "target_missed": true,
+    "unpaid_at_year_30": 2829,
+    "claims_cut": 33786,
+    "lowest_published_cents": 24.4,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 9299,
+    "coverage_years_5_10_20_30": [
+     0.02,
+     0.0,
+     1.49,
+     0.08
+    ]
+   },
+   "running costs 10% higher": {
+    "paid_within_12_months_pct": 0,
+    "longest_wait_years": 25,
+    "target_missed": true,
+    "unpaid_at_year_30": 40754,
+    "claims_cut": 33275,
+    "lowest_published_cents": 23.0,
+    "lowest_reserve": 22923,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 0,
+    "coverage_years_5_10_20_30": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "repairs budgeted at $263 a month from the start": {
+    "paid_within_12_months_pct": 22,
+    "longest_wait_years": 5,
+    "target_missed": true,
+    "unpaid_at_year_30": 4392,
+    "claims_cut": 39039,
+    "lowest_published_cents": 14.7,
+    "lowest_reserve": 23575,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 8721,
+    "coverage_years_5_10_20_30": [
+     0.37,
+     0.54,
+     0.43,
+     0.05
+    ]
+   },
+   "the same, with no refinancing": {
+    "paid_within_12_months_pct": 4,
+    "longest_wait_years": 11,
+    "target_missed": true,
+    "unpaid_at_year_30": 26796,
+    "claims_cut": 38525,
+    "lowest_published_cents": 21.2,
+    "lowest_reserve": 23575,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 5237,
+    "coverage_years_5_10_20_30": [
+     0.37,
+     0.05,
+     0.02,
+     0.01
+    ]
+   },
+   "repairs cost $263 a month, budgeted at $40": {
+    "paid_within_12_months_pct": 0,
+    "longest_wait_years": 16,
+    "target_missed": true,
+    "unpaid_at_year_30": 2841,
+    "claims_cut": 12451,
+    "lowest_published_cents": 0.0,
+    "lowest_reserve": -30477,
+    "reserve_gone_year": 13,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 0,
+    "coverage_years_5_10_20_30": [
+     null,
+     null,
+     0.0,
+     0.0
+    ]
+   },
+   "linked downturn: incomes -10%, vacancy 10%, 15% leave in years 6-8, no refinancing in year 10": {
+    "paid_within_12_months_pct": 34,
+    "longest_wait_years": 10,
+    "target_missed": true,
+    "unpaid_at_year_30": 3903,
+    "claims_cut": 24738,
+    "lowest_published_cents": 27.9,
+    "lowest_reserve": 18536,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 44,
+    "average_cash_per_leaver": 15172,
+    "coverage_years_5_10_20_30": [
+     0.91,
+     0.0,
+     0.97,
+     0.07
+    ]
+   },
+   "deep downturn: incomes -20%, vacancy 12%, 20% leave in years 6-9, none enter in years 6-7, no refinancing": {
+    "paid_within_12_months_pct": 5,
+    "longest_wait_years": 24,
+    "target_missed": true,
+    "unpaid_at_year_30": 54243,
+    "claims_cut": 20643,
+    "lowest_published_cents": 34.8,
+    "lowest_reserve": 3027,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 45,
+    "average_cash_per_leaver": 1354,
+    "coverage_years_5_10_20_30": [
+     0.91,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "payments and costs rise 2.5% a year": {
+    "paid_within_12_months_pct": 100,
+    "longest_wait_years": 0,
+    "target_missed": false,
+    "unpaid_at_year_30": 0,
+    "claims_cut": 0,
+    "lowest_published_cents": 40.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 40667,
+    "coverage_years_5_10_20_30": [
+     1.37,
+     4.82,
+     4.48,
+     0.85
+    ]
+   },
+   "payments rise 1.5%, costs 2.5%": {
+    "paid_within_12_months_pct": 46,
+    "longest_wait_years": 2,
+    "target_missed": true,
+    "unpaid_at_year_30": 1207,
+    "claims_cut": 32317,
+    "lowest_published_cents": 13.0,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 11572,
+    "coverage_years_5_10_20_30": [
+     0.89,
+     0.8,
+     0.71,
+     0.03
+    ]
+   },
+   "payments rise 2.5%, costs 3.5%": {
+    "paid_within_12_months_pct": 64,
+    "longest_wait_years": 2,
+    "target_missed": true,
+    "unpaid_at_year_30": 2206,
+    "claims_cut": 28173,
+    "lowest_published_cents": 18.5,
+    "lowest_reserve": 23052,
+    "reserve_gone_year": null,
+    "leavers_with_nothing_pct": 43,
+    "average_cash_per_leaver": 20752,
+    "coverage_years_5_10_20_30": [
+     1.07,
+     2.11,
+     1.51,
+     0.09
+    ]
+   }
+  }
+ },
+ "reverse_stress_room_a_month": {
+  "7 cents, refinancing": {
+   "no wave": 59,
+   "15% extra leave in year 8": 51,
+   "a third leave in year 8": 42
+  },
+  "7 cents, no refinancing": {
+   "no wave": 31,
+   "15% extra leave in year 8": 32,
+   "a third leave in year 8": 32
+  },
+  "15 cents, refinancing": {
+   "no wave": 36,
+   "15% extra leave in year 8": 25,
+   "a third leave in year 8": 4
+  },
+  "15 cents, no refinancing": {
+   "no wave": -18,
+   "15% extra leave in year 8": -17,
+   "a third leave in year 8": -16
+  }
+ },
+ "highest_rate": {
+  "refinancing": 20,
+  "no_refinancing": 12,
+  "no_refinancing_no_wait": 10,
+  "no_refinancing_two_year_wait": 10,
+  "no_refinancing_3_cents_protected": 10,
+  "no_refinancing_5_cents_protected": 8,
+  "full_repairs_refinancing": 12,
+  "full_repairs_no_refinancing": 7,
+  "growth_2.5pct_no_refinancing": 38,
+  "growth_2.5pct_costs_3.5pct_no_refinancing": 16,
+  "growth_2.5pct_costs_10pct_higher_no_refinancing": 19
+ },
+ "growth_case_20_years": {
+  "cents": 38,
+  "credits": 327886,
+  "cash_then": 124597,
+  "cash_in_todays_dollars": 76038
+ },
+ "vesting": {
+  "five-year wait": {
+   "cents": 12,
+   "year_2": 0,
+   "year_4": 0,
+   "year_6": 9242,
+   "year_10": 15403,
+   "year_20": 30806
+  },
+  "two-year wait": {
+   "cents": 10,
+   "year_2": 2567,
+   "year_4": 5134,
+   "year_6": 7701,
+   "year_10": 12836,
+   "year_20": 25672
+  },
+  "no wait": {
+   "cents": 10,
+   "year_2": 2567,
+   "year_4": 5134,
+   "year_6": 7701,
+   "year_10": 12836,
+   "year_20": 25672
+  },
+  "3 cents protected, five-year wait for the rest": {
+   "cents": 10,
+   "year_2": 770,
+   "year_4": 1540,
+   "year_6": 7701,
+   "year_10": 12836,
+   "year_20": 25672
+  }
+ },
+ "worked_residents": {
+  "A_leaves_after_4_years": {
+   "credits": 51343,
+   "recorded_at_15": 7701,
+   "cash_under_baseline": 0,
+   "cash_with_3_cents_protected": 1540,
+   "if_move_was_involuntary": 7701
+  },
+  "B_moves_trust_after_6_years": {
+   "credits": 77015,
+   "claim_at_15": 11552,
+   "after_value_falls_to_12": 9242
+  }
+ },
+ "settlement_outcomes": {
+  "7 cents: base": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: no refinancing": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: lender values the home at an 8% return": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: lender values the home at a 9% return": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: 20% leave a year": {
+   "leavers_with_no_vested_claim_pct": 65,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: 21% leave a year in the first three years, then 8%": {
+   "leavers_with_no_vested_claim_pct": 66,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: a third leave at once in year 8": {
+   "leavers_with_no_vested_claim_pct": 45,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: 5% of households draw hardship cash each year": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: vacancy and missed payments 10%": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 46,
+   "claim_dollars_paid_in_12_months_pct": 54,
+   "claim_dollars_paid_in_1_to_3_years_pct": 9,
+   "claim_dollars_paid_later_pct": 35,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: running costs 10% higher": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 0,
+   "claim_dollars_paid_in_12_months_pct": 0,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 100,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: repairs budgeted at $263 a month from the start": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: the same, with no refinancing": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 1,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: repairs cost $263 a month, budgeted at $40": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 0,
+   "claim_dollars_paid_in_12_months_pct": 0,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 24,
+   "claim_dollars_unpaid_at_year_30_pct": 76,
+   "years_of_leavers_with_a_cut": 9
+  },
+  "7 cents: linked downturn: incomes -10%, vacancy 10%, 15% leave in years 6-8, no refinancing in year 10": {
+   "leavers_with_no_vested_claim_pct": 44,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: deep downturn: incomes -20%, vacancy 12%, 20% leave in years 6-9, none enter in years 6-7, no refinancing": {
+   "leavers_with_no_vested_claim_pct": 45,
+   "vested_leavers_paid_in_full_in_12_months_pct": 43,
+   "claim_dollars_paid_in_12_months_pct": 32,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 69,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: payments and costs rise 2.5% a year": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: payments rise 1.5%, costs 2.5%": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "7 cents: payments rise 2.5%, costs 3.5%": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: base": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: no refinancing": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 65,
+   "claim_dollars_paid_in_12_months_pct": 58,
+   "claim_dollars_paid_in_1_to_3_years_pct": 13,
+   "claim_dollars_paid_later_pct": 9,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 23,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: lender values the home at an 8% return": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: lender values the home at a 9% return": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: 20% leave a year": {
+   "leavers_with_no_vested_claim_pct": 65,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: 21% leave a year in the first three years, then 8%": {
+   "leavers_with_no_vested_claim_pct": 66,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: a third leave at once in year 8": {
+   "leavers_with_no_vested_claim_pct": 45,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: 5% of households draw hardship cash each year": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: vacancy and missed payments 10%": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 27,
+   "claim_dollars_paid_in_12_months_pct": 32,
+   "claim_dollars_paid_in_1_to_3_years_pct": 17,
+   "claim_dollars_paid_later_pct": 40,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 12,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: running costs 10% higher": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 0,
+   "claim_dollars_paid_in_12_months_pct": 0,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 100,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: repairs budgeted at $263 a month from the start": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 77,
+   "claim_dollars_paid_in_12_months_pct": 72,
+   "claim_dollars_paid_in_1_to_3_years_pct": 6,
+   "claim_dollars_paid_later_pct": 3,
+   "claim_dollars_cut_pct": 3,
+   "claim_dollars_unpaid_at_year_30_pct": 19,
+   "years_of_leavers_with_a_cut": 5
+  },
+  "15 cents: the same, with no refinancing": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 28,
+   "claim_dollars_paid_in_12_months_pct": 20,
+   "claim_dollars_paid_in_1_to_3_years_pct": 6,
+   "claim_dollars_paid_later_pct": 22,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 53,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: repairs cost $263 a month, budgeted at $40": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 0,
+   "claim_dollars_paid_in_12_months_pct": 0,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 32,
+   "claim_dollars_unpaid_at_year_30_pct": 68,
+   "years_of_leavers_with_a_cut": 13
+  },
+  "15 cents: linked downturn: incomes -10%, vacancy 10%, 15% leave in years 6-8, no refinancing in year 10": {
+   "leavers_with_no_vested_claim_pct": 44,
+   "vested_leavers_paid_in_full_in_12_months_pct": 65,
+   "claim_dollars_paid_in_12_months_pct": 66,
+   "claim_dollars_paid_in_1_to_3_years_pct": 9,
+   "claim_dollars_paid_later_pct": 24,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: deep downturn: incomes -20%, vacancy 12%, 20% leave in years 6-9, none enter in years 6-7, no refinancing": {
+   "leavers_with_no_vested_claim_pct": 45,
+   "vested_leavers_paid_in_full_in_12_months_pct": 22,
+   "claim_dollars_paid_in_12_months_pct": 14,
+   "claim_dollars_paid_in_1_to_3_years_pct": 1,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 86,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: payments and costs rise 2.5% a year": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "15 cents: payments rise 1.5%, costs 2.5%": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 93,
+   "claim_dollars_paid_in_12_months_pct": 90,
+   "claim_dollars_paid_in_1_to_3_years_pct": 1,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 4,
+   "claim_dollars_unpaid_at_year_30_pct": 10,
+   "years_of_leavers_with_a_cut": 3
+  },
+  "15 cents: payments rise 2.5%, costs 3.5%": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 0,
+   "years_of_leavers_with_a_cut": 0
+  }
+ },
+ "cut_before_or_after_paying_pct_in_12_months": {
+  "7 cents: base": [
+   100,
+   100
+  ],
+  "7 cents: no refinancing": [
+   100,
+   100
+  ],
+  "7 cents: lender values the home at an 8% return": [
+   100,
+   100
+  ],
+  "7 cents: lender values the home at a 9% return": [
+   100,
+   100
+  ],
+  "7 cents: 20% leave a year": [
+   100,
+   100
+  ],
+  "7 cents: 21% leave a year in the first three years, then 8%": [
+   100,
+   100
+  ],
+  "7 cents: a third leave at once in year 8": [
+   100,
+   100
+  ],
+  "7 cents: 5% of households draw hardship cash each year": [
+   100,
+   100
+  ],
+  "7 cents: vacancy and missed payments 10%": [
+   56,
+   56
+  ],
+  "7 cents: running costs 10% higher": [
+   0,
+   0
+  ],
+  "7 cents: repairs budgeted at $263 a month from the start": [
+   100,
+   100
+  ],
+  "7 cents: the same, with no refinancing": [
+   99,
+   99
+  ],
+  "7 cents: repairs cost $263 a month, budgeted at $40": [
+   0,
+   0
+  ],
+  "7 cents: linked downturn: incomes -10%, vacancy 10%, 15% leave in years 6-8, no refinancing in year 10": [
+   100,
+   100
+  ],
+  "7 cents: deep downturn: incomes -20%, vacancy 12%, 20% leave in years 6-9, none enter in years 6-7, no refinancing": [
+   30,
+   30
+  ],
+  "7 cents: payments and costs rise 2.5% a year": [
+   100,
+   100
+  ],
+  "7 cents: payments rise 1.5%, costs 2.5%": [
+   100,
+   100
+  ],
+  "7 cents: payments rise 2.5%, costs 3.5%": [
+   100,
+   100
+  ],
+  "15 cents: base": [
+   100,
+   100
+  ],
+  "15 cents: no refinancing": [
+   55,
+   55
+  ],
+  "15 cents: lender values the home at an 8% return": [
+   100,
+   100
+  ],
+  "15 cents: lender values the home at a 9% return": [
+   100,
+   100
+  ],
+  "15 cents: 20% leave a year": [
+   100,
+   100
+  ],
+  "15 cents: 21% leave a year in the first three years, then 8%": [
+   100,
+   100
+  ],
+  "15 cents: a third leave at once in year 8": [
+   100,
+   100
+  ],
+  "15 cents: 5% of households draw hardship cash each year": [
+   100,
+   100
+  ],
+  "15 cents: vacancy and missed payments 10%": [
+   30,
+   30
+  ],
+  "15 cents: running costs 10% higher": [
+   0,
+   0
+  ],
+  "15 cents: repairs budgeted at $263 a month from the start": [
+   69,
+   69
+  ],
+  "15 cents: the same, with no refinancing": [
+   19,
+   19
+  ],
+  "15 cents: repairs cost $263 a month, budgeted at $40": [
+   0,
+   0
+  ],
+  "15 cents: linked downturn: incomes -10%, vacancy 10%, 15% leave in years 6-8, no refinancing in year 10": [
+   68,
+   68
+  ],
+  "15 cents: deep downturn: incomes -20%, vacancy 12%, 20% leave in years 6-9, none enter in years 6-7, no refinancing": [
+   13,
+   13
+  ],
+  "15 cents: payments and costs rise 2.5% a year": [
+   100,
+   100
+  ],
+  "15 cents: payments rise 1.5%, costs 2.5%": [
+   85,
+   85
+  ],
+  "15 cents: payments rise 2.5%, costs 3.5%": [
+   100,
+   100
+  ]
+ },
+ "one_pool_example": {
+  "eligible_assets": 540000,
+  "current_credits": 540000,
+  "leaver": 12000,
+  "hardship": 3000,
+  "receiving_trust": 15000,
+  "older_queue": 30000,
+  "total_claims": 600000,
+  "share": 0.9,
+  "current_credits_after": 486000,
+  "leaver_after": 10800,
+  "hardship_after": 2700,
+  "receiving_trust_after": 13500,
+  "older_queue_after": 27000,
+  "queue_paid_first_would_leave_current_residents": 480000,
+  "current_residents_share_if_queue_first": 0.8889,
+  "credits_opened_if_receiving_value_is_12": 112500,
+  "credits_opened_if_receiving_value_is_15": 90000
+ },
+ "pilot": {
+  "per_group": {
+   "5_points": {
+    "terms_drawn_after_moving_in": 1181,
+    "offer_of_a_home_80pct_accept": 1845,
+    "whole_trusts_drawn": 2161,
+    "trusts_per_group_if_whole_trusts": 44
+   },
+   "10_points": {
+    "terms_drawn_after_moving_in": 295,
+    "offer_of_a_home_80pct_accept": 461,
+    "whole_trusts_drawn": 540,
+    "trusts_per_group_if_whole_trusts": 11
+   },
+   "15_points": {
+    "terms_drawn_after_moving_in": 131,
+    "offer_of_a_home_80pct_accept": 205,
+    "whole_trusts_drawn": 240,
+    "trusts_per_group_if_whole_trusts": 5
+   }
+  },
+  "cash_received_by_year_7_per_assigned_household": {
+   "pth_15": 2030,
+   "savings_11.8": 2831,
+   "sd": [
+    4415,
+    3465
+   ],
+   "per_group_to_detect_the_gap": 453,
+   "per_group_to_detect_500": 1162
+  },
+  "left_by_year_2_pct": 19,
+  "left_in_years_5_to_7_pct": 18
+ },
+ "same_subsidy_cleveland": {
+  "median": {
+   "payment": 1031,
+   "gap_to_recent_rent": 140,
+   "gap_to_three_bedroom_rent": 265,
+   "home_at_restricted_value": 767,
+   "pth_15": {
+    "public_money_per_home": 154695,
+    "homes_or_households": 64,
+    "household_years": 1842,
+    "cost_per_household_year": 8308,
+    "cost_net_of_home": 5207
+   },
+   "rental_trust_no_credits": {
+    "public_money_per_home": 140148,
+    "homes_or_households": 71,
+    "household_years": 2034,
+    "cost_per_household_year": 7527,
+    "cost_net_of_home": 4426
+   },
+   "rent_help": {
+    "public_money_per_home": 36202,
+    "homes_or_households": 276,
+    "household_years": 8287,
+    "cost_per_household_year": 1847,
+    "cost_net_of_home": 1847
+   },
+   "rent_help_three_bedroom": {
+    "public_money_per_home": 68543,
+    "homes_or_households": 145,
+    "household_years": 4377,
+    "cost_per_household_year": 3497,
+    "cost_net_of_home": 3497
+   },
+   "rent_help_rents_rise_1pct_faster": {
+    "public_money_per_home": 76928,
+    "homes_or_households": 129,
+    "household_years": 3900,
+    "cost_per_household_year": 3925,
+    "cost_net_of_home": 3925
+   },
+   "rent_help_and_100_saved": {
+    "public_money_per_home": 59723,
+    "homes_or_households": 167,
+    "household_years": 5023,
+    "cost_per_household_year": 3047,
+    "cost_net_of_home": 3047
+   },
+   "repair_grant_and_rent_cap": {
+    "public_money_per_home": 41047,
+    "homes_or_households": 243,
+    "household_years": 7309,
+    "cost_per_household_year": 2094,
+    "cost_net_of_home": 2094
+   }
+  },
+  "half": {
+   "payment": 516,
+   "gap_to_recent_rent": 655,
+   "gap_to_three_bedroom_rent": 780,
+   "home_at_restricted_value": 0,
+   "pth_15": {
+    "public_money_per_home": 262075,
+    "homes_or_households": 38,
+    "household_years": 1087,
+    "cost_per_household_year": 14075,
+    "cost_net_of_home": 10974
+   },
+   "rental_trust_no_credits": {
+    "public_money_per_home": 254262,
+    "homes_or_households": 39,
+    "household_years": 1121,
+    "cost_per_household_year": 13655,
+    "cost_net_of_home": 10554
+   },
+   "rent_help": {
+    "public_money_per_home": 169585,
+    "homes_or_households": 58,
+    "household_years": 1769,
+    "cost_per_household_year": 8652,
+    "cost_net_of_home": 8652
+   },
+   "rent_help_three_bedroom": {
+    "public_money_per_home": 201926,
+    "homes_or_households": 49,
+    "household_years": 1486,
+    "cost_per_household_year": 10302,
+    "cost_net_of_home": 10302
+   },
+   "rent_help_rents_rise_1pct_faster": {
+    "public_money_per_home": 210311,
+    "homes_or_households": 47,
+    "household_years": 1426,
+    "cost_per_household_year": 10730,
+    "cost_net_of_home": 10730
+   },
+   "rent_help_and_100_saved": {
+    "public_money_per_home": 193106,
+    "homes_or_households": 51,
+    "household_years": 1554,
+    "cost_per_household_year": 9852,
+    "cost_net_of_home": 9852
+   },
+   "repair_grant_and_rent_cap": {
+    "public_money_per_home": 174429,
+    "homes_or_households": 57,
+    "household_years": 1720,
+    "cost_per_household_year": 8899,
+    "cost_net_of_home": 8899
+   }
+  }
+ },
+ "by_income": {
+  "35000": {
+   "payment": 875,
+   "claim_after_10_years_at_15": 11812
+  },
+  "57048": {
+   "payment": 1426,
+   "claim_after_10_years_at_15": 19254
+  },
+  "80000": {
+   "payment": 2000,
+   "claim_after_10_years_at_15": 27000
+  }
+ },
+ "equal_public_cost": {
+  "rental_surplus_saved": {
+   "public_money_put_in": 75153,
+   "kept_at_year_30": 148052,
+   "net_cost_per_household_year": 497,
+   "average_cash_per_leaver": 6348,
+   "leavers_with_nothing_pct": 0,
+   "paid_within_12_months_pct": 100,
+   "cost_per_household_year_restricted_discounted": 1428,
+   "gross_outlay_per_household_year_discounted": 4036,
+   "kept_at_year_30_restricted": 117895
+  },
+  "pth_7_cents": {
+   "public_money_put_in": 75153,
+   "kept_at_year_30": 151746,
+   "net_cost_per_household_year": 443,
+   "average_cash_per_leaver": 5224,
+   "leavers_with_nothing_pct": 43,
+   "paid_within_12_months_pct": 100,
+   "cost_per_household_year_restricted_discounted": 1346,
+   "gross_outlay_per_household_year_discounted": 4036,
+   "kept_at_year_30_restricted": 121589
+  },
+  "pth_15_cents_refinancing": {
+   "public_money_put_in": 75153,
+   "kept_at_year_30": 79768,
+   "net_cost_per_household_year": 1484,
+   "average_cash_per_leaver": 11193,
+   "leavers_with_nothing_pct": 43,
+   "paid_within_12_months_pct": 100,
+   "cost_per_household_year_restricted_discounted": 2938,
+   "gross_outlay_per_household_year_discounted": 4036,
+   "kept_at_year_30_restricted": 49611
+  },
+  "pth_15_cents_with_aid": {
+   "aid_a_month": 18,
+   "public_money_put_in": 79314,
+   "kept_at_year_30": 131798,
+   "net_cost_per_household_year": 878,
+   "average_cash_per_leaver": 10654,
+   "leavers_with_nothing_pct": 43,
+   "paid_within_12_months_pct": 95,
+   "cost_per_household_year_restricted_discounted": 2011,
+   "gross_outlay_per_household_year_discounted": 4259,
+   "kept_at_year_30_restricted": 101641
+  },
+  "rental_saved_same_aid": {
+   "aid_a_month": 18,
+   "public_money_put_in": 79314,
+   "kept_at_year_30": 148052,
+   "net_cost_per_household_year": 643,
+   "average_cash_per_leaver": 7861,
+   "leavers_with_nothing_pct": 0,
+   "paid_within_12_months_pct": 100
+  },
+  "rental_saved_same_net_cost_as_15_with_aid": {
+   "aid_a_month": 46,
+   "public_money_put_in": 86004,
+   "kept_at_year_30": 148052,
+   "net_cost_per_household_year": 878,
+   "average_cash_per_leaver": 10294,
+   "leavers_with_nothing_pct": 0,
+   "paid_within_12_months_pct": 100,
+   "cost_per_household_year_restricted_discounted": 2010,
+   "gross_outlay_per_household_year_discounted": 4619,
+   "kept_at_year_30_restricted": 117895
+  },
+  "surplus_cents": 7.3,
+  "voucher_cost_per_household_year": 15043,
+  "same_cost_by_years_stayed": {
+   "rental_cents_from_day_one": 11.8,
+   "rental_2": 3041,
+   "rental_4": 6081,
+   "rental_6": 9122,
+   "rental_10": 15204,
+   "rental_20": 30407,
+   "pth_15_2": 0,
+   "pth_15_4": 0,
+   "pth_15_6": 11552,
+   "pth_15_10": 19254,
+   "pth_15_20": 38507
+  },
+  "pth_15_with_aid_outcomes": {
+   "leavers_with_no_vested_claim_pct": 43,
+   "vested_leavers_paid_in_full_in_12_months_pct": 100,
+   "claim_dollars_paid_in_12_months_pct": 100,
+   "claim_dollars_paid_in_1_to_3_years_pct": 0,
+   "claim_dollars_paid_later_pct": 0,
+   "claim_dollars_cut_pct": 0,
+   "claim_dollars_unpaid_at_year_30_pct": 5,
+   "years_of_leavers_with_a_cut": 0
+  },
+  "sensitivity": {
+   "as published": {
+    "net_cost_per_household_year": 2011,
+    "rental_aid_a_month": 46,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 10296,
+    "pth_advantage_pct": 3
+   },
+   "home kept at full price": {
+    "net_cost_per_household_year": 1343,
+    "rental_aid_a_month": 46,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 10296,
+    "pth_advantage_pct": 3
+   },
+   "home kept counted as nothing": {
+    "net_cost_per_household_year": 4109,
+    "rental_aid_a_month": 46,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 10296,
+    "pth_advantage_pct": 3
+   },
+   "years not discounted, home at full price (drafts before Jan 2, 2027)": {
+    "net_cost_per_household_year": 878,
+    "rental_aid_a_month": 46,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 10296,
+    "pth_advantage_pct": 3
+   },
+   "market value, 0% discount, years discounted too": {
+    "net_cost_per_household_year": -1764,
+    "rental_aid_a_month": 63,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 11723,
+    "pth_advantage_pct": -9
+   },
+   "market value, 3% discount, years discounted too": {
+    "net_cost_per_household_year": 1343,
+    "rental_aid_a_month": 46,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 10296,
+    "pth_advantage_pct": 3
+   },
+   "market value, 5% discount, years discounted too": {
+    "net_cost_per_household_year": 3281,
+    "rental_aid_a_month": 38,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 9605,
+    "pth_advantage_pct": 11
+   },
+   "market value, 7% discount, years discounted too": {
+    "net_cost_per_household_year": 5130,
+    "rental_aid_a_month": 32,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 9088,
+    "pth_advantage_pct": 17
+   },
+   "restricted value, 0% discount, years discounted too": {
+    "net_cost_per_household_year": -706,
+    "rental_aid_a_month": 63,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 11723,
+    "pth_advantage_pct": -9
+   },
+   "restricted value, 3% discount, years discounted too": {
+    "net_cost_per_household_year": 2011,
+    "rental_aid_a_month": 46,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 10296,
+    "pth_advantage_pct": 3
+   },
+   "restricted value, 5% discount, years discounted too": {
+    "net_cost_per_household_year": 3759,
+    "rental_aid_a_month": 38,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 9605,
+    "pth_advantage_pct": 11
+   },
+   "restricted value, 7% discount, years discounted too": {
+    "net_cost_per_household_year": 5466,
+    "rental_aid_a_month": 32,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 9088,
+    "pth_advantage_pct": 17
+   },
+   "savings earn 1% above inflation": {
+    "net_cost_per_household_year": 2011,
+    "rental_aid_a_month": 46,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 10891,
+    "pth_advantage_pct": -2
+   },
+   "savings earn 2% above inflation": {
+    "net_cost_per_household_year": 2011,
+    "rental_aid_a_month": 46,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 11548,
+    "pth_advantage_pct": -8
+   },
+   "savings earn 2%, $10 a month to run the accounts": {
+    "net_cost_per_household_year": 2011,
+    "rental_aid_a_month": 46,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 10589,
+    "pth_advantage_pct": 1
+   },
+   "savings earn nothing, $10 a month to run the accounts": {
+    "net_cost_per_household_year": 2011,
+    "rental_aid_a_month": 46,
+    "pth_cash_per_leaver": 10654,
+    "rental_cash_per_leaver": 9441,
+    "pth_advantage_pct": 13
+   },
+   "savings and the trust's own funds both earn 2%": {
+    "net_cost_per_household_year": 1490,
+    "rental_aid_a_month": 41,
+    "pth_cash_per_leaver": 11193,
+    "rental_cash_per_leaver": 11019,
+    "pth_advantage_pct": 2
+   }
+  },
+  "restricted_value_used": 94843,
+  "advantage_range_pct": [
+   -9,
+   17
+  ],
+  "advantage_gone_if_savings_earn_pct": 0.5,
+  "if_pth_costs_more_to_run_a_month": {
+   "5": {
+    "rental_cash_per_leaver": 10724,
+    "pth_advantage_pct": -1
+   },
+   "10": {
+    "rental_cash_per_leaver": 11151,
+    "pth_advantage_pct": -4
+   },
+   "25": {
+    "rental_cash_per_leaver": 12434,
+    "pth_advantage_pct": -14
+   }
+  },
+  "vesting_rules_same_aid": {
+   "five-year wait": {
+    "cents": 15.0,
+    "net_cost_per_household_year": 2011,
+    "average_cash_per_leaver": 10654,
+    "leavers_with_nothing_pct": 43,
+    "year_2": 0,
+    "year_4": 0,
+    "year_6": 11552,
+    "year_10": 19254,
+    "year_20": 38507
+   },
+   "three-year wait": {
+    "cents": 13.5,
+    "net_cost_per_household_year": 1975,
+    "average_cash_per_leaver": 10657,
+    "leavers_with_nothing_pct": 24,
+    "year_2": 0,
+    "year_4": 6950,
+    "year_6": 10425,
+    "year_10": 17375,
+    "year_20": 34749
+   },
+   "two-year wait": {
+    "cents": 13.1,
+    "net_cost_per_household_year": 1964,
+    "average_cash_per_leaver": 10658,
+    "leavers_with_nothing_pct": 13,
+    "year_2": 3360,
+    "year_4": 6719,
+    "year_6": 10079,
+    "year_10": 16799,
+    "year_20": 33597
+   },
+   "a fifth vests each year": {
+    "cents": 13.7,
+    "net_cost_per_household_year": 1979,
+    "average_cash_per_leaver": 10656,
+    "leavers_with_nothing_pct": 0,
+    "year_2": 1405,
+    "year_4": 5621,
+    "year_6": 10540,
+    "year_10": 17566,
+    "year_20": 35132
+   },
+   "3 cents protected, rest after five years": {
+    "cents": 13.0,
+    "net_cost_per_household_year": 1891,
+    "average_cash_per_leaver": 9728,
+    "leavers_with_nothing_pct": 0,
+    "year_2": 770,
+    "year_4": 1540,
+    "year_6": 10031,
+    "year_10": 16719,
+    "year_20": 33437
+   },
+   "5 cents protected, rest after five years": {
+    "cents": 11.7,
+    "net_cost_per_household_year": 1812,
+    "average_cash_per_leaver": 9110,
+    "leavers_with_nothing_pct": 0,
+    "year_2": 1284,
+    "year_4": 2567,
+    "year_6": 9017,
+    "year_10": 15029,
+    "year_20": 30057
+   },
+   "no wait": {
+    "cents": 12.8,
+    "net_cost_per_household_year": 1959,
+    "average_cash_per_leaver": 10658,
+    "leavers_with_nothing_pct": 0,
+    "year_2": 3297,
+    "year_4": 6595,
+    "year_6": 9892,
+    "year_10": 16487,
+    "year_20": 32974
+   }
+  },
+  "worth_at_move_in": {
+   "rental savings": {
+    "expected_at_3pct": 9242,
+    "expected_at_7pct": 5627,
+    "risk_adjusted_at_3pct": 7731
+   },
+   "five-year wait, paid on time": {
+    "expected_at_3pct": 10263,
+    "expected_at_7pct": 5833,
+    "risk_adjusted_at_3pct": 6467
+   },
+   "five-year wait, late as in the monthly test": {
+    "expected_at_3pct": 9840,
+    "expected_at_7pct": 5320,
+    "risk_adjusted_at_3pct": 6284
+   },
+   "a fifth a year, paid on time": {
+    "expected_at_3pct": 10126,
+    "expected_at_7pct": 5993,
+    "risk_adjusted_at_3pct": 7655
+   },
+   "a fifth a year, late as in the monthly test": {
+    "expected_at_3pct": 9776,
+    "expected_at_7pct": 5550,
+    "risk_adjusted_at_3pct": 7432
+   }
+  }
+ },
+ "restricted_value": {
+  "at_7.2pct": 94843,
+  "at_8pct": 85358,
+  "at_9pct": 75874,
+  "sale_to_next_trust_loan_supported": 72899
+ },
+ "cleveland_break_even": {
+  "at_recent_sale_price": {
+   "public_money_per_home_with_aid": 177131,
+   "homes_per_10_million": 56,
+   "homes_per_10_million_with_25000_rehab": 49,
+   "above_census_value_pct": 18
+  },
+  "public_money_per_home_with_aid": 154731,
+  "homes_per_10_million_with_aid": 64,
+  "homes_per_10_million_with_aid_and_25000_rehab": 55,
+  "payment": 1031,
+  "running": 712,
+  "repairs": 263,
+  "by_grant_and_cents": {
+   "1.0": {
+    "0": 0,
+    "7": 26,
+    "15": 62
+   },
+   "0.75": {
+    "0": 235,
+    "7": 235,
+    "15": 270
+   },
+   "0.5": {
+    "0": 474,
+    "7": 474,
+    "15": 478
+   }
+  },
+  "at_90pct_of_3br_rent": {
+   "1.0": {
+    "0": 0,
+    "7": 0,
+    "15": 0
+   },
+   "0.75": {
+    "0": 106,
+    "7": 110,
+    "15": 150
+   },
+   "0.5": {
+    "0": 345,
+    "7": 345,
+    "15": 358
+   }
+  },
+  "by_income_full_grant": {
+   "0.5": {
+    "income": 20622,
+    "payment": 516,
+    "0": 485,
+    "7": 501,
+    "15": 518
+   },
+   "0.8": {
+    "income": 32994,
+    "payment": 825,
+    "0": 191,
+    "7": 216,
+    "15": 244
+   },
+   "1.0": {
+    "income": 41243,
+    "payment": 1031,
+    "0": 0,
+    "7": 26,
+    "15": 62
+   },
+   "1.25": {
+    "income": 51554,
+    "payment": 1289,
+    "0": 0,
+    "7": 0,
+    "15": 0
+   }
+  },
+  "by_repairs_full_grant_15": {
+   "40": 0,
+   "150": 0,
+   "263": 62
+  },
+  "by_price_grant_75_15": {
+   "77000": 193,
+   "122600": 270,
+   "145000": 308
+  },
+  "pv_30_years_of_100_a_month_at_3pct": 23521,
+  "opening_reserve": 17548,
+  "homes_per_10_million_full_grant": 71,
+  "vacant_homes_for_sale": 1452,
+  "lower_quartile_value": 77000
+ },
+ "left_before_five_years_pct": {
+  "10pct_exits": 41,
+  "at_renter_mobility": 69
+ },
+ "pilot_market": {
+  "cleveland": {
+   "name": "Cleveland city, Ohio",
+   "price": 122600,
+   "renter_income": 41243,
+   "rent_3br": 1296,
+   "rent_moved_2023_on": 1171,
+   "rent_moved_2010_2019": 931,
+   "owner_cost_no_mortgage": 537,
+   "running_with_utilities": 975,
+   "at_30pct_of_income": {
+    "payment": 1031,
+    "net_for_loan": 5,
+    "loan": 590,
+    "public_or_gift": 122010,
+    "public_share_pct": 100,
+    "left_over": 1,
+    "payout_cents_from_surplus": 0.1
+   },
+   "at_3br_rent": {
+    "payment": 1296,
+    "net_for_loan": 256,
+    "loan": 32831,
+    "public_or_gift": 89769,
+    "public_share_pct": 73,
+    "left_over": 33,
+    "payout_cents_from_surplus": 3.4
+   },
+   "shared_budget_public_share_pct": 80
+  },
+  "household_at_30pct_of_income": {
+   "three_bedroom_median": {
+    "rent": 1296,
+    "monthly_difference": 265,
+    "10_years": {
+     "undiscounted": {
+      "saved_on_rent": 31800,
+      "cash_on_leaving": 13918,
+      "gain": 45718
+     },
+     "at_3pct": {
+      "saved_on_rent": 27444,
+      "cash_on_leaving": 10357,
+      "gain": 37801
+     },
+     "at_7pct": {
+      "saved_on_rent": 22823,
+      "cash_on_leaving": 7075,
+      "gain": 29899
+     },
+     "no_cash_paid_at_3pct": {
+      "saved_on_rent": 27444,
+      "cash_on_leaving": 0,
+      "gain": 27444
+     }
+    },
+    "20_years": {
+     "undiscounted": {
+      "saved_on_rent": 63600,
+      "cash_on_leaving": 27837,
+      "gain": 91437
+     },
+     "at_3pct": {
+      "saved_on_rent": 47782,
+      "cash_on_leaving": 15413,
+      "gain": 63195
+     },
+     "at_7pct": {
+      "saved_on_rent": 34180,
+      "cash_on_leaving": 7194,
+      "gain": 41374
+     },
+     "no_cash_paid_at_3pct": {
+      "saved_on_rent": 47782,
+      "cash_on_leaving": 0,
+      "gain": 47782
+     }
+    }
+   },
+   "moved_2023_or_later": {
+    "rent": 1171,
+    "monthly_difference": 140,
+    "10_years": {
+     "undiscounted": {
+      "saved_on_rent": 16800,
+      "cash_on_leaving": 13918,
+      "gain": 30718
+     },
+     "at_3pct": {
+      "saved_on_rent": 14499,
+      "cash_on_leaving": 10357,
+      "gain": 24855
+     },
+     "at_7pct": {
+      "saved_on_rent": 12058,
+      "cash_on_leaving": 7075,
+      "gain": 19133
+     },
+     "no_cash_paid_at_3pct": {
+      "saved_on_rent": 14499,
+      "cash_on_leaving": 0,
+      "gain": 14499
+     }
+    },
+    "20_years": {
+     "undiscounted": {
+      "saved_on_rent": 33600,
+      "cash_on_leaving": 27837,
+      "gain": 61437
+     },
+     "at_3pct": {
+      "saved_on_rent": 25244,
+      "cash_on_leaving": 15413,
+      "gain": 40656
+     },
+     "at_7pct": {
+      "saved_on_rent": 18058,
+      "cash_on_leaving": 7194,
+      "gain": 25251
+     },
+     "no_cash_paid_at_3pct": {
+      "saved_on_rent": 25244,
+      "cash_on_leaving": 0,
+      "gain": 25244
+     }
+    }
+   },
+   "moved_2010_2019": {
+    "rent": 931,
+    "monthly_difference": -100,
+    "10_years": {
+     "undiscounted": {
+      "saved_on_rent": -12000,
+      "cash_on_leaving": 13918,
+      "gain": 1918
+     },
+     "at_3pct": {
+      "saved_on_rent": -10356,
+      "cash_on_leaving": 10357,
+      "gain": 0
+     },
+     "at_7pct": {
+      "saved_on_rent": -8613,
+      "cash_on_leaving": 7075,
+      "gain": -1537
+     },
+     "no_cash_paid_at_3pct": {
+      "saved_on_rent": -10356,
+      "cash_on_leaving": 0,
+      "gain": -10356
+     }
+    },
+    "20_years": {
+     "undiscounted": {
+      "saved_on_rent": -24000,
+      "cash_on_leaving": 27837,
+      "gain": 3837
+     },
+     "at_3pct": {
+      "saved_on_rent": -18031,
+      "cash_on_leaving": 15413,
+      "gain": -2618
+     },
+     "at_7pct": {
+      "saved_on_rent": -12898,
+      "cash_on_leaving": 7194,
+      "gain": -5705
+     },
+     "no_cash_paid_at_3pct": {
+      "saved_on_rent": -18031,
+      "cash_on_leaving": 0,
+      "gain": -18031
+     }
+    }
+   }
+  },
+  "household_at_90pct_of_3br_rent": {
+   "three_bedroom_median": {
+    "rent": 1296,
+    "monthly_difference": 130,
+    "10_years": {
+     "undiscounted": {
+      "saved_on_rent": 15552,
+      "cash_on_leaving": 15746,
+      "gain": 31298
+     },
+     "at_3pct": {
+      "saved_on_rent": 13422,
+      "cash_on_leaving": 11717,
+      "gain": 25138
+     },
+     "at_7pct": {
+      "saved_on_rent": 11162,
+      "cash_on_leaving": 8005,
+      "gain": 19167
+     },
+     "no_cash_paid_at_3pct": {
+      "saved_on_rent": 13422,
+      "cash_on_leaving": 0,
+      "gain": 13422
+     }
+    },
+    "20_years": {
+     "undiscounted": {
+      "saved_on_rent": 31104,
+      "cash_on_leaving": 31493,
+      "gain": 62597
+     },
+     "at_3pct": {
+      "saved_on_rent": 23368,
+      "cash_on_leaving": 17437,
+      "gain": 40805
+     },
+     "at_7pct": {
+      "saved_on_rent": 16716,
+      "cash_on_leaving": 8138,
+      "gain": 24854
+     },
+     "no_cash_paid_at_3pct": {
+      "saved_on_rent": 23368,
+      "cash_on_leaving": 0,
+      "gain": 23368
+     }
+    }
+   },
+   "moved_2023_or_later": {
+    "rent": 1171,
+    "monthly_difference": 5,
+    "10_years": {
+     "undiscounted": {
+      "saved_on_rent": 552,
+      "cash_on_leaving": 15746,
+      "gain": 16298
+     },
+     "at_3pct": {
+      "saved_on_rent": 476,
+      "cash_on_leaving": 11717,
+      "gain": 12193
+     },
+     "at_7pct": {
+      "saved_on_rent": 396,
+      "cash_on_leaving": 8005,
+      "gain": 8401
+     },
+     "no_cash_paid_at_3pct": {
+      "saved_on_rent": 476,
+      "cash_on_leaving": 0,
+      "gain": 476
+     }
+    },
+    "20_years": {
+     "undiscounted": {
+      "saved_on_rent": 1104,
+      "cash_on_leaving": 31493,
+      "gain": 32597
+     },
+     "at_3pct": {
+      "saved_on_rent": 829,
+      "cash_on_leaving": 17437,
+      "gain": 18266
+     },
+     "at_7pct": {
+      "saved_on_rent": 593,
+      "cash_on_leaving": 8138,
+      "gain": 8732
+     },
+     "no_cash_paid_at_3pct": {
+      "saved_on_rent": 829,
+      "cash_on_leaving": 0,
+      "gain": 829
+     }
+    }
+   },
+   "moved_2010_2019": {
+    "rent": 931,
+    "monthly_difference": -235,
+    "10_years": {
+     "undiscounted": {
+      "saved_on_rent": -28248,
+      "cash_on_leaving": 15746,
+      "gain": -12502
+     },
+     "at_3pct": {
+      "saved_on_rent": -24378,
+      "cash_on_leaving": 11717,
+      "gain": -12662
+     },
+     "at_7pct": {
+      "saved_on_rent": -20274,
+      "cash_on_leaving": 8005,
+      "gain": -12269
+     },
+     "no_cash_paid_at_3pct": {
+      "saved_on_rent": -24378,
+      "cash_on_leaving": 0,
+      "gain": -24378
+     }
+    },
+    "20_years": {
+     "undiscounted": {
+      "saved_on_rent": -56496,
+      "cash_on_leaving": 31493,
+      "gain": -25003
+     },
+     "at_3pct": {
+      "saved_on_rent": -42445,
+      "cash_on_leaving": 17437,
+      "gain": -25008
+     },
+     "at_7pct": {
+      "saved_on_rent": -30362,
+      "cash_on_leaving": 8138,
+      "gain": -22224
+     },
+     "no_cash_paid_at_3pct": {
+      "saved_on_rent": -42445,
+      "cash_on_leaving": 0,
+      "gain": -42445
+     }
+    }
+   }
+  },
+  "price_rank": 2,
+  "10th_50th_90th_by_price": [
+   {
+    "name": "Pittsburgh city, Pennsylvania",
+    "price": 228000,
+    "renter_income": 46667,
+    "rent_3br": 1707,
+    "rent_moved_2023_on": 1581,
+    "rent_moved_2010_2019": 1098,
+    "owner_cost_no_mortgage": 595,
+    "running_with_utilities": 1033,
+    "at_30pct_of_income": {
+     "payment": 1167,
+     "net_for_loan": 75,
+     "loan": 9662,
+     "public_or_gift": 218338,
+     "public_share_pct": 96,
+     "left_over": 10,
+     "payout_cents_from_surplus": 1.1
+    },
+    "at_3br_rent": {
+     "payment": 1707,
+     "net_for_loan": 589,
+     "loan": 75420,
+     "public_or_gift": 152580,
+     "public_share_pct": 67,
+     "left_over": 77,
+     "payout_cents_from_surplus": 6.0
+    },
+    "shared_budget_public_share_pct": 82
+   },
+   {
+    "name": "Chesapeake city, Virginia",
+    "price": 420600,
+    "renter_income": 61824,
+    "rent_3br": 2024,
+    "rent_moved_2023_on": 1816,
+    "rent_moved_2010_2019": 1501,
+    "owner_cost_no_mortgage": 762,
+    "running_with_utilities": 1200,
+    "at_30pct_of_income": {
+     "payment": 1546,
+     "net_for_loan": 268,
+     "loan": 34384,
+     "public_or_gift": 386216,
+     "public_share_pct": 92,
+     "left_over": 35,
+     "payout_cents_from_surplus": 3.0
+    },
+    "at_3br_rent": {
+     "payment": 2024,
+     "net_for_loan": 723,
+     "loan": 92605,
+     "public_or_gift": 327995,
+     "public_share_pct": 78,
+     "left_over": 94,
+     "payout_cents_from_surplus": 6.2
+    },
+    "shared_budget_public_share_pct": 79
+   },
+   {
+    "name": "Oakland city, California",
+    "price": 874200,
+    "renter_income": 73308,
+    "rent_3br": 2597,
+    "rent_moved_2023_on": 2187,
+    "rent_moved_2010_2019": 1792,
+    "owner_cost_no_mortgage": 1123,
+    "running_with_utilities": 1561,
+    "at_30pct_of_income": {
+     "payment": 1833,
+     "net_for_loan": 180,
+     "loan": 23078,
+     "public_or_gift": 851122,
+     "public_share_pct": 97,
+     "left_over": 23,
+     "payout_cents_from_surplus": 1.7
+    },
+    "at_3br_rent": {
+     "payment": 2597,
+     "net_for_loan": 906,
+     "loan": 116093,
+     "public_or_gift": 758107,
+     "public_share_pct": 87,
+     "left_over": 118,
+     "payout_cents_from_surplus": 6.1
+    },
+    "shared_budget_public_share_pct": 86
+   }
+  ],
+  "cities": 100,
+  "payment_below_3br_rent": 99,
+  "payment_covers_running_costs": 78,
+  "payment_below_long_tenants_rent": 36
+ },
+ "extra_support_to_fund_15_cents": {
+  "at_30pct_of_income": {
+   "a_month": 115,
+   "a_year": 1380
+  },
+  "at_3br_rent": {
+   "a_month": 113,
+   "a_year": 1354
+  }
+ },
+ "national_local_style_budget": 1141,
+ "national_median_1406": [
+  {
+   "payment": 800,
+   "rent_less": 145440,
+   "cash_at_15": 20160,
+   "gain": 165600
+  },
+  {
+   "payment": 1400,
+   "rent_less": 1440,
+   "cash_at_15": 40320,
+   "gain": 41760
+  }
+ ],
+ "pilot_detectable_gap_points_adjusted": {
+  "50": 41,
+  "100": 29,
+  "400": 15
+ },
+ "pilot_detectable_gap_points": {
+  "50": 22,
+  "100": 16,
+  "400": 8
+ },
+ "start_reserve_40_60_homes": [
+  922079,
+  1383118
+ ],
+ "hardship_draw_example": {
+  "credits": 90000,
+  "quarter": 22500,
+  "cash_at_15": 3375
+ },
+ "same_public_money": {
+  "public_money": 52101,
+  "start_reserve_each_trust_model": 23052,
+  "nonprofit_rental_with_savings": {
+   "payment": 1426,
+   "after_10": 8907,
+   "after_20": 17814
+  },
+  "pth_15_cents": {
+   "payment": 1426,
+   "after_10": 19254,
+   "after_20": 38507
+  },
+  "pth_7_cents": {
+   "payment": 1426,
+   "after_10": 8985,
+   "after_20": 17970
+  },
+  "shared_equity_owner": {
+   "cash_needed_first": 3645,
+   "payment": 1256,
+   "after_10": 13194,
+   "after_20": 32769,
+   "extra_per_10000_of_price_gain_at_25pct": 2500
+  },
+  "limited_equity_coop_share_5000_at_2pct": {
+   "after_10": 6095,
+   "after_20": 7430,
+   "payment": 1426
+  }
+ },
+ "votes_after_20_years": {
+  "top_fifth_share_of_votes_pct": {
+   "one_household_one_vote": 20,
+   "votes_by_credits": 49,
+   "votes_by_credits_with_residence_bonus": 56,
+   "credits_capped_at_twice_the_median": 37
+  },
+  "share_of_homes_with_under_2_years_pct": 19,
+  "their_share_of_votes_by_credits_pct": 2
+ },
+ "pathways": {
+  "pay_in": {
+   "settings": 24,
+   "registered_pass": 9,
+   "stricter_mean_0.6_worst_0.4": 9,
+   "no_score_below_0.5": 3,
+   "weighted_mean_at_least_0.5": {
+    "equal": 9,
+    "access": 9,
+    "fairness": 9,
+    "solvency": 15
+   },
+   "without_fairness_mean_0.5": 16,
+   "score_ranges": {
+    "access": [
+     0.3,
+     1.0
+    ],
+    "fairness": [
+     0.14,
+     1.0
+    ],
+    "solvency": [
+     0.0,
+     0.98
+    ]
+   }
+  },
+  "buy_in": {
+   "settings": 15,
+   "registered_pass": 0,
+   "stricter_mean_0.6_worst_0.4": 0,
+   "no_score_below_0.5": 0,
+   "weighted_mean_at_least_0.5": {
+    "equal": 0,
+    "access": 0,
+    "fairness": 0,
+    "solvency": 0
+   },
+   "without_fairness_mean_0.5": 0,
+   "score_ranges": {
+    "access": [
+     0.0,
+     0.6
+    ],
+    "fairness": [
+     0.14,
+     0.14
+    ],
+    "solvency": [
+     0.02,
+     0.79
+    ]
+   }
+  },
+  "sell_in": {
+   "settings": 12,
+   "registered_pass": 0,
+   "stricter_mean_0.6_worst_0.4": 0,
+   "no_score_below_0.5": 0,
+   "weighted_mean_at_least_0.5": {
+    "equal": 0,
+    "access": 0,
+    "fairness": 0,
+    "solvency": 0
+   },
+   "without_fairness_mean_0.5": 0,
+   "score_ranges": {
+    "access": [
+     0.33,
+     0.67
+    ],
+    "fairness": [
+     0.14,
+     0.14
+    ],
+    "solvency": [
+     0.0,
+     0.33
+    ]
+   }
+  },
+  "earn_in": {
+   "settings": 12,
+   "registered_pass": 12,
+   "stricter_mean_0.6_worst_0.4": 6,
+   "no_score_below_0.5": 6,
+   "weighted_mean_at_least_0.5": {
+    "equal": 12,
+    "access": 12,
+    "fairness": 9,
+    "solvency": 9
+   },
+   "without_fairness_mean_0.5": 12,
+   "score_ranges": {
+    "access": [
+     0.8,
+     1.0
+    ],
+    "fairness": [
+     0.29,
+     1.0
+    ],
+    "solvency": [
+     0.34,
+     1.0
+    ]
+   }
+  }
+ },
+ "rollout": {
+  "examples_total_at_70000": [
+   14000000000.0,
+   28000000000.0
+  ],
+  "gross_homes_billion": [
+   25.0,
+   50.0
+  ],
+  "resident_claims_year_10_at_15_cents_billion": [
+   3.9,
+   7.7
+  ],
+  "loans_billion": [
+   14.6,
+   29.2
+  ],
+  "grants_and_reserves_billion": [
+   15.0,
+   30.1
+  ],
+  "pct_of_rented_homes": [
+   0.4,
+   0.9
+  ],
+  "market_implied_by_8_12pct": [
+   2500000,
+   3333333
+  ],
+  "market_implied_by_2_3pct": [
+   1250000,
+   1666667
+  ],
+  "growth_pct_year_3_to_7": [
+   124
+  ],
+  "growth_pct_year_7_to_12": [
+   52
+  ],
+  "seed_per_household": [
+   50000.0,
+   100000.0
+  ]
+ }
+}

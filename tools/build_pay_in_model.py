@@ -16,6 +16,8 @@ PRICE_NEW = 204_000      # GAO-18-637 median cost of a tax-credit home finished 
 RUNNING = 8_950 / 12     # Yardi Matrix, national average for apartments, January 2024 (search result, not opened)
 TAX_CUT = 0.25           # the paper's assumption: property tax exemption cuts running costs 20-30%
 RESERVE = 40             # assumption: $480 a year per home for big replacements
+REPAIRS_PH = 3_155 / 12  # Abt Associates (2010): public housing repair need per home a year, 2010 dollars (also in the real estate paper)
+CAP_RETURN = 0.072       # assumption: return used to value a home that must stay affordable (as in the real estate paper)
 VACANCY = 0.05           # assumption; CohnReznick reports 95.7% of rent collected (search result, not opened)
 RATE = 0.072             # Freddie Mac 30-year average, week of Dec 24, 2026: 7.21% (FRED); a stand-in for a trust's loan
 YEARS = 30
@@ -41,14 +43,14 @@ def balance(loan, k, rate=RATE, years=YEARS):
 def loan_for(payment, rate=RATE, years=YEARS):
     return payment / pay(1, rate, years)
 
-def home(price, payment, rate=RATE, running=RUNNING, vacancy=VACANCY, cover=COVER, years=YEARS):
+def home(price, payment, rate=RATE, running=RUNNING, vacancy=VACANCY, cover=COVER, years=YEARS, reserve=RESERVE):
     """Size the largest loan the payment can carry; the rest of the price must come from grants."""
-    net = payment * (1 - vacancy) - running - RESERVE
+    net = payment * (1 - vacancy) - running - reserve
     debt = max(0.0, net / cover)
     loan = min(price, loan_for(debt, rate, years)); debt = pay(loan, rate, years)
     grant = price - loan
     return {"price": price, "payment": round(payment), "lost_to_vacancy": round(payment * vacancy), "running": round(running),
-            "reserve": RESERVE, "net_for_debt": round(net), "loan_payment": round(debt), "left_over": round(net - debt),
+            "reserve": round(reserve), "net_for_debt": round(net), "loan_payment": round(debt), "left_over": round(net - debt),
             "loan": round(loan), "public_or_gift_share_pct": round(100 * grant / price), "public_or_gift": round(grant),
             "private_per_public_dollar": round(loan / grant, 2) if grant > 1 else None, "_loan": loan, "_left": net - debt, "_grant": grant}
 
@@ -132,12 +134,12 @@ def main():
     subsidy = (v["renewals_fy25"] + v["admin_fy25"]) / v["households"]
     per_month = v["renewals_fy25"] / v["households"] / 12
     rent = per_month + v["tenant_pays_month"]
-    def voucher_home(price, running):
-        h = home(price, rent, running=running)
-        gap = (running + RESERVE) / (1 - VACANCY) - v["tenant_pays_month"]     # help still needed once no loan is left
+    def voucher_home(price, running, reserve=RESERVE):
+        h = home(price, rent, running=running, reserve=reserve)
+        gap = (running + reserve) / (1 - VACANCY) - v["tenant_pays_month"]     # help still needed once no loan is left
         return dict(clean(h), support_needed_a_month_after_loan_is_repaid=round(gap), voucher_support_a_month_now=round(per_month))
-    def grant_vs_voucher(price, running):
-        gap = ((running + RESERVE) / (1 - VACANCY) - v["tenant_pays_month"]) * 12
+    def grant_vs_voucher(price, running, reserve=RESERVE):
+        gap = ((running + reserve) / (1 - VACANCY) - v["tenant_pays_month"]) * 12
         save = subsidy - gap
         t = {str(r): next((y for y in range(1, 201) if pv(save, y, r) >= price), None) for r in (0, .02, .03, .07)}
         return {"price": price, "yearly_voucher_cost": round(subsidy), "yearly_help_still_needed": round(gap), "yearly_saving": round(save),
@@ -164,6 +166,20 @@ def main():
                    "junior_40000_repaid_monthly_at_2pct": {"junior_payment": round(pay(pub, .02)),
                        "senior_loan_left": round(loan_for((p0["_left"] + pay(p0["_loan"])) / COVER - pay(pub, .02)))}}
 
+    full = {"reserve": REPAIRS_PH}
+    h_full = home(PRICE, p_us, **full)
+    low_full = (RUNNING + REPAIRS_PH) / (1 - VACANCY)
+    restricted = (p_us * (1 - VACANCY) - RUNNING - RESERVE) * 12 / CAP_RETURN
+    full_repairs = {
+        "repair_need_a_month": round(REPAIRS_PH), "budget": clean(h_full), "cents_a_credit_from_surplus": round(100 * h_full["_left"] / (p_us * CREDIT), 1),
+        "lowest_payment_that_covers_running_costs": {"payment": round(low_full), "income": round(low_full * 12 / SHARE, -2), "renters_below_pct": renters_below(low_full * 12 / SHARE)},
+        "voucher_in_pth_home": voucher_home(PRICE, RUNNING, REPAIRS_PH), "voucher_in_pth_home_tax_exempt": voucher_home(PRICE, RUNNING * (1 - TAX_CUT), REPAIRS_PH),
+        "grant_instead_of_voucher": grant_vs_voucher(PRICE, RUNNING, REPAIRS_PH), "grant_instead_of_voucher_204000": grant_vs_voucher(PRICE_NEW, RUNNING, REPAIRS_PH),
+        "large_cities_at_70pct_of_median_value": spread(.7, **full)}
+    credits_received = p_us * (1 - VACANCY) * CREDIT
+    funded = {"cents_a_credit_from_surplus": round(100 * base["_left"] / credits_received, 1), "restricted_value": round(restricted),
+              "trust_net_assets_at_restricted_value_10y": round(restricted - balance(base["_loan"], 120) + base["_left"] * 120)}
+
     out = {
         "inputs": {"price": PRICE, "running_month": round(RUNNING), "reserve_month": RESERVE, "vacancy": VACANCY, "rate": RATE, "years": YEARS,
                    "cover": COVER, "payment_share_of_income": SHARE, "credit_share": CREDIT, "cash_per_credit": CASH, "tax_exemption_cut": TAX_CUT,
@@ -171,6 +187,7 @@ def main():
         "national_example": {"budget": clean(base), "equity": [equity(base, p_us, y) for y in (5, 10, 20, 30)],
                              "credited_a_month": round(p_us * CREDIT), "cash_available_a_month": base["left_over"],
                              "average_loan_repaid_a_month_first_10y": round((base["_loan"] - balance(base["_loan"], 120)) / 120)},
+        "full_repair_budget": full_repairs, "credit_funding": funded,
         "payment_needed_by_public_money": layers, "payment_needed_with_tax_exemption": layers_exempt,
         "lowest_payment_that_covers_running_costs": {"payment": round(lowest), "income": round(lowest * 12 / SHARE, -2),
                                                      "renters_below_pct": renters_below(lowest * 12 / SHARE), "renters_below_with_exemption_pct": renters_below(lowest_exempt * 12 / SHARE),

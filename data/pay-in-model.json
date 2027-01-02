@@ -93,6 +93,188 @@
   "cash_available_a_month": 74,
   "average_loan_repaid_a_month_first_10y": 84
  },
+ "full_repair_budget": {
+  "repair_need_a_month": 263,
+  "budget": {
+   "price": 125000,
+   "payment": 1426,
+   "lost_to_vacancy": 71,
+   "running": 746,
+   "reserve": 263,
+   "net_for_debt": 346,
+   "loan_payment": 301,
+   "left_over": 45,
+   "loan": 44342,
+   "public_or_gift_share_pct": 65,
+   "public_or_gift": 80658,
+   "private_per_public_dollar": 0.55
+  },
+  "cents_a_credit_from_surplus": 4.2,
+  "lowest_payment_that_covers_running_costs": {
+   "payment": 1062,
+   "income": 42500.0,
+   "renters_below_pct": 38
+  },
+  "voucher_in_pth_home": {
+   "price": 125000,
+   "payment": 1606,
+   "lost_to_vacancy": 80,
+   "running": 746,
+   "reserve": 263,
+   "net_for_debt": 517,
+   "loan_payment": 449,
+   "left_over": 67,
+   "loan": 66199,
+   "public_or_gift_share_pct": 47,
+   "public_or_gift": 58801,
+   "private_per_public_dollar": 1.13,
+   "support_needed_a_month_after_loan_is_repaid": 612,
+   "voucher_support_a_month_now": 1156
+  },
+  "voucher_in_pth_home_tax_exempt": {
+   "price": 125000,
+   "payment": 1606,
+   "lost_to_vacancy": 80,
+   "running": 559,
+   "reserve": 263,
+   "net_for_debt": 703,
+   "loan_payment": 611,
+   "left_over": 92,
+   "loan": 90086,
+   "public_or_gift_share_pct": 28,
+   "public_or_gift": 34914,
+   "private_per_public_dollar": 2.58,
+   "support_needed_a_month_after_loan_is_repaid": 416,
+   "voucher_support_a_month_now": 1156
+  },
+  "grant_instead_of_voucher": {
+   "price": 125000,
+   "yearly_voucher_cost": 15043,
+   "yearly_help_still_needed": 7342,
+   "yearly_saving": 7701,
+   "years_to_repay_grant_by_discount_rate": {
+    "0": 17,
+    "0.02": 20,
+    "0.03": 23,
+    "0.07": null
+   },
+   "thirty_year_cost_at_2pct": {
+    "voucher": 336921,
+    "pth_grant": 289437
+   },
+   "thirty_year_cost_at_7pct": {
+    "voucher": 186675,
+    "pth_grant": 216108
+   }
+  },
+  "grant_instead_of_voucher_204000": {
+   "price": 204000,
+   "yearly_voucher_cost": 15043,
+   "yearly_help_still_needed": 7342,
+   "yearly_saving": 7701,
+   "years_to_repay_grant_by_discount_rate": {
+    "0": 27,
+    "0.02": 39,
+    "0.03": 54,
+    "0.07": null
+   },
+   "thirty_year_cost_at_2pct": {
+    "voucher": 336921,
+    "pth_grant": 368437
+   },
+   "thirty_year_cost_at_7pct": {
+    "voucher": 186675,
+    "pth_grant": 295108
+   }
+  },
+  "large_cities_at_70pct_of_median_value": {
+   "cities": 100,
+   "no_loan_possible": 10,
+   "match_3_to_1_reached": 0,
+   "match_1_to_1_reached": 0,
+   "payment_below_median_rent": 83,
+   "median_public_share_pct": 83,
+   "lowest": {
+    "name": "Irving city, Texas",
+    "median_home_value": 352000,
+    "median_gross_rent": 1691,
+    "median_renter_income": 77111,
+    "price": 246399.99999999997,
+    "payment": 1928,
+    "lost_to_vacancy": 96,
+    "running": 746,
+    "reserve": 263,
+    "net_for_debt": 823,
+    "loan_payment": 715,
+    "left_over": 107,
+    "loan": 105384,
+    "public_or_gift_share_pct": 57,
+    "public_or_gift": 141016,
+    "private_per_public_dollar": 0.75
+   },
+   "ranked_10th_50th_90th": {
+    "10th": {
+     "name": "Henderson city, Nevada",
+     "median_home_value": 518300,
+     "median_gross_rent": 1873,
+     "median_renter_income": 76329,
+     "price": 362810.0,
+     "payment": 1908,
+     "lost_to_vacancy": 95,
+     "running": 746,
+     "reserve": 263,
+     "net_for_debt": 804,
+     "loan_payment": 699,
+     "left_over": 105,
+     "loan": 103005,
+     "public_or_gift_share_pct": 72,
+     "public_or_gift": 259805,
+     "private_per_public_dollar": 0.4
+    },
+    "50th": {
+     "name": "Indianapolis city (balance), Indiana",
+     "median_home_value": 253100,
+     "median_gross_rent": 1333,
+     "median_renter_income": 52236,
+     "price": 177170.0,
+     "payment": 1306,
+     "lost_to_vacancy": 65,
+     "running": 746,
+     "reserve": 263,
+     "net_for_debt": 232,
+     "loan_payment": 202,
+     "left_over": 30,
+     "loan": 29702,
+     "public_or_gift_share_pct": 83,
+     "public_or_gift": 147468,
+     "private_per_public_dollar": 0.2
+    },
+    "90th": {
+     "name": "Milwaukee city, Wisconsin",
+     "median_home_value": 228600,
+     "median_gross_rent": 1157,
+     "median_renter_income": 42726,
+     "price": 160020.0,
+     "payment": 1068,
+     "lost_to_vacancy": 53,
+     "running": 746,
+     "reserve": 263,
+     "net_for_debt": 6,
+     "loan_payment": 5,
+     "left_over": 1,
+     "loan": 768,
+     "public_or_gift_share_pct": 100,
+     "public_or_gift": 159252,
+     "private_per_public_dollar": 0.0
+    }
+   }
+  }
+ },
+ "credit_funding": {
+  "cents_a_credit_from_surplus": 7.3,
+  "restricted_value": 94843,
+  "trust_net_assets_at_restricted_value_10y": 40902
+ },
  "payment_needed_by_public_money": [
   {
    "public_money": 0,
