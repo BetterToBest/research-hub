@@ -27,10 +27,21 @@ BLEI = "BLEI paper (basic-living-economic-index.html)"
 SUM = r"^(index|research-summary)\.html$|^wiki/"
 
 REVIEW = [
+    # ---- S44 (Dec 24, 2026): pages reworded to match the corrected papers
+    (r"^corrections\.html$", r"FAQ, glossary and planning guides|Pages that still repeated figures", META, "correction record", "keep", "the corrections log: quotes the earlier and the current wording of each entry", "", "each figure is traced on the page it concerns"),
+    (r"^wiki/faq\.html$", r"participation falls 1 to 5 points", SIM, "simulation result", "keep", "release v5.9.23, 500 paired seeds (compassionism-simulation README and dev/reports/s64-findings-page-text.md; commands in REPRODUCE.md)", "", "adults who leave work for the program", r"1 to 5"),
+    (r"^wiki/faq\.html$", r"adds 15\.5 to 50\.3 points", SIM, "simulation result", "keep", "release v5.9.23, programme inflation table (data/releases/v5.9.23-release2.json)", "", "the model's own backing mechanism; the same figures as dual-currency-inflation.html", r"15\.5|50\.3"),
+    (r"^papers/index\.html$", r"phased rollout reaching", PAR, "plan", "keep", "us-real-estate-transformation.html, the paper's rollout plan", "", "", r"200,000|8–12"),
+    (r"^papers/index\.html$", r"average Acre Equity of \$70,000", NONE, "projection", "relabel", "", "", "the page says no model is published", r"\$70,000|^20$"),
+    (r"^papers/index\.html$", r"Design targets include a 25-hour", PAR, "design target", "keep", "the framework's design", "", "the page calls it a design target"),
+    (r"^research-summary\.html$", r"if they also save about 10%", ILL, "assumption", "keep", BLEI, "", "the saving the illustrative case assumes", r"^10%$"),
     # ---- S117 (Dec 24, 2026): figures the keyword fallbacks had guessed at, each read in place, and data files added since S102
     (r"^data/cannabis-evidence/", ALL, META, "search and source-check record", "keep", "the file itself: the preregistered PubMed search and the record of what each source says", "", "a record of sources, not a claim of the Hub's; each figure used in the paper is classed there"),
     (r"^data/housing-examples\.json$", ALL, DER, "calculation", "keep", "tools/build_housing_examples.py", "recomputed by the script", "worked examples; the inputs are assumptions printed in the paper"),
     (r"^data/drug-policy-costs\.json$", ALL, DER, "calculation", "keep", "tools/build_drug_policy_costs.py; each input's source is named beside it", "recomputed by the script", ""),
+    (r"^data/pay-in-model\.json$", ALL, DER, "calculation", "keep", "tools/build_pay_in_model.py", "recomputed by the script", "each input is sourced or labelled an assumption in the script"),
+    (r"^data/pay-in/", ALL, EXT, "fact", "keep", "Census ACS 2025 1-year, B25077, B25064, B25119, B01003, B25003", "downloaded Dec 28, 2026", ""),
+    (r"^data/government-integration\.json$", ALL, DER, "calculation", "keep", "tools/build_government_integration.py", "recomputed by the script", "the inputs are the paper's assumptions, labelled in the text"),
     (r"^docs/video/", ALL, META, "video timing", "keep", "the file itself", "", ""),
     (r"^citizens-internet-portal\.html$", r"An earlier draft dated the", META, "correction note", "keep", "the page itself", "", "says what an earlier draft stated"),
     (r"^citizens-internet-portal\.html$", r"total cost of federal elections rose", EXT, "fact", "keep", "OpenSecrets, cost of election", "cited; the page says the 2000 figure was checked against an archived table and the 2020 figure was not opened", "367% is computed from the two amounts (14.4 / 3.1 = 4.65)"),
@@ -356,6 +367,19 @@ REVIEW = [
     (r"pth-independent-financing\.pdf$", r"Initial capacity|Year 5: 75,000|Year 10: 3", NONE, "projection", "relabel", "", "", "household counts with no model"),
     (r"pth-independent-financing\.pdf$", r"Monthly payment: \$800-1,400|Direct monthly payments|Acre Equity conversion: 70-80%|Required reserve fund", PAR, "specification", "keep", "the framework's design (PDF version)", "", ""),
 
+    # ---- pth-government-integration, revised Dec 24, 2026 (S25): rules for the new text come first
+    (r"pth-government-integration", r"96, with more than|72% of the homes|24\.5%|\$4,137|\$0\.29|6\.6 years|1437f|up to 20% of its vouchers|7\.21%|\$57,048|Yardi|Mortgagee Letter|arXiv|CNHED|Advocates|McClure|American Community Survey|Rental Assistance Demonstration", EXT, "fact", "keep", "named in the text and reference list", "Dec 28, 2026: opened, or marked as read in a summary or search result", ""),
+    (r"pth-government-integration", r"^3\.9 |^4\.5 |^4\.6 |^4\.7 |^6\.4 |^7\.4 |^7\.5 |^2\.4 |Homes take time to open|58%|76%|15 cents|13 to 26 cents|What each level of public money|add up to|different layers|What the budget for one home adds", DER, "calculation", "keep", "tools/build_pay_in_model.py (data/pay-in-model.json)", "computed Dec 28, 2026", "worked budget; assumed inputs are labelled in the text"),
+    (r"pth-government-integration", r"Revised Dec 24, 2026|revised December 24, 2026|revised Dec 24|[Rr]eference note, Dec|earlier (?:text|figure|versions)|Earlier (?:text|versions)|The .2\.5x.|earlier \$50-75B", META, "note", "keep", "the page itself", "", "figures quoted in a dated revision note"),
+    (r"pth-government-integration", r"^2\.1 .*(?:\$57\.9B|\$32\.4B|\$16\.0B|\$5\.5B|\$4\.1B|\$141 million|8\.6%)|\$57\.9 billion", EXT, "fact", "keep", "NLIHC FY24 budget chart; Public Law 118-42", "opened Dec 24, 2026", ""),
+    (r"pth-government-integration", r"15-20% for all programs|per person a year\. The published|\$8,000 per household annually|per neighborhood annually|per child annually|Local procurement|Tax base expansion", NONE, "estimate", "keep", "", "not verified", "kept and marked unverified in the text"),
+    (r"pth-government-integration", r"Congressional Budget Office range|Susin \(2002\) estimated", EXT, "fact", "keep", "named in the text", "found by search, not opened", ""),
+    (r"pth-government-integration", r"\$10,803|over 4\.5 million|28 months|\$204,000|Medicaid costs fell|\$576", EXT, "fact", "keep", "CBPP 2021, GAO-18-637 and CORE 2016 read in NLIHC summaries; MDRC page; HUD FY 2025 Budget in Brief", "summary opened Dec 24, 2026", ""),
+    (r"pth-government-integration", r"^2\.3 |about \$14,000|44 million|22\.4 million|771,480", EXT, "fact", "keep", "Wang et al. 2019; Thaden 2011; Chetty et al. 2016; Census ACS; Harvard JCHS 2024; HUD AHAR 2024", "opened (some by other threads)", ""),
+    (r"pth-government-integration", r"Average assistance|\$500 billion over 10 years|Community wealth creation: \$5-8B|Gini|Healthcare savings: \$20-32B|^3\.6 |^3\.7 |^3\.8 |^7\.3 |If repeated every year|[Rr]epeated every year, |every year 5 to 8 million|Reinvestment drives|compound to 38\.7|Against PTH alone|23-38%|\$150-200B over 10 years", DER, "calculation", "keep", "tools/build_government_integration.py (data/government-integration.json)", "recomputed Dec 24, 2026", "the assumed inputs are labelled in the text"),
+    (r"pth-government-integration", r"Public Law 118-42|three rental lines|round baseline|HUD budget chart|FY24 [Bb]udget [Cc]hart", EXT, "fact", "keep", "NLIHC FY24 budget chart; Public Law 118-42", "opened Dec 24, 2026", ""),
+    (r"pth-government-integration", r"^7\.1 .*(?:\$35,578|\$12,800)|published figure of \$35,578|costs \$12,800", EXT, "fact", "keep", "National Alliance to End Homelessness (2017)", "opened Dec 24, 2026", ""),
+    (r"pth-government-integration", r"^7\.1 |^7\.2 |Direct Financial Returns|investment multiplier \(assumed\)|PTH Standalone|PTH-CCO Integrated|initial costs of \$12,000", ILL, "scenario assumption", "keep", "the paper's assumptions (labelled, Dec 24, 2026)", "", "no source; the text says assumed or unverified"),
     # ---- pth-government-integration (HTML and PDF)
     (r"pth-government-integration", r"Date: September", META, "date", "keep", "the page itself", "", ""),
     (r"pth-government-integration", r"2\.5x greater efficiency|40% cost reduction compared to standalone|Total cost reduction: 40%", DER, "calculation", "correct", "Section 5.1", "recompute.py (S29): 2.5x is the wealth-building column; with the 40% cost cut it is 4.2x; 15% + 12% + 18% gives 45%, not 40%", "B052: name the metric"),
@@ -370,7 +394,7 @@ REVIEW = [
     (r"pth-government-integration", r"^6\.\d Year .*¦ (?:Pilot programs|Programs in|\d)", PAR, "plan", "keep", "the paper's rollout plan", "", "enrolment targets"),
     (r"pth-government-integration", r"44 million", NONE, "fact", "correct", "", "", "plausible (ACS renter households) but uncited"),
     (r"pth-government-integration", r"^7\.1 Return|^7\.2 Comparative", NONE, "estimate", "relabel", "", "", "per-unit savings and multipliers with no source: cite or label as assumptions"),
-    (r"pth-government-integration", r".", NONE, "projection", "relabel", "", "", "households served, wealth, jobs, savings and penetration with no model: label as illustrative projections"),
+    (r"pth-government-integration", r".", ILL, "projection", "keep", "the paper's scenarios (labelled assumed or illustrative, Dec 24, 2026)", "", "no model; the text says so"),
 
     # ---- integrated-implementation-roadmap (a plan: phases, legislation, training, specs)
     (r"integrated-implementation-roadmap", r"Public mandate through 70%", ILL, "scenario assumption", "keep", "the roadmap's stated core assumptions", "", ""),
@@ -504,17 +528,15 @@ REVIEW = [
     (r"integrated-digital-governance", r"^9\.1 Key Performance", PAR, "target", "keep", "a target set by the paper", "", "the $70,000 target conflicts with other wealth figures (B066)"),
     (r"integrated-digital-governance", r".", NONE, "simulation result", "remove", "", "", "'modeling demonstrates' with no model run published"),
 
-    # ---- us-real-estate-transformation, revised Dec 24, 2026 (S137): rules for the new text come first
-    (r"^data/real-estate-transformation\.json$", r".", DER, "calculation", "keep", "tools/build_real_estate.py", "recomputed Dec 24, 2026", "sourced and assumed inputs are listed in the file"),
-    (r"us-real-estate-transformation", r"\$8,950|\$746 a month, the national", EXT, "fact", "keep", "Yardi Matrix, January 2024", "read in a search result, not opened", "", r"8,950|746"),
-    (r"us-real-estate-transformation", r"\$109,000-199,000|\$1,406 \(2023 national|\$450,000|\$70,000 average, reconciled|^4\.3 .*\| \$", DER, "calculation", "keep", "tools/build_real_estate.py (data/real-estate-transformation.json)", "recomputed Dec 24, 2026", "the $1,406 rent is from Census ACS-61", r"^(?!\$1,406)"),
-    (r"us-real-estate-transformation", r"[Ee]arlier (?:text|versions)|[Rr]evised Dec|revised December|Added Dec 24|Reference note|Two earlier figures|2025 draft", META, "note", "keep", "the page itself", "", "figures quoted in a dated revision note"),
-    (r"us-real-estate-transformation", r"\$1,406|\$10,400|\$396,200|44\.6 million|44 million|22\.4 million|771,480|33% of 27|5\.1 times|seven of the 100", EXT, "fact", "keep", "Census ACS-61 and ACS 2019-2023; Federal Reserve SCF 2022; Harvard JCHS 2024; HUD AHAR 2024; Redfin 2025", "opened Dec 2026 (the count of seven markets read in a search result)", ""),
-    (r"us-real-estate-transformation", r"^1\.3 |quarter to a third|25-33%", EXT, "fact", "keep", "Suttor et al. 2022; Temkin et al. 2010; Wang et al. 2019; Thaden 2011", "opened Dec 2026", ""),
-    (r"us-real-estate-transformation", r"Jacob|4 percentage points", EXT, "fact", "keep", "Jacob and Ludwig 2012", "abstract read in a search result", ""),
-    (r"us-real-estate-transformation", r"^3\.5 ", SIM, "model result", "keep", "tools/charter_model.py (data/charter-credit-study.json, research-hub PR 56)", "", "illustrative scores of a small model"),
-    (r"us-real-estate-transformation", r"^4\.3 |^4\.4 |134,400|\$54,000|\$109,000|\$337,000|\$1,120|\$125,000|\$13,400|0\.4-0\.9%|124%|\$9,000|40 times|\$970|\$160-420|6,720|\$560|1\.3-1\.7|218,400|\$50,000-100,000", DER, "calculation", "keep", "tools/build_real_estate.py (data/real-estate-transformation.json)", "recomputed Dec 24, 2026", "assumed inputs are labelled in the text"),
-    (r"us-real-estate-transformation", r"200,000-400,000|\$14-28 billion", PAR, "target", "keep", "the paper's rollout targets (Section 4.2)", "", "the text says no model produced them"),
+    # ---- us-real-estate-transformation, revised Jan 1, 2027 (S137, S166): rules for the new text come first
+    (r"^data/real-estate-transformation\.json$", r".", DER, "calculation", "keep", "tools/build_real_estate.py", "recomputed Jan 1, 2027", "sourced and assumed inputs are listed in the file"),
+    (r"^data/pay-in/acs-2025-matched-rents\.csv$", r".", EXT, "fact", "keep", "Census ACS 2025 1-year, B25031, B25113, B25088", "extracted from the Census table files Jan 1, 2027", ""),
+    (r"us-real-estate-transformation", r"[Ee]arlier (?:text|versions)|revised January|Appendix A|Version History|2025 draft|A 60% cut|\$14-28 billion", META, "note", "keep", "the page itself", "", "figures quoted in a version note"),
+    (r"us-real-estate-transformation", r"\$1,406|\$10,400|\$396,200|44\.6 million|22\.4 million|771,480|33% of 27|4\.9 times|\$57,048|21% had|\$3,155|\$250 a year|\$8,950|\$10,803|421 U\.S\.|U\.S\.C\.|arXiv|Census|HUD|MDRC|Surfside|Los Angeles|150 years|voucher lottery", EXT, "fact", "keep", "Census ACS-61, ACS 2019-2023 and 2025; Federal Reserve SCF 2022; Harvard JCHS 2024; HUD; Abt Associates 2010; MDRC; statutes, case and preprints named in the text", "opened Dec 2026 and Jan 2027 (Yardi read in a search result; preprint abstracts only)", ""),
+    (r"us-real-estate-transformation", r"^1\.3 |quarter to a third", EXT, "fact", "keep", "Suttor et al. 2022; Temkin et al. 2010; Wang et al. 2019; Thaden 2011", "opened Dec 2026", ""),
+    (r"us-real-estate-transformation", r"^3\.5 |9 of 24", DER, "model result", "keep", "tools/charter_model.py and tools/build_real_estate.py (data/real-estate-transformation.json)", "recomputed Jan 1, 2027", "illustrative scores of a small model"),
+    (r"us-real-estate-transformation", r"^4\.[2-6] |^6\.4 |134,400|\$19,300|\$125,000|\$23,100|\$75,200|0\.4-0\.9%|124%|\$3,400|\$70,000|\$72,000|\$337,000|\$25-50 billion|\$3\.9-7\.7|\$265|\$52,100|41%|22 points|\$1,854|cents|1\.3-1\.7|2\.5-3\.3", DER, "calculation", "keep", "tools/build_real_estate.py (data/real-estate-transformation.json)", "recomputed Jan 1, 2027", "assumed inputs are labelled in the text"),
+    (r"us-real-estate-transformation", r"200,000-400,000", PAR, "target", "keep", "the paper's growth aspirations (Section 4.7)", "", "the text says no model produced them"),
     # ---- us-real-estate-transformation (HTML and PDF)
     (r"us-real-estate-transformation", r"Date: August", META, "date", "keep", "the page itself", "", ""),
     (r"us-real-estate-transformation", r".", PAR, "target or proposal", "keep", "the paper's proposals and targets (labelled Dec 24, 2026)", "", "no model; the text says so"),

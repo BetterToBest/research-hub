@@ -1,0 +1,762 @@
+{
+ "inputs": {
+  "price": 125000,
+  "running_month": 746,
+  "reserve_month": 40,
+  "vacancy": 0.05,
+  "rate": 0.072,
+  "years": 30,
+  "cover": 1.15,
+  "payment_share_of_income": 0.3,
+  "credit_share": 0.75,
+  "cash_per_credit": 0.4,
+  "tax_exemption_cut": 0.25,
+  "voucher": {
+   "renewals_fy25": 31900000000.0,
+   "admin_fy25": 2700000000.0,
+   "households": 2300000.0,
+   "tenant_pays_month": 450,
+   "mean_income": 17835
+  },
+  "us": {
+   "geo_id": "0100000US",
+   "name": "United States",
+   "population": 341784859,
+   "renter_households": 46551688,
+   "median_home_value": 371100,
+   "median_gross_rent": 1557,
+   "median_renter_income": 57048
+  }
+ },
+ "national_example": {
+  "budget": {
+   "price": 125000,
+   "payment": 1426,
+   "lost_to_vacancy": 71,
+   "running": 746,
+   "reserve": 40,
+   "net_for_debt": 569,
+   "loan_payment": 495,
+   "left_over": 74,
+   "loan": 72899,
+   "public_or_gift_share_pct": 42,
+   "public_or_gift": 52101,
+   "private_per_public_dollar": 1.4
+  },
+  "equity": [
+   {
+    "year": 5,
+    "credits": 64179,
+    "cash_value_at_40_cents": 25672,
+    "loan_repaid": 4133,
+    "cash_left_over": 4453,
+    "built_from_payments": 8587,
+    "cents_per_credit_payments_can_back": 13.4,
+    "trust_net_assets": 60688,
+    "share_of_residents_payable_at_once_pct": 17.3
+   },
+   {
+    "year": 10,
+    "credits": 128358,
+    "cash_value_at_40_cents": 51343,
+    "loan_repaid": 10051,
+    "cash_left_over": 8907,
+    "built_from_payments": 18958,
+    "cents_per_credit_payments_can_back": 14.8,
+    "trust_net_assets": 71059,
+    "share_of_residents_payable_at_once_pct": 17.3
+   },
+   {
+    "year": 20,
+    "credits": 256716,
+    "cash_value_at_40_cents": 102686,
+    "loan_repaid": 30657,
+    "cash_left_over": 17814,
+    "built_from_payments": 48471,
+    "cents_per_credit_payments_can_back": 18.9,
+    "trust_net_assets": 100572,
+    "share_of_residents_payable_at_once_pct": 17.3
+   },
+   {
+    "year": 30,
+    "credits": 385074,
+    "cash_value_at_40_cents": 154030,
+    "loan_repaid": 72899,
+    "cash_left_over": 26721,
+    "built_from_payments": 99620,
+    "cents_per_credit_payments_can_back": 25.9,
+    "trust_net_assets": 151721,
+    "share_of_residents_payable_at_once_pct": 17.3
+   }
+  ],
+  "credited_a_month": 1070,
+  "cash_available_a_month": 74,
+  "average_loan_repaid_a_month_first_10y": 84
+ },
+ "payment_needed_by_public_money": [
+  {
+   "public_money": 0,
+   "loan_share_pct": 100.0,
+   "payment": 1854,
+   "income_at_30pct": 74200.0
+  },
+  {
+   "public_money": 15000,
+   "loan_share_pct": 88.0,
+   "payment": 1731,
+   "income_at_30pct": 69200.0
+  },
+  {
+   "public_money": 31250,
+   "loan_share_pct": 75.0,
+   "payment": 1598,
+   "income_at_30pct": 63900.0
+  },
+  {
+   "public_money": 62500,
+   "loan_share_pct": 50.0,
+   "payment": 1341,
+   "income_at_30pct": 53600.0
+  },
+  {
+   "public_money": 100000,
+   "loan_share_pct": 20.0,
+   "payment": 1033,
+   "income_at_30pct": 41300.0
+  },
+  {
+   "public_money": 125000,
+   "loan_share_pct": 0.0,
+   "payment": 827,
+   "income_at_30pct": 33100.0
+  }
+ ],
+ "payment_needed_with_tax_exemption": [
+  {
+   "public_money": 0,
+   "loan_share_pct": 100.0,
+   "payment": 1658,
+   "income_at_30pct": 66300.0
+  },
+  {
+   "public_money": 15000,
+   "loan_share_pct": 88.0,
+   "payment": 1535,
+   "income_at_30pct": 61400.0
+  },
+  {
+   "public_money": 31250,
+   "loan_share_pct": 75.0,
+   "payment": 1401,
+   "income_at_30pct": 56100.0
+  },
+  {
+   "public_money": 62500,
+   "loan_share_pct": 50.0,
+   "payment": 1144,
+   "income_at_30pct": 45800.0
+  },
+  {
+   "public_money": 100000,
+   "loan_share_pct": 20.0,
+   "payment": 836,
+   "income_at_30pct": 33500.0
+  },
+  {
+   "public_money": 125000,
+   "loan_share_pct": 0.0,
+   "payment": 631,
+   "income_at_30pct": 25200.0
+  }
+ ],
+ "lowest_payment_that_covers_running_costs": {
+  "payment": 827,
+  "income": 33100.0,
+  "renters_below_pct": 30,
+  "renters_below_with_exemption_pct": 23,
+  "with_exemption": 631,
+  "income_with_exemption": 25200.0
+ },
+ "large_cities": {
+  "at_median_value": {
+   "cities": 100,
+   "no_loan_possible": 1,
+   "match_3_to_1_reached": 0,
+   "match_1_to_1_reached": 0,
+   "payment_below_median_rent": 83,
+   "median_public_share_pct": 81,
+   "lowest": {
+    "name": "Irving city, Texas",
+    "median_home_value": 352000,
+    "median_gross_rent": 1691,
+    "median_renter_income": 77111,
+    "price": 352000.0,
+    "payment": 1928,
+    "lost_to_vacancy": 96,
+    "running": 746,
+    "reserve": 40,
+    "net_for_debt": 1046,
+    "loan_payment": 909,
+    "left_over": 136,
+    "loan": 133941,
+    "public_or_gift_share_pct": 62,
+    "public_or_gift": 218059,
+    "private_per_public_dollar": 0.61
+   },
+   "ranked_10th_50th_90th": {
+    "10th": {
+     "name": "Plano city, Texas",
+     "median_home_value": 540100,
+     "median_gross_rent": 1922,
+     "median_renter_income": 78773,
+     "price": 540100.0,
+     "payment": 1969,
+     "lost_to_vacancy": 98,
+     "running": 746,
+     "reserve": 40,
+     "net_for_debt": 1085,
+     "loan_payment": 944,
+     "left_over": 142,
+     "loan": 138998,
+     "public_or_gift_share_pct": 74,
+     "public_or_gift": 401102,
+     "private_per_public_dollar": 0.35
+    },
+    "50th": {
+     "name": "Richmond city, Virginia",
+     "median_home_value": 416000,
+     "median_gross_rent": 1610,
+     "median_renter_income": 58990,
+     "price": 416000.0,
+     "payment": 1475,
+     "lost_to_vacancy": 74,
+     "running": 746,
+     "reserve": 40,
+     "net_for_debt": 615,
+     "loan_payment": 535,
+     "left_over": 80,
+     "loan": 78808,
+     "public_or_gift_share_pct": 81,
+     "public_or_gift": 337192,
+     "private_per_public_dollar": 0.23
+    },
+    "90th": {
+     "name": "Baltimore city, Maryland",
+     "median_home_value": 244900,
+     "median_gross_rent": 1432,
+     "median_renter_income": 41506,
+     "price": 244900.0,
+     "payment": 1038,
+     "lost_to_vacancy": 52,
+     "running": 746,
+     "reserve": 40,
+     "net_for_debt": 200,
+     "loan_payment": 174,
+     "left_over": 26,
+     "loan": 25613,
+     "public_or_gift_share_pct": 90,
+     "public_or_gift": 219287,
+     "private_per_public_dollar": 0.12
+    }
+   }
+  },
+  "at_70pct_of_median_value": {
+   "cities": 100,
+   "no_loan_possible": 1,
+   "match_3_to_1_reached": 0,
+   "match_1_to_1_reached": 2,
+   "payment_below_median_rent": 83,
+   "median_public_share_pct": 73,
+   "lowest": {
+    "name": "Irving city, Texas",
+    "median_home_value": 352000,
+    "median_gross_rent": 1691,
+    "median_renter_income": 77111,
+    "price": 246399.99999999997,
+    "payment": 1928,
+    "lost_to_vacancy": 96,
+    "running": 746,
+    "reserve": 40,
+    "net_for_debt": 1046,
+    "loan_payment": 909,
+    "left_over": 136,
+    "loan": 133941,
+    "public_or_gift_share_pct": 46,
+    "public_or_gift": 112459,
+    "private_per_public_dollar": 1.19
+   },
+   "ranked_10th_50th_90th": {
+    "10th": {
+     "name": "Plano city, Texas",
+     "median_home_value": 540100,
+     "median_gross_rent": 1922,
+     "median_renter_income": 78773,
+     "price": 378070.0,
+     "payment": 1969,
+     "lost_to_vacancy": 98,
+     "running": 746,
+     "reserve": 40,
+     "net_for_debt": 1085,
+     "loan_payment": 944,
+     "left_over": 142,
+     "loan": 138998,
+     "public_or_gift_share_pct": 63,
+     "public_or_gift": 239072,
+     "private_per_public_dollar": 0.58
+    },
+    "50th": {
+     "name": "Richmond city, Virginia",
+     "median_home_value": 416000,
+     "median_gross_rent": 1610,
+     "median_renter_income": 58990,
+     "price": 291200.0,
+     "payment": 1475,
+     "lost_to_vacancy": 74,
+     "running": 746,
+     "reserve": 40,
+     "net_for_debt": 615,
+     "loan_payment": 535,
+     "left_over": 80,
+     "loan": 78808,
+     "public_or_gift_share_pct": 73,
+     "public_or_gift": 212392,
+     "private_per_public_dollar": 0.37
+    },
+    "90th": {
+     "name": "Baltimore city, Maryland",
+     "median_home_value": 244900,
+     "median_gross_rent": 1432,
+     "median_renter_income": 41506,
+     "price": 171430.0,
+     "payment": 1038,
+     "lost_to_vacancy": 52,
+     "running": 746,
+     "reserve": 40,
+     "net_for_debt": 200,
+     "loan_payment": 174,
+     "left_over": 26,
+     "loan": 25613,
+     "public_or_gift_share_pct": 85,
+     "public_or_gift": 145817,
+     "private_per_public_dollar": 0.18
+    }
+   }
+  },
+  "at_70pct_with_tax_exemption": {
+   "cities": 100,
+   "no_loan_possible": 0,
+   "match_3_to_1_reached": 0,
+   "match_1_to_1_reached": 4,
+   "payment_below_median_rent": 83,
+   "median_public_share_pct": 64,
+   "lowest": {
+    "name": "Irving city, Texas",
+    "median_home_value": 352000,
+    "median_gross_rent": 1691,
+    "median_renter_income": 77111,
+    "price": 246399.99999999997,
+    "payment": 1928,
+    "lost_to_vacancy": 96,
+    "running": 559,
+    "reserve": 40,
+    "net_for_debt": 1232,
+    "loan_payment": 1071,
+    "left_over": 161,
+    "loan": 157827,
+    "public_or_gift_share_pct": 36,
+    "public_or_gift": 88573,
+    "private_per_public_dollar": 1.78
+   },
+   "ranked_10th_50th_90th": {
+    "10th": {
+     "name": "Enterprise CDP, Nevada",
+     "median_home_value": 493600,
+     "median_gross_rent": 2118,
+     "median_renter_income": 77148,
+     "price": 345520.0,
+     "payment": 1929,
+     "lost_to_vacancy": 96,
+     "running": 559,
+     "reserve": 40,
+     "net_for_debt": 1233,
+     "loan_payment": 1072,
+     "left_over": 161,
+     "loan": 157940,
+     "public_or_gift_share_pct": 54,
+     "public_or_gift": 187580,
+     "private_per_public_dollar": 0.84
+    },
+    "50th": {
+     "name": "Tulsa city, Oklahoma",
+     "median_home_value": 237400,
+     "median_gross_rent": 1132,
+     "median_renter_income": 45087,
+     "price": 166180.0,
+     "payment": 1127,
+     "lost_to_vacancy": 56,
+     "running": 559,
+     "reserve": 40,
+     "net_for_debt": 471,
+     "loan_payment": 410,
+     "left_over": 61,
+     "loan": 60394,
+     "public_or_gift_share_pct": 64,
+     "public_or_gift": 105786,
+     "private_per_public_dollar": 0.57
+    },
+    "90th": {
+     "name": "Anaheim city, California",
+     "median_home_value": 901900,
+     "median_gross_rent": 2295,
+     "median_renter_income": 74473,
+     "price": 631330.0,
+     "payment": 1862,
+     "lost_to_vacancy": 93,
+     "running": 559,
+     "reserve": 40,
+     "net_for_debt": 1169,
+     "loan_payment": 1017,
+     "left_over": 153,
+     "loan": 149801,
+     "public_or_gift_share_pct": 76,
+     "public_or_gift": 481529,
+     "private_per_public_dollar": 0.31
+    }
+   }
+  }
+ },
+ "loan_sizing_sweep": {
+  "base": {
+   "price": 125000,
+   "payment": 1426,
+   "lost_to_vacancy": 71,
+   "running": 746,
+   "reserve": 40,
+   "net_for_debt": 569,
+   "loan_payment": 495,
+   "left_over": 74,
+   "loan": 72899,
+   "public_or_gift_share_pct": 42,
+   "public_or_gift": 52101,
+   "private_per_public_dollar": 1.4
+  },
+  "loan rate 2 points higher (9.2%)": {
+   "price": 125000,
+   "payment": 1426,
+   "lost_to_vacancy": 71,
+   "running": 746,
+   "reserve": 40,
+   "net_for_debt": 569,
+   "loan_payment": 495,
+   "left_over": 74,
+   "loan": 60415,
+   "public_or_gift_share_pct": 52,
+   "public_or_gift": 64585,
+   "private_per_public_dollar": 0.94
+  },
+  "loan rate 2 points lower (5.2%)": {
+   "price": 125000,
+   "payment": 1426,
+   "lost_to_vacancy": 71,
+   "running": 746,
+   "reserve": 40,
+   "net_for_debt": 569,
+   "loan_payment": 495,
+   "left_over": 74,
+   "loan": 90115,
+   "public_or_gift_share_pct": 28,
+   "public_or_gift": 34885,
+   "private_per_public_dollar": 2.58
+  },
+  "running costs 20% higher": {
+   "price": 125000,
+   "payment": 1426,
+   "lost_to_vacancy": 71,
+   "running": 895,
+   "reserve": 40,
+   "net_for_debt": 420,
+   "loan_payment": 365,
+   "left_over": 55,
+   "loan": 53790,
+   "public_or_gift_share_pct": 57,
+   "public_or_gift": 71210,
+   "private_per_public_dollar": 0.76
+  },
+  "vacancy and missed payments 10%": {
+   "price": 125000,
+   "payment": 1426,
+   "lost_to_vacancy": 143,
+   "running": 746,
+   "reserve": 40,
+   "net_for_debt": 498,
+   "loan_payment": 433,
+   "left_over": 65,
+   "loan": 63764,
+   "public_or_gift_share_pct": 49,
+   "public_or_gift": 61236,
+   "private_per_public_dollar": 1.04
+  },
+  "property tax exemption (running costs 25% lower)": {
+   "price": 125000,
+   "payment": 1426,
+   "lost_to_vacancy": 71,
+   "running": 559,
+   "reserve": 40,
+   "net_for_debt": 756,
+   "loan_payment": 657,
+   "left_over": 99,
+   "loan": 96786,
+   "public_or_gift_share_pct": 23,
+   "public_or_gift": 28214,
+   "private_per_public_dollar": 3.43
+  },
+  "40-year loan": {
+   "price": 125000,
+   "payment": 1426,
+   "lost_to_vacancy": 71,
+   "running": 746,
+   "reserve": 40,
+   "net_for_debt": 569,
+   "loan_payment": 495,
+   "left_over": 74,
+   "loan": 77802,
+   "public_or_gift_share_pct": 38,
+   "public_or_gift": 47198,
+   "private_per_public_dollar": 1.65
+  },
+  "lender asks for 1.25 cover": {
+   "price": 125000,
+   "payment": 1426,
+   "lost_to_vacancy": 71,
+   "running": 746,
+   "reserve": 40,
+   "net_for_debt": 569,
+   "loan_payment": 455,
+   "left_over": 114,
+   "loan": 67067,
+   "public_or_gift_share_pct": 46,
+   "public_or_gift": 57933,
+   "private_per_public_dollar": 1.16
+  },
+  "lender accepts 1.11 cover": {
+   "price": 125000,
+   "payment": 1426,
+   "lost_to_vacancy": 71,
+   "running": 746,
+   "reserve": 40,
+   "net_for_debt": 569,
+   "loan_payment": 513,
+   "left_over": 56,
+   "loan": 75526,
+   "public_or_gift_share_pct": 40,
+   "public_or_gift": 49474,
+   "private_per_public_dollar": 1.53
+  }
+ },
+ "monthly_cash_after_a_shock": {
+  "base": 74,
+  "vacancy and missed payments 10%": 3,
+  "running costs 10% higher": 0,
+  "running costs 20% higher": -75,
+  "both 10%": -72
+ },
+ "voucher": {
+  "cost_per_household_year": 15043,
+  "support_a_month": 1156,
+  "total_rent_a_month": 1606,
+  "voucher_in_pth_home": {
+   "price": 125000,
+   "payment": 1606,
+   "lost_to_vacancy": 80,
+   "running": 746,
+   "reserve": 40,
+   "net_for_debt": 740,
+   "loan_payment": 643,
+   "left_over": 96,
+   "loan": 94756,
+   "public_or_gift_share_pct": 24,
+   "public_or_gift": 30244,
+   "private_per_public_dollar": 3.13,
+   "support_needed_a_month_after_loan_is_repaid": 377,
+   "voucher_support_a_month_now": 1156
+  },
+  "voucher_in_pth_home_tax_exempt": {
+   "price": 125000,
+   "payment": 1606,
+   "lost_to_vacancy": 80,
+   "running": 559,
+   "reserve": 40,
+   "net_for_debt": 926,
+   "loan_payment": 805,
+   "left_over": 121,
+   "loan": 118643,
+   "public_or_gift_share_pct": 5,
+   "public_or_gift": 6357,
+   "private_per_public_dollar": 18.66,
+   "support_needed_a_month_after_loan_is_repaid": 181,
+   "voucher_support_a_month_now": 1156
+  },
+  "voucher_in_pth_home_204000": {
+   "price": 204000,
+   "payment": 1606,
+   "lost_to_vacancy": 80,
+   "running": 746,
+   "reserve": 40,
+   "net_for_debt": 740,
+   "loan_payment": 643,
+   "left_over": 96,
+   "loan": 94756,
+   "public_or_gift_share_pct": 54,
+   "public_or_gift": 109244,
+   "private_per_public_dollar": 0.87,
+   "support_needed_a_month_after_loan_is_repaid": 377,
+   "voucher_support_a_month_now": 1156
+  },
+  "grant_instead_of_voucher": {
+   "price": 125000,
+   "yearly_voucher_cost": 15043,
+   "yearly_help_still_needed": 4526,
+   "yearly_saving": 10517,
+   "years_to_repay_grant_by_discount_rate": {
+    "0": 12,
+    "0.02": 14,
+    "0.03": 15,
+    "0.07": 27
+   },
+   "thirty_year_cost_at_2pct": {
+    "voucher": 336921,
+    "pth_grant": 226373
+   },
+   "thirty_year_cost_at_7pct": {
+    "voucher": 186675,
+    "pth_grant": 181167
+   }
+  },
+  "grant_instead_of_voucher_204000": {
+   "price": 204000,
+   "yearly_voucher_cost": 15043,
+   "yearly_help_still_needed": 4526,
+   "yearly_saving": 10517,
+   "years_to_repay_grant_by_discount_rate": {
+    "0": 20,
+    "0.02": 25,
+    "0.03": 30,
+    "0.07": null
+   },
+   "thirty_year_cost_at_2pct": {
+    "voucher": 336921,
+    "pth_grant": 305373
+   },
+   "thirty_year_cost_at_7pct": {
+    "voucher": 186675,
+    "pth_grant": 260167
+   }
+  },
+  "legal_cap_households_20_30pct": [
+   460000,
+   690000
+  ],
+  "voucher_years_per_billion": 66474,
+  "turnover_pct_a_year": 15.2,
+  "households_turning_over_a_year": 348485,
+  "share_moved_if_only_turnover_after_5_10y_pct": [
+   56,
+   81
+  ],
+  "years_to_reach_cap": [
+   1.3,
+   2.0
+  ],
+  "gap_money_to_reach_cap_billion": [
+   13.9,
+   20.9
+  ]
+ },
+ "phased_opening_of_yearly_scenarios": {
+  "0.25x": {
+   "after_5y": [
+    450000,
+    750000
+   ],
+   "after_10y": [
+    1200000,
+    2000000
+   ]
+  },
+  "1x": {
+   "after_5y": [
+    1500000,
+    2400000
+   ],
+   "after_10y": [
+    4000000,
+    6400000
+   ]
+  },
+  "5x": {
+   "after_5y": [
+    7500000,
+    12000000
+   ],
+   "after_10y": [
+    20000000,
+    32000000
+   ]
+  },
+  "10x": {
+   "after_5y": [
+    15000000,
+    24000000
+   ],
+   "after_10y": [
+    40000000,
+    64000000
+   ]
+  }
+ },
+ "cohort_equivalents": {
+  "5y": 3.0,
+  "10y": 8.0
+ },
+ "instruments_per_home": {
+  "senior_loan_alone": 72899,
+  "senior_loan_with_guarantee_2_5_points_lower": 95410,
+  "extra_private_from_guarantee": 22511,
+  "junior_40000_counted_in_cap": 32899,
+  "junior_40000_not_counted": 72899,
+  "junior_40000_repaid_monthly_at_2pct": {
+   "junior_payment": 148,
+   "senior_loan_left": 51118
+  }
+ },
+ "savings_check": {
+  "implied_per_household_year": [
+   18750,
+   30000
+  ],
+  "implied_substantial": [
+   8125,
+   13000
+  ],
+  "if_all_replace_vouchers_10y_billion": [
+   53,
+   84
+  ],
+  "medicaid_only_10y_billion": [
+   2.9,
+   4.6
+  ]
+ },
+ "wealth_check_1x": {
+  "home_value_billion": [
+   62.5,
+   100.0
+  ],
+  "claimed_10y_billion": [
+   165,
+   264
+  ],
+  "claimed_per_household_10y": 330000,
+  "price_growth_needed_pct_a_year": 13.8
+ }
+}

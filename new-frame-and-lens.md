@@ -97,7 +97,7 @@ TAIL: Swing policy from over-policing to under-policing with every election cycl
 TAG: Justice & Safety
 LEFT: The war on drugs failed and fell hardest on poor and minority communities; addiction is a health issue, not a crime.
 RIGHT: Decriminalization risks normalizing dangerous use and public disorder; enforcement protects neighborhoods and deters use.
-HEAD: The framework's own drug-policy research models adult regulation paired with CCO-funded treatment, PTH recovery housing, and SZH-zoned recovery districts — projecting large net savings over prohibition while directing the new revenue toward exactly the safety and recovery infrastructure both sides say they want.
+HEAD: The framework's own drug-policy research models adult regulation paired with CCO-funded treatment, PTH recovery housing, and SZH-zoned recovery districts — directing the new revenue toward exactly the safety and recovery infrastructure both sides say they want.
 TAIL: Prohibition without treatment infrastructure just relocates the harm from the corner to the prison, without shrinking it.
 
 ## Gun Rights & Public Safety {#guns}
