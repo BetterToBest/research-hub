@@ -11,41 +11,42 @@ Every number the Hub states (percentages, money, multipliers, counts, durations,
 - **relabel**: keep the number but say what it is, usually an illustrative projection, a design parameter or a target;
 - **remove**: nothing supports it and nothing honest can be said in its place. Most removals are model results that no published run produced: S30 looks for the code that may have made them, and S25 replaces them with results from the preregistered studies.
 
-Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 27643 of 27655; keyword fallbacks: 12.
+Each class was set by a rule in `tools/claims_review.py` written after reading the passage (the `rule` column names it), or by the reference list (`ref`), or, for a PDF figure that also appears on the paper's HTML page, by the class reviewed there (`html:R…`). Reviewed or reference-list classes: 30298 of 30310; keyword fallbacks: 12.
 
 How to read the classes: a value the framework chooses is a **design parameter**; arithmetic that follows from figures printed beside it is **derived** (`checked` says whether it was recomputed); a real-world figure is an **external source** only when the text cites one (`checked` says whether it was opened); a figure stated as a fact or a result with no source, run or derivation is **no basis found** (`claimed` says what it is presented as). This is Claude's reading of rule 5, taking the cautious reading where a page is unclear.
 
-Figures: **27655** on 77 pages and PDFs. 1088 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
+Figures: **30310** on 80 pages and PDFs. 1180 of them are in a PDF only (the PDF is an older or longer version of its HTML page; S24 rebuilds the PDFs).
 
 | Class | Figures | keep | correct | relabel | remove |
 |---|---|---|---|---|---|
 | simulation | 10054 | 10054 | 0 | 0 | 0 |
-| derived | 3125 | 2976 | 129 | 20 | 0 |
-| external source | 6858 | 6770 | 88 | 0 | 0 |
-| design parameter | 1782 | 1676 | 59 | 47 | 0 |
-| illustrative projection | 625 | 550 | 20 | 55 | 0 |
-| corpus metadata | 2725 | 2721 | 0 | 0 | 4 |
+| derived | 4575 | 4426 | 129 | 20 | 0 |
+| external source | 6930 | 6817 | 113 | 0 | 0 |
+| design parameter | 1773 | 1674 | 52 | 47 | 0 |
+| illustrative projection | 1733 | 1658 | 20 | 55 | 0 |
+| corpus metadata | 2759 | 2755 | 0 | 0 | 4 |
 | no basis found | 2486 | 13 | 390 | 377 | 1706 |
-| **all** | 27655 | 24760 | 686 | 499 | 1710 |
+| **all** | 30310 | 27397 | 704 | 499 | 1710 |
 
-On the front page, research summary, paper index, wiki and parameters file (18715 figures): simulation 9866, derived 1109, external source 6073, design parameter 295, illustrative projection 67, corpus metadata 1257, no basis found 48.
+On the front page, research summary, paper index, wiki and parameters file (20516 figures): simulation 9866, derived 1837, external source 6073, design parameter 295, illustrative projection 1140, corpus metadata 1257, no basis found 48.
 
 ## What is new in the Nov 28, 2026 rebuild
 
-The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 27655. The new rows by source:
+The first ledger (Oct 29, 2026) held 11,173 figures. Pages and data files added since, and the Hub's simulation figures now taken from release v5.9.23, bring it to 30310. The new rows by source:
 
 - the release data files (`data/releases/`, three snapshots of the simulation's own tables): 8163 figures, all simulation results; the two older snapshots are kept for the corrections' before-and-after;
 - the history of money, metals and wages (`us-money-history.html`, its PDF, `data/s87-money-history.json`, `data/s87-part2.json`, `data/s87/SOURCES.md`): 6266 figures, classed external source because each series, statute and page was opened (SHA-256 in `data/s87/SOURCES.md`); the calculations are in the two `tools/build_s87_*.py` files;
 - the policy eras (`us-policy-eras.html`, `data/s75-us-eras.json`): 1923 figures: the model's results are simulation results, the historical series external sources;
-- the corrections log (`corrections.html`): 485 figures, classed corpus metadata because the log quotes the earlier and the current wording of each entry; each figure is traced on the page it concerns;
+- the corrections log (`corrections.html`): 504 figures, classed corpus metadata because the log quotes the earlier and the current wording of each entry; each figure is traced on the page it concerns;
 - dated notes added to the papers since October (withdrawn figures, the WIR Bank note, the Pencavel note, the programme-inflation figures): reviewed one by one in `tools/claims_review.py` (rules marked S102).
 
 Some figures from papers whose PDF has not been rebuilt since the page was edited carry new ids (the ids change with the surrounding text) and keep the class they had; the PDFs are rebuilt when their pages change. The WIR Bank sentence (first paragraph of the literature section of the integrated framework paper) is marked relabel and carries a dated note in the paper (Nov 28, 2026).
 
 Simulation: the Hub's simulation figures are generated blocks from release v5.9.23 (`tools/build_figures.py`, `data/releases/`); the BLEI paper still cites v4.4 (Full Integration, N = 5,000) with no command, seeds or results file, so those rows are marked to be rerun on a release with a recorded command.
 
-External sources: opened 6469, named in the text, not opened 213, cited, not opened 166, a standard fact or definition, not cited 10. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
+External sources: opened 6483, named in the text, not opened 271, cited, not opened 166, a standard fact or definition, not cited 10. Opening the rest is left to S24/S25, figure by figure, before any is kept in a rewritten paper. Sources opened this step:
 
+- Abt Associates 2010; Drever et al. 2013: opened Jan 2, 2027
 - NLIHC FY24 budget chart; Public Law 118-42: opened Dec 24, 2026
 - National Alliance to End Homelessness (2017): opened Dec 24, 2026
 - Pencavel (2015), The Economic Journal, opened for the Nov 20, 2026 note: opened
@@ -72,18 +73,21 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | comedy.md | 0 | 0 | 0 | 0 | 0 | 34 | 0 |
 | community-monetary-development.html | 0 | 38 | 2 | 6 | 19 | 24 | 17 |
 | corporate-transformation.html | 0 | 15 | 15 | 19 | 10 | 17 | 42 |
-| corrections.html | 0 | 14 | 0 | 10 | 0 | 450 | 11 |
+| corrections.html | 0 | 14 | 0 | 10 | 0 | 469 | 11 |
 | cultural-value-integration.html | 0 | 0 | 5 | 9 | 16 | 9 | 5 |
 | data/cannabis-evidence/protocol.md | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
 | data/cannabis-evidence/search-results-amendment2.json | 0 | 0 | 0 | 0 | 0 | 235 | 0 |
 | data/cannabis-evidence/search-results-v1.json | 0 | 0 | 0 | 0 | 0 | 472 | 0 |
 | data/cannabis-evidence/search-results.json | 0 | 0 | 0 | 0 | 0 | 429 | 0 |
 | data/cannabis-evidence/study-source-check.md | 0 | 0 | 0 | 0 | 0 | 28 | 0 |
+| data/charter-credit-study.json | 0 | 0 | 0 | 0 | 915 | 0 | 0 |
+| data/charter-credit-study.md | 0 | 0 | 0 | 0 | 158 | 0 | 0 |
 | data/drug-policy-costs.json | 0 | 42 | 0 | 0 | 0 | 0 | 0 |
 | data/government-integration.json | 0 | 308 | 0 | 0 | 0 | 0 | 0 |
-| data/housing-examples.json | 0 | 105 | 0 | 0 | 0 | 0 | 0 |
+| data/housing-examples.json | 0 | 135 | 0 | 0 | 0 | 0 | 0 |
+| data/housing-review-examples.json | 0 | 573 | 0 | 0 | 0 | 0 | 0 |
 | data/optimal-parameters.json | 0 | 0 | 0 | 33 | 0 | 9 | 20 |
-| data/pay-in-model.json | 0 | 576 | 0 | 0 | 0 | 0 | 0 |
+| data/pay-in-model.json | 0 | 701 | 0 | 0 | 0 | 0 | 0 |
 | data/releases/v5.8.0-release2.json | 2721 | 0 | 0 | 0 | 0 | 0 | 0 |
 | data/releases/v5.9.1-release2.json | 2721 | 0 | 0 | 0 | 0 | 0 | 0 |
 | data/releases/v5.9.23-release2.json | 2721 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -117,14 +121,14 @@ Earlier records merged: the session-5 claims records (S5-04, S5-05, S5-06, S5-07
 | papers/pdfs/economic-modeling-simulation.pdf | 5 | 8 | 10 | 50 | 5 | 37 | 243 |
 | papers/pdfs/integrated-digital-governance.pdf | 0 | 0 | 1 | 20 | 0 | 26 | 43 |
 | papers/pdfs/optimal-transfer-design.pdf | 15 | 1 | 4 | 25 | 0 | 31 | 1 |
-| papers/pdfs/pth-government-integration.pdf | 0 | 412 | 99 | 99 | 57 | 53 | 8 |
-| papers/pdfs/pth-independent-financing.pdf | 0 | 151 | 15 | 72 | 94 | 22 | 0 |
+| papers/pdfs/pth-government-integration.pdf | 0 | 453 | 108 | 104 | 60 | 53 | 8 |
+| papers/pdfs/pth-independent-financing.pdf | 0 | 433 | 44 | 59 | 103 | 29 | 0 |
 | papers/pdfs/public-trust-financial.pdf | 0 | 28 | 0 | 44 | 13 | 3 | 47 |
 | papers/pdfs/risk-mitigation-framework.pdf | 0 | 0 | 0 | 29 | 0 | 18 | 0 |
 | papers/pdfs/universal-implementation-framework.pdf | 0 | 0 | 0 | 49 | 1 | 7 | 17 |
 | papers/pdfs/us-real-estate-transformation.pdf | 0 | 6 | 0 | 29 | 4 | 5 | 40 |
-| pth-government-integration.html | 0 | 458 | 84 | 100 | 45 | 51 | 6 |
-| pth-independent-financing.html | 0 | 163 | 13 | 65 | 121 | 19 | 0 |
+| pth-government-integration.html | 0 | 512 | 90 | 100 | 46 | 51 | 6 |
+| pth-independent-financing.html | 0 | 508 | 41 | 64 | 143 | 27 | 0 |
 | public-trust-financial.html | 0 | 27 | 0 | 48 | 14 | 4 | 46 |
 | publications.html | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | referendum.html | 0 | 0 | 0 | 21 | 0 | 6 | 1 |
@@ -2472,14 +2476,14 @@ Grouped by page; the same figure and sentence appearing twice on one page is lis
 
 ### papers/pdfs/pth-government-integration.pdf (8)
 
-- `8868434e23` **$3,900**: fact, correct. …0,803 on average, but few graduated, and those who left early gave up $3,900 on average (MDRC, summary of the final evaluation) Waiting lists: 28…
-- `4741c9c51b` **$8,000**: estimate, keep. …nce to End Homelessness, 2017, an advocacy group) Healthcare savings: $8,000 per household annually (unverified; the Oregon study in Section 2.3 f…
-- `05860f9b2c` **$576**: estimate, keep. …household annually (unverified; the Oregon study in Section 2.3 found $576 a year per person) Crime reduction: $12,000 per neighborhood annually…
-- `4db05a9196` **$12,000**: estimate, keep. …n study in Section 2.3 found $576 a year per person) Crime reduction: $12,000 per neighborhood annually (unverified)…
-- `f7b816bbb5` **$15,000**: estimate, keep. …Educational improvements: $15,000 per child annually (unverified; the experiment in Section 2.3 support…
-- `57bae51bb2` **1.8x**: estimate, keep. …rchases (2012 report, found by search, not opened) Local procurement: 1.8x community spending (unverified) Employment: 200,000-350,000 new jobs…
-- `6813bc1a9e` **200,000-350,000**: estimate, keep. …) Local procurement: 1.8x community spending (unverified) Employment: 200,000-350,000 new jobs (assumed, as in Section 3.2) Tax base expansion: $20-40B ann…
-- `99fb2538a9` **$20-40B**: estimate, keep. …000-350,000 new jobs (assumed, as in Section 3.2) Tax base expansion: $20-40B annually (unverified; full property tax exemption, proposed in Sectio…
+- `25f6bbf76b` **$3,900**: fact, correct. …0,803 on average, but few graduated, and those who left early gave up $3,900 on average (MDRC, summary of the final evaluation) Waiting lists: 28…
+- `68e6480292` **$8,000**: estimate, keep. …nce to End Homelessness, 2017, an advocacy group) Healthcare savings: $8,000 per household annually (unverified; the Oregon study in Section 2.3 f…
+- `72656276b9` **$576**: estimate, keep. …household annually (unverified; the Oregon study in Section 2.3 found $576 a year per person) Crime reduction: $12,000 per neighborhood annually…
+- `ecff65e16a` **$12,000**: estimate, keep. …n study in Section 2.3 found $576 a year per person) Crime reduction: $12,000 per neighborhood annually (unverified) Educational improvements: $15,…
+- `e2520b41ef` **$15,000**: estimate, keep. …,000 per neighborhood annually (unverified) Educational improvements: $15,000 per child annually (unverified; the experiment in Section 2.3 support…
+- `41f8953161` **1.8x**: estimate, keep. …rchases (2012 report, found by search, not opened) Local procurement: 1.8x community spending (unverified)…
+- `2676e3e023` **200,000-350,000**: estimate, keep. …Employment: 200,000-350,000 new jobs (assumed, as in Section 3.2) Tax base expansion: $20-40B ann…
+- `21b5697eda` **$20-40B**: estimate, keep. …000-350,000 new jobs (assumed, as in Section 3.2) Tax base expansion: $20-40B annually (unverified; full property tax exemption, proposed in Sectio…
 
 ### papers/pdfs/public-trust-financial.pdf (47)
 
